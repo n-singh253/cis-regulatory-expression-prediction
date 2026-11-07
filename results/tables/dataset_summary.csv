@@ -1,0 +1,5 @@
+dataset,modality,original_cells,retained_cells,features,matched_cells,sparsity,annotated_cell_types,n_donors,n_sites,embedding_source,median_retained_feature_counts,median_detected_features
+mouse_skin,rna,31220,31220,23296,31220,0.9743293946804317,22,,,new,877.0,485.0
+mouse_skin,atac,31220,31220,340341,31220,0.9895825829060115,22,,,new,3096.5,3012.0
+bone_marrow,rna,69249,69249,13431,69249,0.9172143221719258,22,10.0,4.0,inherited,1554.0,1015.0
+bone_marrow,atac,69249,69249,116490,69249,0.96921434941715,22,10.0,4.0,inherited,6887.0,3325.0

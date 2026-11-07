@@ -19,6 +19,8 @@ dependencies = [
     "matplotlib>=3.9,<4",
     "seaborn>=0.13,<0.14",
     "PyYAML>=6.0.2,<7",
+    "umap-learn>=0.5.7,<0.6",
+    "threadpoolctl>=3.5,<4",
 ]
 
 [project.optional-dependencies]

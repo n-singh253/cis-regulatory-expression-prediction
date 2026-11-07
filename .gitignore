@@ -36,6 +36,7 @@ reports/interim/**
 !reports/interim/**/
 !reports/interim/**/.gitkeep
 *.h5ad
+*.h5ad.gz
 *.h5mu
 *.h5
 *.hdf5
@@ -80,3 +81,11 @@ mlruns/
 *.log
 tmp/
 .cache/
+
+# Lightweight Phase 1 artifacts; per-cell exports remain under ignored data/.
+!results/tables/**/*.csv
+!results/tables/**/*.json
+!results/metrics/**/*.json
+!results/figures/**/*.png
+!results/figures/**/*.pdf
+!reports/interim/**/*.md

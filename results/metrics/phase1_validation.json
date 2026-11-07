@@ -1,0 +1,98 @@
+{
+  "datasets": {
+    "mouse_skin": {
+      "rna": {
+        "all_count_entries_equal_input": true,
+        "count_nnz": 18670260,
+        "normalized_max_absolute_error": 0.0,
+        "identifiers_dimensions_provenance_and_embeddings_verified": true
+      },
+      "atac": {
+        "all_count_entries_equal_input": true,
+        "count_nnz": 110689703,
+        "normalized_max_absolute_error": null,
+        "identifiers_dimensions_provenance_and_embeddings_verified": true
+      }
+    },
+    "bone_marrow": {
+      "rna": {
+        "all_count_entries_equal_input": true,
+        "count_nnz": 76997578,
+        "normalized_max_absolute_error": 4.760593164121474e-07,
+        "identifiers_dimensions_provenance_and_embeddings_verified": true
+      },
+      "atac": {
+        "all_count_entries_equal_input": true,
+        "count_nnz": 248342179,
+        "normalized_max_absolute_error": null,
+        "identifiers_dimensions_provenance_and_embeddings_verified": true
+      }
+    }
+  },
+  "raw_checksums": {
+    "mouse_skin/rna": "unchanged",
+    "mouse_skin/atac": "unchanged",
+    "bone_marrow/multiome": "unchanged"
+  },
+  "checks": {
+    "-m ruff check .": {
+      "exit_code": 0,
+      "output": "All checks passed!\n"
+    },
+    "-m ruff format --check .": {
+      "exit_code": 0,
+      "output": "23 files already formatted\n"
+    },
+    "-m pytest -q": {
+      "exit_code": 0,
+      "output": ".................                                                        [100%]\n17 passed in 6.14s\n"
+    },
+    "-m pip check": {
+      "exit_code": 0,
+      "output": "No broken requirements found.\n"
+    }
+  },
+  "figures_present": [
+    "results/figures/embeddings/bone_marrow_atac_umap.png",
+    "results/figures/embeddings/bone_marrow_rna_umap.png",
+    "results/figures/embeddings/mouse_skin_atac_candidates.png",
+    "results/figures/embeddings/mouse_skin_atac_umap.png",
+    "results/figures/embeddings/mouse_skin_rna_candidates.png",
+    "results/figures/embeddings/mouse_skin_rna_umap.png",
+    "results/figures/qc/bone_marrow_atac.png",
+    "results/figures/qc/bone_marrow_donor_celltypes.png",
+    "results/figures/qc/bone_marrow_donors.png",
+    "results/figures/qc/bone_marrow_lsi_depth.png",
+    "results/figures/qc/bone_marrow_rna.png",
+    "results/figures/qc/bone_marrow_sites.png",
+    "results/figures/qc/mouse_skin_atac.png",
+    "results/figures/qc/mouse_skin_celltypes.png",
+    "results/figures/qc/mouse_skin_lsi_depth.png",
+    "results/figures/qc/mouse_skin_rna.png"
+  ],
+  "summary_tables_consistent": true,
+  "status": "passed",
+  "elapsed_seconds": 33.7653620839701,
+  "visual_review": {
+    "status": "passed",
+    "reviewed_figures": [
+      "results/figures/embeddings/bone_marrow_atac_umap.png",
+      "results/figures/embeddings/bone_marrow_rna_umap.png",
+      "results/figures/embeddings/mouse_skin_atac_candidates.png",
+      "results/figures/embeddings/mouse_skin_atac_umap.png",
+      "results/figures/embeddings/mouse_skin_rna_candidates.png",
+      "results/figures/embeddings/mouse_skin_rna_umap.png",
+      "results/figures/qc/bone_marrow_atac.png",
+      "results/figures/qc/bone_marrow_donor_celltypes.png",
+      "results/figures/qc/bone_marrow_donors.png",
+      "results/figures/qc/bone_marrow_lsi_depth.png",
+      "results/figures/qc/bone_marrow_rna.png",
+      "results/figures/qc/bone_marrow_sites.png",
+      "results/figures/qc/mouse_skin_atac.png",
+      "results/figures/qc/mouse_skin_celltypes.png",
+      "results/figures/qc/mouse_skin_lsi_depth.png",
+      "results/figures/qc/mouse_skin_rna.png"
+    ],
+    "notes": "Reviewed all 16 figures via individual images and contact sheets; refreshed candidate highlights, donor palette, and bone marrow QC panels were inspected again. Legends, labels, finite coordinate plots and artifact sizes checked."
+  }
+}

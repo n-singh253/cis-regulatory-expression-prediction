@@ -1,0 +1,283 @@
+{
+  "mouse_skin": {
+    "rna": {
+      "opened": true,
+      "n_cells": 31220,
+      "n_features": 23296,
+      "unique_cells": true,
+      "unique_features": true,
+      "obs_columns": {
+        "stage": "category",
+        "n_genes_by_counts": "int32",
+        "total_counts": "float32",
+        "total_counts_mt": "float32",
+        "pct_counts_mt": "float32",
+        "pct_mt": "float32",
+        "cell_type": "category",
+        "split": "category"
+      },
+      "var_columns": {
+        "n_cells_by_counts": "int64",
+        "mean_counts": "float64",
+        "pct_dropout_by_counts": "float64",
+        "total_counts": "float32",
+        "mt": "bool"
+      },
+      "cell_identifier_examples": [
+        "R1.01.R2.01.R3.06.P1.55__skin.late.anagen",
+        "R1.01.R2.01.R3.43.P1.56__skin.late.anagen",
+        "R1.01.R2.02.R3.21.P1.56__skin.late.anagen"
+      ],
+      "feature_identifier_examples": [
+        "0610007P14Rik",
+        "0610009B22Rik",
+        "0610009L18Rik"
+      ],
+      "matrices": {
+        "X": {
+          "shape": [
+            31220,
+            23296
+          ],
+          "storage": "csr_matrix",
+          "dtype": "float32",
+          "storage_bytes": 149486964,
+          "nnz": 18670260,
+          "sparsity": 0.9743293946804317,
+          "min": 0.0,
+          "max": 1803.0,
+          "finite": true,
+          "nonnegative": true,
+          "integer_valued": true,
+          "binary": false,
+          "full_validation": true
+        }
+      },
+      "metadata": {},
+      "layers": [],
+      "obsm": [],
+      "varm": [],
+      "obsp": [],
+      "uns": [],
+      "raw_present": false,
+      "existing_embeddings": {},
+      "original_path": "shareseq_mouse_skin_rna.h5ad",
+      "path": "data/raw/mouse_skin/shareseq_mouse_skin_rna.h5ad",
+      "bytes": 46572270,
+      "device": 16777234,
+      "sha256": "de3d500fa6cb1fad209ceae7f4481cd2c8bbd5f9e3dc08a7fc2f08f392b67d81",
+      "git_tracked": false,
+      "disk_free_bytes": 550269267968
+    },
+    "atac": {
+      "opened": true,
+      "n_cells": 31220,
+      "n_features": 340341,
+      "unique_cells": true,
+      "unique_features": true,
+      "obs_columns": {
+        "stage": "category",
+        "n_genes_by_counts": "int32",
+        "total_counts": "float32",
+        "cell_type": "category",
+        "split": "category"
+      },
+      "var_columns": {
+        "n_cells_by_counts": "int64",
+        "mean_counts": "float64",
+        "pct_dropout_by_counts": "float64",
+        "total_counts": "float32"
+      },
+      "cell_identifier_examples": [
+        "R1.01.R2.01.R3.06.P1.55__skin.late.anagen",
+        "R1.01.R2.01.R3.43.P1.56__skin.late.anagen",
+        "R1.01.R2.02.R3.21.P1.56__skin.late.anagen"
+      ],
+      "feature_identifier_examples": [
+        "chr18:31634804-31635104",
+        "chr1:165460961-165461261",
+        "chr1:75317415-75317715"
+      ],
+      "matrices": {
+        "X": {
+          "shape": [
+            31220,
+            340341
+          ],
+          "storage": "csr_matrix",
+          "dtype": "float32",
+          "storage_bytes": 885642508,
+          "nnz": 110689703,
+          "sparsity": 0.9895825829060115,
+          "min": 0.0,
+          "max": 7.0,
+          "finite": true,
+          "nonnegative": true,
+          "integer_valued": true,
+          "binary": false,
+          "full_validation": true
+        }
+      },
+      "metadata": {},
+      "layers": [],
+      "obsm": [],
+      "varm": [],
+      "obsp": [],
+      "uns": [],
+      "raw_present": false,
+      "existing_embeddings": {},
+      "original_path": "shareseq_mouse_skin_atac.h5ad",
+      "path": "data/raw/mouse_skin/shareseq_mouse_skin_atac.h5ad",
+      "bytes": 246037458,
+      "device": 16777234,
+      "sha256": "806984d9cccff8dce08238fd43e022f48a71e9ed622e120d411df73a328667ba",
+      "git_tracked": false,
+      "disk_free_bytes": 550269251584
+    }
+  },
+  "bone_marrow": {
+    "multiome": {
+      "opened": true,
+      "n_cells": 69249,
+      "n_features": 129921,
+      "unique_cells": true,
+      "unique_features": true,
+      "obs_columns": {
+        "GEX_pct_counts_mt": "float32",
+        "GEX_n_counts": "float32",
+        "GEX_n_genes": "int64",
+        "GEX_size_factors": "float64",
+        "GEX_phase": "category",
+        "ATAC_nCount_peaks": "float64",
+        "ATAC_atac_fragments": "int32",
+        "ATAC_reads_in_peaks_frac": "float64",
+        "ATAC_blacklist_fraction": "float64",
+        "ATAC_nucleosome_signal": "float64",
+        "cell_type": "category",
+        "batch": "category",
+        "ATAC_pseudotime_order": "float32",
+        "GEX_pseudotime_order": "float32",
+        "Samplename": "category",
+        "Site": "category",
+        "DonorNumber": "category",
+        "Modality": "category",
+        "VendorLot": "int64",
+        "DonorID": "int64",
+        "DonorAge": "int64",
+        "DonorBMI": "float64",
+        "DonorBloodType": "category",
+        "DonorRace": "category",
+        "Ethnicity": "category",
+        "DonorGender": "category",
+        "QCMeds": "category",
+        "DonorSmoker": "category"
+      },
+      "var_columns": {
+        "feature_types": "category",
+        "gene_id": "category"
+      },
+      "cell_identifier_examples": [
+        "TAGTTGTCACCCTCAC-1-s1d1",
+        "CTATGGCCATAACGGG-1-s1d1",
+        "CCGCACACAGGTTAAA-1-s1d1"
+      ],
+      "feature_identifier_examples": [
+        "AL627309.5",
+        "LINC01409",
+        "LINC01128"
+      ],
+      "matrices": {
+        "X": {
+          "shape": [
+            69249,
+            129921
+          ],
+          "storage": "csr_matrix",
+          "dtype": "float32",
+          "storage_bytes": 2602995056,
+          "nnz": 325339757,
+          "sparsity": 0.9638386798492541,
+          "min": 0.0,
+          "max": 26882.37890625,
+          "finite": true,
+          "nonnegative": true,
+          "integer_valued": false,
+          "binary": false,
+          "full_validation": true
+        },
+        "layers/counts": {
+          "shape": [
+            69249,
+            129921
+          ],
+          "storage": "csr_matrix",
+          "dtype": "float32",
+          "storage_bytes": 2602995056,
+          "nnz": 325339757,
+          "sparsity": 0.9638386798492541,
+          "min": 0.0,
+          "max": 7322.0,
+          "finite": true,
+          "nonnegative": true,
+          "integer_valued": true,
+          "binary": false,
+          "full_validation": true
+        }
+      },
+      "metadata": {
+        "dataset_id": "openproblems_bmmc_multiome",
+        "genome": "GRCh38",
+        "organism": "human"
+      },
+      "layers": [
+        "counts"
+      ],
+      "obsm": [
+        "ATAC_gene_activity",
+        "ATAC_lsi_full",
+        "ATAC_lsi_red",
+        "ATAC_umap",
+        "GEX_X_pca",
+        "GEX_X_umap"
+      ],
+      "varm": [],
+      "obsp": [],
+      "uns": [
+        "ATAC_gene_activity_var_names",
+        "dataset_id",
+        "genome",
+        "organism"
+      ],
+      "raw_present": false,
+      "existing_embeddings": {
+        "ATAC_lsi_full": [
+          69249,
+          50
+        ],
+        "ATAC_lsi_red": [
+          69249,
+          39
+        ],
+        "ATAC_umap": [
+          69249,
+          2
+        ],
+        "GEX_X_pca": [
+          69249,
+          50
+        ],
+        "GEX_X_umap": [
+          69249,
+          2
+        ]
+      },
+      "original_path": "GSE194122_openproblems_neurips2021_multiome_BMMC_processed.h5ad",
+      "path": "data/raw/bone_marrow/GSE194122_openproblems_neurips2021_multiome_BMMC_processed.h5ad",
+      "bytes": 3116868580,
+      "device": 16777234,
+      "sha256": "d2f772176cd34e9b69fb72259240c14513be277eea75ebe35c764b739f4f3e29",
+      "git_tracked": false,
+      "disk_free_bytes": 549860872192
+    }
+  }
+}

@@ -1,0 +1,6 @@
+,present,missing,n_unique
+DonorID,True,0,10
+DonorNumber,True,0,10
+Site,True,0,4
+batch,True,0,13
+cell_type,True,0,22

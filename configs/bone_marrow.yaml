@@ -1,4 +1,4 @@
-# Paths are relative to the repository root. Null values are intentionally undecided.
+# Phase 1 exploratory defaults; biological QC thresholds remain unset.
 dataset:
   name: bone_marrow
   accession: GSE194122
@@ -18,13 +18,16 @@ preprocessing:
     max_mitochondrial_fraction: null
     min_atac_fragments_per_cell: null
   rna:
-    normalization_target_sum: null
-    n_highly_variable_genes: null
-    n_pcs: null
+    normalization_target_sum: 10000
+    n_highly_variable_genes: 2000
+    n_pcs: 50
   atac:
-    n_lsi_components: null
+    n_lsi_components: 50
     cis_window_bp: null
     regulatory_association_method: null
+    svd_iterations: 7
+    tfidf_formula: TF=count/row_sum; IDF=log1p(n_cells/(1+detection_count))
+    remove_depth_components: false
 evaluation:
   split_strategy: donor_held_out
   donor_key: null
@@ -36,3 +39,18 @@ trajectory:
   root_selection: null
   branch_key: null
   downstream_step: null
+embedding:
+  rna:
+    n_neighbors: 15
+    min_dist: 0.3
+    metric: euclidean
+  atac:
+    n_neighbors: 15
+    min_dist: 0.3
+    metric: cosine
+  purpose: exploratory_only
+  bone_marrow_policy: reuse_inherited
+execution:
+  memory_budget_gib: 8
+  chunk_cells: 1024
+  biological_qc_policy: report_only

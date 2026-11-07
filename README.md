@@ -11,9 +11,10 @@ The primary analysis will compare **per-gene expression-change prediction** usin
 RNA-only, RNA plus genome-wide ATAC, and RNA plus gene-specific cis-regulatory
 accessibility representations.
 
-This repository currently contains configuration templates and importable module
-placeholders. Dataset acquisition, preprocessing, trajectories, target construction,
-model fitting, and scientific results are not implemented.
+Phase 1 implements local data validation, exact RNA/ATAC pairing, sparse QC,
+exploratory RNA PCA/UMAP and ATAC LSI/UMAP, donor/site summaries, and report
+generation. Prediction models, trajectory inference, downstream targets, and
+regulatory-link estimation remain reserved for later phases.
 
 ## Datasets
 
@@ -102,8 +103,9 @@ downloaded by installation or tests.
 ```
 
 All package directories contain `__init__.py`; empty working directories are retained
-with `.gitkeep`. Module docstrings describe future responsibilities without executing
-scientific work.
+with `.gitkeep`. Reusable data validation and preprocessing live in `cisreg.data`,
+ATAC TF-IDF/LSI in `cisreg.features.atac`, and embedding/plot utilities in
+`cisreg.analysis`. `python -m cisreg.phase1` coordinates the analysis.
 
 ## Installation
 
@@ -164,15 +166,18 @@ python -m pip check
 ```
 
 To format code, run `python -m ruff format .`. Run linting and tests after changes.
-The smoke test verifies package import; it does not validate a scientific pipeline.
+Tests cover pairing, duplicate IDs, sparse/count validation, synthetic QC, explicit
+representation handling, training-only fitting, deterministic embeddings, safe
+relocation, and both dataset workflows on synthetic fixtures. Actual-data validation
+is recorded separately; passing unit tests does not establish dataset correctness.
 
-The YAML files are templates, with paths interpreted relative to the repository root.
-No loader or runner is implemented yet. A future runner should validate required
-fields and reject unresolved `null` values rather than silently choosing biological
-thresholds. Record resolved configuration, seed, split identifiers, package versions,
-and Git commit alongside each future experiment. Store data locally under `data/`
-and generated outputs under `results/` or `reports/interim/`; these contents are
-ignored by Git. Do not commit sensitive metadata or large artifacts.
+The YAML files supply explicit exploratory defaults, with biological QC thresholds
+left unset. Phase 1 applies no new biological QC cutoffs. Paths are relative to the
+repository root. Run from that root, or supply it with `--root`. Local data, per-cell
+exports, and large generated artifacts are ignored. Lightweight summary tables,
+JSON metrics, figures, and interim Markdown are eligible for version control;
+the runner enforces a 5 MiB limit for summary artifacts. Review outputs before
+committing, and keep individual donor metadata in ignored data directories.
 
 To refresh the version snapshot deliberately after dependency updates, use the
 project environment, rerun validation, and review the diff:
@@ -180,6 +185,69 @@ project environment, rerun validation, and review the diff:
 ```bash
 python -m pip freeze --exclude-editable > requirements-lock.txt
 ```
+
+## Run Phase 1 on the local files
+
+No network data access is performed. The initial run discovers the downloaded mouse
+RNA/ATAC and GSE194122 Multiome `.h5ad` files in the repository root, validates them,
+and atomically relocates them into `data/raw/{mouse_skin,bone_marrow}/` without
+changing their contents. It also accepts files already in those raw directories.
+The current bone marrow input is already decompressed. Original filenames and
+SHA-256 checksums are recorded in `results/metrics/dataset_inventory.json`.
+
+```bash
+source .venv/bin/activate
+NUMBA_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4 OMP_NUM_THREADS=4 \
+  python -m cisreg.phase1 --dataset all
+python scripts/validate_phase1_outputs.py
+```
+
+Use `--dataset mouse_skin` or `--dataset bone_marrow` to run one dataset. The default
+`all` runs mouse first. `--force` recomputes derived analyses; raw input bytes remain
+unchanged. Completed stages are reused only when input checksums, source,
+configuration, dependency versions, and output checksums match. Interrupted runs
+can resume from completed mouse modality stages.
+
+Mouse RNA is library-size normalized to 10,000 and log1p transformed once, then
+up to 2,000 Seurat HVGs and 50 centered PCA components are fit without gene
+variance scaling. All genes remain in the processed object and original counts
+remain in a layer. Mouse ATAC uses sparse TF=count/row sum and
+IDF=log1p(n_cells/(1+detection_count)), followed by 50-component randomized SVD
+with seven iterations. All LSI components are retained, with depth correlations
+reported rather than using automatic component removal. UMAP uses seed 42,
+15 neighbors and min_dist 0.3, with Euclidean distance for RNA and cosine for ATAC.
+
+Bone marrow feature types are split using the stored GEX/ATAC annotation. Its
+counts are processed in 1,024-cell chunks. RNA `.X` is checked against counts
+and supplied size factors before applying a single log1p transform; ATAC `.X`
+is checked against binary counts. Its inherited PCA/LSI/UMAP coordinates are
+validated and plotted, with their incomplete original fitting provenance stated.
+No expensive bone marrow embeddings are recomputed by default.
+
+Outputs include:
+
+- `data/interim/<dataset>/`: inventories, QC, alignment/masks, coordinates and cache manifests.
+- `data/processed/<dataset>/{rna,atac}_exploratory.h5ad`: retained feature matrices and embeddings.
+- `results/figures/{qc,embeddings}/`: QC, population, donor, and embedding figures.
+- `results/tables/`: dataset statistics, populations, candidate groups and donor/site cross-tabs.
+- `results/metrics/`: structural inventory, QC, execution status, and separate validation evidence.
+- `reports/interim/phase1_summary.md`: findings and limitations generated from completed analyses.
+
+**Exploratory embeddings are unsuitable for direct supervised held-out use.**
+`RNATransformer` and `ATACTransformer` expose `fit` and `transform`, require explicit
+input representation and fitted feature order, and reject supervised transforms
+from an exploratory fit. Future prediction work must establish partitions before
+fitting HVG selection, PCA, IDF/LSI, or any learned associations. An existing mouse
+split column is preserved without adopting it as the final evaluation protocol.
+Existing bone marrow pseudotime fields are preserved but never analyzed or used
+for target construction in Phase 1.
+
+Biological interpretation requires review: integer-valued matrices demonstrate
+count-like representations, not complete preprocessing provenance. Recomputed QC
+uses `phase1_` fields and preserves inherited annotations. Candidate hair-follicle
+populations are motivated by the [original SHARE-seq study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7669735/),
+not UMAP distances. Bone marrow donor coverage screens do not finalize partitions
+or prove a differentiation ordering.
 
 ## GitHub
 

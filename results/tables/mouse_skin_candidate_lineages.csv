@@ -1,0 +1,6 @@
+population,n_cells,candidate_role,source,status
+TAC-1,3270,candidate progenitor; root requires validation,https://pmc.ncbi.nlm.nih.gov/articles/PMC7669735/,literature-supported candidate; no fitted trajectory or ordering
+TAC-2,968,candidate progenitor; root requires validation,https://pmc.ncbi.nlm.nih.gov/articles/PMC7669735/,literature-supported candidate; no fitted trajectory or ordering
+Hair Shaft-cuticle.cortex,1135,hair-shaft branch endpoint,https://pmc.ncbi.nlm.nih.gov/articles/PMC7669735/,literature-supported candidate; no fitted trajectory or ordering
+IRS,643,inner-root-sheath branch endpoint,https://pmc.ncbi.nlm.nih.gov/articles/PMC7669735/,literature-supported candidate; no fitted trajectory or ordering
+Medulla,908,medulla branch endpoint,https://pmc.ncbi.nlm.nih.gov/articles/PMC7669735/,literature-supported candidate; no fitted trajectory or ordering

@@ -1,0 +1,62 @@
+[
+  {
+    "dataset": "mouse_skin",
+    "modality": "rna",
+    "original_cells": 31220,
+    "retained_cells": 31220,
+    "features": 23296,
+    "matched_cells": 31220,
+    "sparsity": 0.9743293946804317,
+    "annotated_cell_types": 22,
+    "n_donors": null,
+    "n_sites": null,
+    "embedding_source": "new",
+    "median_retained_feature_counts": 877.0,
+    "median_detected_features": 485.0
+  },
+  {
+    "dataset": "mouse_skin",
+    "modality": "atac",
+    "original_cells": 31220,
+    "retained_cells": 31220,
+    "features": 340341,
+    "matched_cells": 31220,
+    "sparsity": 0.9895825829060115,
+    "annotated_cell_types": 22,
+    "n_donors": null,
+    "n_sites": null,
+    "embedding_source": "new",
+    "median_retained_feature_counts": 3096.5,
+    "median_detected_features": 3012.0
+  },
+  {
+    "dataset": "bone_marrow",
+    "modality": "rna",
+    "original_cells": 69249,
+    "retained_cells": 69249,
+    "features": 13431,
+    "matched_cells": 69249,
+    "sparsity": 0.9172143221719258,
+    "annotated_cell_types": 22,
+    "n_donors": 10,
+    "n_sites": 4,
+    "embedding_source": "inherited",
+    "median_retained_feature_counts": 1554.0,
+    "median_detected_features": 1015.0
+  },
+  {
+    "dataset": "bone_marrow",
+    "modality": "atac",
+    "original_cells": 69249,
+    "retained_cells": 69249,
+    "features": 116490,
+    "matched_cells": 69249,
+    "sparsity": 0.96921434941715,
+    "annotated_cell_types": 22,
+    "n_donors": 10,
+    "n_sites": 4,
+    "embedding_source": "inherited",
+    "median_retained_feature_counts": 6887.0,
+    "median_detected_features": 3325.0
+  }
+]

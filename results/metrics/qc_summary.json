@@ -1,0 +1,590 @@
+{
+  "mouse_skin": {
+    "dataset": "mouse_skin",
+    "status": "completed",
+    "matched_cells": 31220,
+    "n_cell_types": 22,
+    "embeddings": {
+      "rna": {
+        "status": "completed",
+        "components": 50,
+        "eligible_cells": 31220,
+        "excluded_zero_library_cells": 0,
+        "processed_path": "data/processed/mouse_skin/rna_exploratory.h5ad",
+        "method": "library-normalize/log1p; Seurat HVG; centered ARPACK PCA",
+        "purpose": "exploratory_only",
+        "existing": false
+      },
+      "atac": {
+        "status": "completed",
+        "components": 50,
+        "eligible_cells": 31220,
+        "excluded_zero_library_cells": 0,
+        "processed_path": "data/processed/mouse_skin/atac_exploratory.h5ad",
+        "method": "TF=count/row sum; IDF=log1p(n/(1+df)); randomized SVD",
+        "purpose": "exploratory_only",
+        "existing": false
+      }
+    },
+    "qc": {
+      "rna": {
+        "n_cells": 31220,
+        "n_features": 23296,
+        "nnz": 18670260,
+        "sparsity": 0.9743293946804317,
+        "state": "count_like",
+        "zero_library_cells": 0,
+        "omitted": [],
+        "cell_metrics": {
+          "phase1_detected_features": {
+            "count": 31220.0,
+            "mean": 598.0224215246636,
+            "std": 376.59633813041245,
+            "min": 201.0,
+            "25%": 332.0,
+            "50%": 485.0,
+            "75%": 742.0,
+            "max": 4330.0
+          },
+          "phase1_total_counts": {
+            "count": 31220.0,
+            "mean": 1136.2045163356822,
+            "std": 840.7769795320867,
+            "min": 301.0,
+            "25%": 583.0,
+            "50%": 877.0,
+            "75%": 1398.0,
+            "max": 13579.0
+          },
+          "phase1_pct_counts_mt": {
+            "count": 31220.0,
+            "mean": 0.13373950297583068,
+            "std": 0.16354200324713586,
+            "min": 0.0,
+            "25%": 0.0,
+            "50%": 0.09976720984369804,
+            "75%": 0.200133422281521,
+            "max": 1.8927444794952681
+          }
+        },
+        "inherited_total_counts_comparison": {
+          "matching_cells": 31220,
+          "n_cells": 31220,
+          "difference_existing_minus_current": {
+            "count": 31220.0,
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "25%": 0.0,
+            "50%": 0.0,
+            "75%": 0.0,
+            "max": 0.0
+          },
+          "interpretation": "Different feature universes or earlier processing are possible; cause unverified."
+        },
+        "before_cells": 31220,
+        "after_cells": 31220,
+        "biological_filtering": "none; report-first policy",
+        "metadata": {
+          "cell_type": {
+            "present": true,
+            "missing": 0,
+            "n_unique": 22
+          },
+          "stage": {
+            "present": true,
+            "missing": 0,
+            "n_unique": 1
+          },
+          "batch": {
+            "present": false,
+            "missing": 31220,
+            "n_unique": 0
+          },
+          "replicate": {
+            "present": false,
+            "missing": 31220,
+            "n_unique": 0
+          },
+          "donor": {
+            "present": false,
+            "missing": 31220,
+            "n_unique": 0
+          }
+        }
+      },
+      "atac": {
+        "n_cells": 31220,
+        "n_features": 340341,
+        "nnz": 110689703,
+        "sparsity": 0.9895825829060115,
+        "state": "count_like",
+        "zero_library_cells": 0,
+        "omitted": [
+          "Mitochondrial percentage: no verified mitochondrial annotation"
+        ],
+        "cell_metrics": {
+          "phase1_detected_features": {
+            "count": 31220.0,
+            "mean": 3545.4741511851375,
+            "std": 2032.9741603172201,
+            "min": 592.0,
+            "25%": 2103.0,
+            "50%": 3012.0,
+            "75%": 4424.25,
+            "max": 11426.0
+          },
+          "phase1_total_counts": {
+            "count": 31220.0,
+            "mean": 3687.9000320307496,
+            "std": 2188.4431677661983,
+            "min": 602.0,
+            "25%": 2148.0,
+            "50%": 3096.5,
+            "75%": 4593.25,
+            "max": 12293.0
+          }
+        },
+        "inherited_total_counts_comparison": {
+          "matching_cells": 0,
+          "n_cells": 31220,
+          "difference_existing_minus_current": {
+            "count": 31220.0,
+            "mean": 70.16998718770019,
+            "std": 42.52359451101532,
+            "min": 5.0,
+            "25%": 40.0,
+            "50%": 59.0,
+            "75%": 88.0,
+            "max": 284.0
+          },
+          "interpretation": "Different feature universes or earlier processing are possible; cause unverified."
+        },
+        "before_cells": 31220,
+        "after_cells": 31220,
+        "biological_filtering": "none; report-first policy",
+        "metadata": {
+          "cell_type": {
+            "present": true,
+            "missing": 0,
+            "n_unique": 22
+          },
+          "stage": {
+            "present": true,
+            "missing": 0,
+            "n_unique": 1
+          },
+          "batch": {
+            "present": false,
+            "missing": 31220,
+            "n_unique": 0
+          },
+          "replicate": {
+            "present": false,
+            "missing": 31220,
+            "n_unique": 0
+          },
+          "donor": {
+            "present": false,
+            "missing": 31220,
+            "n_unique": 0
+          }
+        }
+      }
+    },
+    "existing_split_counts": {
+      "train": 21845,
+      "test": 6263,
+      "val": 3112
+    },
+    "candidate_populations": {
+      "TAC-1": 3270,
+      "TAC-2": 968,
+      "Hair Shaft-cuticle.cortex": 1135,
+      "IRS": 643,
+      "Medulla": 908
+    },
+    "lineage_recommendation": "TAC-1/TAC-2 plus hair-shaft cells, with IRS and medulla as candidate alternative branches; validate root and branches before Phase 2.",
+    "missing_biological_information": [
+      "biological replicate/donor identity",
+      "verified root and branch markers",
+      "complete preprocessing provenance",
+      "genome-build provenance for peak coordinates"
+    ],
+    "resources": {
+      "estimated_working_bytes": 4965083452,
+      "budget_bytes": 8589934592,
+      "estimated_output_disk_bytes": 3105388416
+    },
+    "configuration": {
+      "dataset": {
+        "name": "mouse_skin",
+        "accession": "GSE140203",
+        "organism": "Mus musculus",
+        "assay": "SHARE-seq",
+        "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE140203"
+      },
+      "paths": {
+        "raw": "data/raw/mouse_skin",
+        "interim": "data/interim/mouse_skin",
+        "processed": "data/processed/mouse_skin",
+        "results": "results"
+      },
+      "random_seed": 42,
+      "preprocessing": {
+        "qc": {
+          "min_genes_per_cell": null,
+          "min_cells_per_gene": null,
+          "max_mitochondrial_fraction": null,
+          "min_atac_fragments_per_cell": null
+        },
+        "rna": {
+          "normalization_target_sum": 10000,
+          "n_highly_variable_genes": 2000,
+          "n_pcs": 50
+        },
+        "atac": {
+          "n_lsi_components": 50,
+          "cis_window_bp": null,
+          "regulatory_association_method": null,
+          "svd_iterations": 7,
+          "tfidf_formula": "TF=count/row_sum; IDF=log1p(n_cells/(1+detection_count))",
+          "remove_depth_components": false
+        }
+      },
+      "evaluation": {
+        "split_strategy": null,
+        "donor_key": null,
+        "train_fraction": null,
+        "validation_fraction": null,
+        "test_fraction": null
+      },
+      "trajectory": {
+        "method": null,
+        "root_selection": null,
+        "branch_key": null,
+        "downstream_step": null
+      },
+      "embedding": {
+        "rna": {
+          "n_neighbors": 15,
+          "min_dist": 0.3,
+          "metric": "euclidean"
+        },
+        "atac": {
+          "n_neighbors": 15,
+          "min_dist": 0.3,
+          "metric": "cosine"
+        },
+        "purpose": "exploratory_only",
+        "bone_marrow_policy": "reuse_inherited"
+      },
+      "execution": {
+        "memory_budget_gib": 8,
+        "chunk_cells": 1024,
+        "biological_qc_policy": "report_only"
+      }
+    },
+    "versions": {
+      "python": "3.11.18",
+      "anndata": "0.12.19",
+      "scanpy": "1.11.5",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.1",
+      "umap-learn": "0.5.12",
+      "pandas": "2.3.3"
+    },
+    "fingerprint": "6a845b5b9cf771281c6a1512696289c59fea23764dabd45c1f8cbc778eb4f900",
+    "raw_checksums_verified_after_execution": true,
+    "saved_outputs_reopened_and_verified": true
+  },
+  "bone_marrow": {
+    "dataset": "bone_marrow",
+    "status": "completed",
+    "matched_cells": 69249,
+    "n_cell_types": 22,
+    "n_donors": 10,
+    "n_sites": 4,
+    "metadata": {
+      "DonorID": {
+        "present": true,
+        "missing": 0,
+        "n_unique": 10
+      },
+      "DonorNumber": {
+        "present": true,
+        "missing": 0,
+        "n_unique": 10
+      },
+      "Site": {
+        "present": true,
+        "missing": 0,
+        "n_unique": 4
+      },
+      "batch": {
+        "present": true,
+        "missing": 0,
+        "n_unique": 13
+      },
+      "cell_type": {
+        "present": true,
+        "missing": 0,
+        "n_unique": 22
+      }
+    },
+    "donor_identity_consistent": true,
+    "donor_sites": {
+      "donor1": 3,
+      "donor2": 1,
+      "donor3": 2,
+      "donor4": 1,
+      "donor5": 1,
+      "donor6": 1,
+      "donor7": 1,
+      "donor8": 1,
+      "donor9": 1,
+      "donor10": 1
+    },
+    "qc": {
+      "rna": {
+        "n_cells": 69249,
+        "before_cells": 69249,
+        "after_cells": 69249,
+        "n_features": 13431,
+        "nnz": 76997578,
+        "sparsity": 0.9172143221719258,
+        "state": "counts",
+        "zero_library_cells": 0,
+        "biological_filtering": "none; report-first policy",
+        "cell_metrics": {
+          "phase1_detected_features": {
+            "count": 69249.0,
+            "mean": 1111.8944389088651,
+            "std": 654.1958813606069,
+            "min": 197.0,
+            "25%": 641.0,
+            "50%": 1015.0,
+            "75%": 1388.0,
+            "max": 6309.0
+          },
+          "phase1_total_counts": {
+            "count": 69249.0,
+            "mean": 1925.1886814250024,
+            "std": 1673.875674994769,
+            "min": 223.0,
+            "25%": 903.0,
+            "50%": 1554.0,
+            "75%": 2349.0,
+            "max": 28512.0
+          },
+          "phase1_pct_counts_mt": {
+            "count": 69249.0,
+            "mean": 0.9850679195259697,
+            "std": 1.2918519786141847,
+            "min": 0.0,
+            "25%": 0.07037297677691766,
+            "50%": 0.5579665220086795,
+            "75%": 1.3959390862944163,
+            "max": 18.764845605700714
+          }
+        },
+        "X_representation_verified_all_rows": true,
+        "X_normalized_counts_max_absolute_error": 0.0008612223755335435,
+        "mitochondrial_annotation": "MT- prefix on measured gene symbols"
+      },
+      "atac": {
+        "n_cells": 69249,
+        "before_cells": 69249,
+        "after_cells": 69249,
+        "n_features": 116490,
+        "nnz": 248342179,
+        "sparsity": 0.96921434941715,
+        "state": "counts",
+        "zero_library_cells": 0,
+        "biological_filtering": "none; report-first policy",
+        "cell_metrics": {
+          "phase1_detected_features": {
+            "count": 69249.0,
+            "mean": 3586.2204363961932,
+            "std": 2326.3271266557244,
+            "min": 62.0,
+            "25%": 1982.0,
+            "50%": 3325.0,
+            "75%": 4589.0,
+            "max": 25301.0
+          },
+          "phase1_total_counts": {
+            "count": 69249.0,
+            "mean": 7580.138326907248,
+            "std": 5436.320266671218,
+            "min": 109.0,
+            "25%": 3927.0,
+            "50%": 6887.0,
+            "75%": 9604.0,
+            "max": 85962.0
+          }
+        },
+        "X_representation_verified_all_rows": true,
+        "X_normalized_counts_max_absolute_error": null,
+        "mitochondrial_annotation": "not applicable"
+      }
+    },
+    "embeddings": {
+      "rna": {
+        "status": "completed",
+        "existing": true,
+        "purpose": "exploratory_only",
+        "components": 50,
+        "processed_path": "data/processed/bone_marrow/rna_exploratory.h5ad",
+        "eligible_cells": 69249,
+        "method": "inherited; original fitting provenance incomplete"
+      },
+      "atac": {
+        "status": "completed",
+        "existing": true,
+        "purpose": "exploratory_only",
+        "components": 50,
+        "processed_path": "data/processed/bone_marrow/atac_exploratory.h5ad",
+        "eligible_cells": 69249,
+        "method": "inherited; original fitting provenance incomplete"
+      }
+    },
+    "preprocessing_provenance": "Counts retained; X RNA is size-factor normalized and X ATAC binary; verified numerically during streaming. Original filtering history unavailable.",
+    "existing_pseudotime": "preserved in metadata; not used or recomputed",
+    "inherited_embedding_validation": {
+      "rna/X_pca": {
+        "shape": [
+          69249,
+          50
+        ],
+        "nonfinite_values": 0,
+        "invalid_rows": 0,
+        "reused": true
+      },
+      "rna/X_umap": {
+        "shape": [
+          69249,
+          2
+        ],
+        "nonfinite_values": 0,
+        "invalid_rows": 0,
+        "reused": true
+      },
+      "atac/X_lsi": {
+        "shape": [
+          69249,
+          50
+        ],
+        "nonfinite_values": 0,
+        "invalid_rows": 0,
+        "reused": true
+      },
+      "atac/X_lsi_red": {
+        "shape": [
+          69249,
+          39
+        ],
+        "nonfinite_values": 44170,
+        "invalid_rows": 36147,
+        "reused": false
+      },
+      "atac/X_umap": {
+        "shape": [
+          69249,
+          2
+        ],
+        "nonfinite_values": 0,
+        "invalid_rows": 0,
+        "reused": true
+      }
+    },
+    "resources": {
+      "estimated_working_bytes": 536870912,
+      "budget_bytes": 8589934592,
+      "estimated_output_disk_bytes": 7808985168
+    },
+    "configuration": {
+      "dataset": {
+        "name": "bone_marrow",
+        "accession": "GSE194122",
+        "organism": "Homo sapiens",
+        "assay": "10x Multiome",
+        "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE194122"
+      },
+      "paths": {
+        "raw": "data/raw/bone_marrow",
+        "interim": "data/interim/bone_marrow",
+        "processed": "data/processed/bone_marrow",
+        "results": "results"
+      },
+      "random_seed": 42,
+      "preprocessing": {
+        "qc": {
+          "min_genes_per_cell": null,
+          "min_cells_per_gene": null,
+          "max_mitochondrial_fraction": null,
+          "min_atac_fragments_per_cell": null
+        },
+        "rna": {
+          "normalization_target_sum": 10000,
+          "n_highly_variable_genes": 2000,
+          "n_pcs": 50
+        },
+        "atac": {
+          "n_lsi_components": 50,
+          "cis_window_bp": null,
+          "regulatory_association_method": null,
+          "svd_iterations": 7,
+          "tfidf_formula": "TF=count/row_sum; IDF=log1p(n_cells/(1+detection_count))",
+          "remove_depth_components": false
+        }
+      },
+      "evaluation": {
+        "split_strategy": "donor_held_out",
+        "donor_key": null,
+        "train_fraction": null,
+        "validation_fraction": null,
+        "test_fraction": null
+      },
+      "trajectory": {
+        "method": null,
+        "root_selection": null,
+        "branch_key": null,
+        "downstream_step": null
+      },
+      "embedding": {
+        "rna": {
+          "n_neighbors": 15,
+          "min_dist": 0.3,
+          "metric": "euclidean"
+        },
+        "atac": {
+          "n_neighbors": 15,
+          "min_dist": 0.3,
+          "metric": "cosine"
+        },
+        "purpose": "exploratory_only",
+        "bone_marrow_policy": "reuse_inherited"
+      },
+      "execution": {
+        "memory_budget_gib": 8,
+        "chunk_cells": 1024,
+        "biological_qc_policy": "report_only"
+      }
+    },
+    "versions": {
+      "python": "3.11.18",
+      "anndata": "0.12.19",
+      "scanpy": "1.11.5",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.1",
+      "umap-learn": "0.5.12",
+      "pandas": "2.3.3"
+    },
+    "fingerprint": "785e058763dcfaf84ce42f4fd8c90055650f76ef10584dfbbb1d3046795274c3",
+    "raw_checksums_verified_after_execution": true,
+    "saved_outputs_reopened_and_verified": true
+  }
+}
