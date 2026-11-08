@@ -413,3 +413,32 @@ diagnostics. Phase 3 must include pseudotime-conditioned and current-expression
 baselines: exact pseudotime, branch, reference curve/fold and current expression
 determine these labels by construction. They cannot establish independent ATAC
 information conditional on those RNA inputs.
+
+## Phase 3: validation-only RNA regression and circularity controls
+
+```bash
+source .venv/bin/activate
+python -m cisreg.phase3
+python scripts/validate_phase3_outputs.py --checks
+```
+
+The runner compares M0 training means, M1 current-expression ridge, M2 current
+expression plus target-excluded RNA PCs, M3 linear/spline pseudotime, and M4
+pseudotime plus current expression, separately for inferred change and future
+expression. All ten genes use the same frozen supported rows. Five-fold training
+CV refits HVGs/PCA, splines and scalers; selected model states are hashed before
+validation access. M5 verifies construction identity separately from learned models.
+
+The recovered PCA and full-reference training labels are labeled sensitivities.
+Neither replaces the frozen primary targets or trajectory. The loader denies test
+targets and test RNA rows, and no final test metrics run. The report records the
+planning-only test schema/support-count inspection explicitly. Prior source and
+artifact hashes are preserved; adding Phase 3 files does not rewrite historical
+freeze manifests. Optional ATAC awaits verified TSS/assembly annotations. No MLP
+or additional dataset/annotation download runs.
+
+See `reports/interim/phase3_summary.md` and `results/phase3/` for executed validation
+results and figures. Models, numeric preprocessing, CV results, predictions and
+provenance are ignored under `data/interim/mouse_skin/phase3/`. Valid caches are
+reused; `--rebuild` recomputes only Phase 3 outputs. High agreement measures
+constructed labels and does not establish independent future-state forecasting.

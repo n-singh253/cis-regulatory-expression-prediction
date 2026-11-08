@@ -100,3 +100,9 @@ tmp/
 !results/phase2b/metrics/**/*.json
 !results/phase2b/figures/**/*.png
 !results/phase2b/figures/**/*.pdf
+
+# Validation-only Phase 3; per-cell predictions and fitted state remain ignored.
+!results/phase3/tables/**/*.csv
+!results/phase3/metrics/**/*.json
+!results/phase3/figures/**/*.png
+!results/phase3/figures/**/*.pdf

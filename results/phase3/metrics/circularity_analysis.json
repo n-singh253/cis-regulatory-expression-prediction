@@ -1,0 +1,146 @@
+{
+  "future_definition": "mu_g(t+0.10)",
+  "change_definition": "mu_g(t+0.10)-current_expression",
+  "M5_is_learned_model": false,
+  "independent_biological_future_prediction_established": false,
+  "independent_ATAC_information_established": false,
+  "cv_limitation": "Inner-fold refitting excludes query expression from HVG/PCA/scaling/models, but labels, gene selection and pseudotime remain conditional on all Stage 2B training cells.",
+  "reference_sensitivity": "Full-reference training labels use the same rows, features and primary hyperparameters; validation labels are unchanged.",
+  "planning_access_exception": "Before implementation, planning inspected the saved test Parquet schema and support counts; no test outcome distributions or prediction metrics were examined. Phase 3 execution permits zero test-content reads. This exception is not described as an untouched test-file history.",
+  "primary_aggregate": [
+    {
+      "experiment": "primary",
+      "task": "delta_expression",
+      "model": "M0",
+      "n_genes": 10,
+      "n_defined_r2": 10,
+      "mean_r2": -0.005333109442952555,
+      "median_r2": -0.004290208340001822,
+      "mean_mse": 0.9699405640025522,
+      "mean_mae": 0.7236623619990158
+    },
+    {
+      "experiment": "primary",
+      "task": "delta_expression",
+      "model": "M1",
+      "n_genes": 10,
+      "n_defined_r2": 10,
+      "mean_r2": 0.8396937265927613,
+      "median_r2": 0.8800439402824975,
+      "mean_mse": 0.14880180402002924,
+      "mean_mae": 0.24622267341479004
+    },
+    {
+      "experiment": "primary",
+      "task": "delta_expression",
+      "model": "M2",
+      "n_genes": 10,
+      "n_defined_r2": 10,
+      "mean_r2": 0.9521338907880486,
+      "median_r2": 0.9640710648316334,
+      "mean_mse": 0.044422659083445074,
+      "mean_mae": 0.14813369768870427
+    },
+    {
+      "experiment": "primary",
+      "task": "delta_expression",
+      "model": "M3-linear",
+      "n_genes": 10,
+      "n_defined_r2": 10,
+      "mean_r2": -0.0012846527075197733,
+      "median_r2": -0.002521382595049637,
+      "mean_mse": 0.9656947737213608,
+      "mean_mae": 0.7223349727558013
+    },
+    {
+      "experiment": "primary",
+      "task": "delta_expression",
+      "model": "M3-spline",
+      "n_genes": 10,
+      "n_defined_r2": 10,
+      "mean_r2": 0.007579476418715414,
+      "median_r2": 0.004232235990713595,
+      "mean_mse": 0.9543122451859671,
+      "mean_mae": 0.7056761309372254
+    },
+    {
+      "experiment": "primary",
+      "task": "delta_expression",
+      "model": "M4",
+      "n_genes": 10,
+      "n_defined_r2": 10,
+      "mean_r2": 0.9981026814517264,
+      "median_r2": 0.9986638234715212,
+      "mean_mse": 0.0014617918133145963,
+      "mean_mae": 0.022356854897578597
+    },
+    {
+      "experiment": "primary",
+      "task": "future_expression",
+      "model": "M0",
+      "n_genes": 10,
+      "n_defined_r2": 10,
+      "mean_r2": -0.009423283079820054,
+      "median_r2": -0.0061580609790599095,
+      "mean_mse": 0.19581646793917187,
+      "mean_mae": 0.2826082529124033
+    },
+    {
+      "experiment": "primary",
+      "task": "future_expression",
+      "model": "M1",
+      "n_genes": 10,
+      "n_defined_r2": 10,
+      "mean_r2": 0.1369403925790466,
+      "median_r2": 0.13130572798661344,
+      "mean_mse": 0.14880943557413553,
+      "mean_mae": 0.24625916358296177
+    },
+    {
+      "experiment": "primary",
+      "task": "future_expression",
+      "model": "M2",
+      "n_genes": 10,
+      "n_defined_r2": 10,
+      "mean_r2": 0.6797388850624129,
+      "median_r2": 0.7409468612775119,
+      "mean_mse": 0.044424225051566395,
+      "mean_mae": 0.14814505038500797
+    },
+    {
+      "experiment": "primary",
+      "task": "future_expression",
+      "model": "M3-linear",
+      "n_genes": 10,
+      "n_defined_r2": 10,
+      "mean_r2": 0.8250439043269759,
+      "median_r2": 0.9331522044160188,
+      "mean_mse": 0.009382530577809719,
+      "mean_mae": 0.06529789222172538
+    },
+    {
+      "experiment": "primary",
+      "task": "future_expression",
+      "model": "M3-spline",
+      "n_genes": 10,
+      "n_defined_r2": 10,
+      "mean_r2": 0.9742924126810616,
+      "median_r2": 0.9916571070430832,
+      "mean_mse": 0.0014659668311427974,
+      "mean_mae": 0.022347248331130668
+    },
+    {
+      "experiment": "primary",
+      "task": "future_expression",
+      "model": "M4",
+      "n_genes": 10,
+      "n_defined_r2": 10,
+      "mean_r2": 0.9743179117225995,
+      "median_r2": 0.9916478121275469,
+      "mean_mse": 0.001465849555456587,
+      "mean_mae": 0.02237451297044424
+    }
+  ],
+  "exact_identity_max_error": 0.0,
+  "training_mean_validation_R2_note": "R2 uses the validation target mean in its denominator; a training-mean prediction need not achieve exactly zero validation R2."
+}

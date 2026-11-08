@@ -1,0 +1,20 @@
+seed: 42
+horizon: 0.10
+alpha_grid: [0.01, 0.1, 1, 10, 100, 1000]
+spline_knots: [3, 5, 7, 9]
+spline_degree: 3
+cv_folds: 5
+tie_absolute: 0.000000000001
+tie_relative: 0.000000001
+rna:
+  n_hvg: 2000
+  n_components: 30
+  primary_exclude_all_targets: true
+execution:
+  memory_budget_gib: 8
+  numerical_threads: 4
+paths:
+  data: data/interim/mouse_skin/phase3
+  results: results/phase3
+  report: reports/interim/phase3_summary.md
+representative_genes: [Krt35, Dlx3, Dsp]

@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "cache_rerun_exit_code": 0,
+  "all_saved_data_and_report_hashes_unchanged": true,
+  "all_saved_data_and_report_mtimes_unchanged": true,
+  "no_model_refit_on_cached_rerun": true,
+  "no_validation_table_loading_on_cached_rerun": true,
+  "test_content_reads": 0,
+  "saved_validation_prediction_reconstruction_max_error": 0.0,
+  "selected_CV_fits_independently_reproduced": 600
+}

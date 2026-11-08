@@ -1,0 +1,7 @@
+{
+  "working_estimate_bytes": 242998272,
+  "budget_gib": 8,
+  "full_cell_by_gene_densification": false,
+  "feature_fit_training_cells": 3083,
+  "label_fit_training_cells": 3000
+}

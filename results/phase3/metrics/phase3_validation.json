@@ -1,0 +1,72 @@
+{
+  "status": "passed",
+  "fitted_baseline_instances": 260,
+  "genes": 10,
+  "training_cells": 3000,
+  "validation_cells": 633,
+  "test_content_reads": 0,
+  "test_metrics_computed": false,
+  "selected_cv_fits_independently_reproduced": 600,
+  "saved_prediction_max_absolute_error": 0.0,
+  "exact_identity_max_error": 0.0,
+  "prior_artifacts_checksum_verified": 279,
+  "test_payload_preservation": "filesystem metadata unchanged; historical hashes recorded without payload reads",
+  "validator_access_log": [
+    {
+      "operation": "source_annotation_read",
+      "expression_read": false
+    },
+    {
+      "operation": "target_read",
+      "partition": "train",
+      "path": "data/interim/mouse_skin/phase2b/training_targets.parquet",
+      "training_frozen": false
+    },
+    {
+      "operation": "target_read",
+      "partition": "validation",
+      "path": "data/interim/mouse_skin/phase2b/validation_targets.parquet",
+      "training_frozen": true
+    },
+    {
+      "operation": "count_read",
+      "purpose": "validation_check",
+      "n_cells": 3000,
+      "partitions": {
+        "train": 3000
+      },
+      "training_frozen": true
+    },
+    {
+      "operation": "count_read",
+      "purpose": "validation_check",
+      "n_cells": 633,
+      "partitions": {
+        "validation": 633
+      },
+      "training_frozen": true
+    }
+  ],
+  "checks": [
+    {
+      "command": "python -m ruff check .",
+      "returncode": 0,
+      "output": "All checks passed!\n"
+    },
+    {
+      "command": "python -m ruff format --check .",
+      "returncode": 0,
+      "output": "53 files already formatted\n"
+    },
+    {
+      "command": "python -m pytest",
+      "returncode": 0,
+      "output": "============================= test session starts ==============================\nplatform darwin -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0\nrootdir: /Users/nsingh253/school/genomic/cis-regulatory-expression-prediction\nconfigfile: pyproject.toml\ntestpaths: tests\nplugins: zarr-3.1.6\ncollected 59 items\n\ntests/test_import.py .                                                   [  1%]\ntests/test_phase1.py ................                                    [ 28%]\ntests/test_phase2.py ..............                                      [ 52%]\ntests/test_phase2b.py ........                                           [ 66%]\ntests/test_phase3.py ...............                                     [ 91%]\ntests/test_recovery.py .....                                             [100%]\n\n=============================== warnings summary ===============================\ntests/test_phase2b.py::test_adversarial_heldout_cannot_change_training_trajectory_selection_or_curves\ntests/test_phase2b.py::test_adversarial_heldout_cannot_change_training_trajectory_selection_or_curves\ntests/test_phase2b.py::test_backed_heldout_mutation_leaves_training_derivations_identical\ntests/test_phase2b.py::test_backed_heldout_mutation_leaves_training_derivations_identical\n  /Users/nsingh253/school/genomic/cis-regulatory-expression-prediction/.venv/lib/python3.11/site-packages/numpy/_core/fromnumeric.py:54: FutureWarning: 'Series.swapaxes' is deprecated and will be removed in a future version. Please use 'Series.transpose' instead.\n    return bound(*args, **kwds)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n======================== 59 passed, 4 warnings in 8.87s ========================\n"
+    },
+    {
+      "command": "python -m pip check",
+      "returncode": 0,
+      "output": "No broken requirements found.\n"
+    }
+  ]
+}

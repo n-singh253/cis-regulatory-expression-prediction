@@ -1,0 +1,55 @@
+{
+  "status": "passed",
+  "figures": {
+    "results/phase3/figures/01_per_gene_change_r2.png": {
+      "bytes": 146224,
+      "sha256": "ec078236063559bcb46539660f37307d98184672c7bcb6bb82d2cb2241b17d6f"
+    },
+    "results/phase3/figures/02_aggregate_r2.png": {
+      "bytes": 62527,
+      "sha256": "da451b5e6ce6c64f64d2f50900d26640e6d4ce8155986ebe5ee14ffa3416c7cb"
+    },
+    "results/phase3/figures/03_per_gene_change_mse.png": {
+      "bytes": 59811,
+      "sha256": "3c4373abe0d9ed38392e1638f9a2281cd6cdb78a1bd55d823e66a3c95150c160"
+    },
+    "results/phase3/figures/04_target_prediction_scatter.png": {
+      "bytes": 517745,
+      "sha256": "4b28ee0bf8234e73408817db41588ac42493436d9b0163cbfbb0c73c0ea6b8c4"
+    },
+    "results/phase3/figures/05_rna_increment.png": {
+      "bytes": 103501,
+      "sha256": "6339d446d9fa2ecc2caa969369a9eb57fa731c39737e7fba8a1f2e8c6709ef48"
+    },
+    "results/phase3/figures/06_pseudotime_rna.png": {
+      "bytes": 102786,
+      "sha256": "8a83dd02d195bcb642c0fd5a96f0516448594d44b2482f6c77187d013da5a977"
+    },
+    "results/phase3/figures/07_circularity_controls.png": {
+      "bytes": 162063,
+      "sha256": "6390a0c8ff80c07bb0e1c6b82dd7928d7cd24df90d972534111ca4f5c5d503b8"
+    },
+    "results/phase3/figures/08_residual_pseudotime.png": {
+      "bytes": 628950,
+      "sha256": "2376919206b44394ff1bdf8af4f00ef8282092921d77ce6d2f8f78a89b9c0fcf"
+    },
+    "results/phase3/figures/09_future_expression.png": {
+      "bytes": 165584,
+      "sha256": "ca6febb0583880fa5334ced335ce11f9ea6a53912c0bff942404c10265a4d6d0"
+    }
+  },
+  "themes_reviewed": 9,
+  "checks": [
+    "all axes, titles and legends reviewed",
+    "gene-label overlap corrected with keyed legends",
+    "MSE logarithmic axis clearly labeled",
+    "R2 heatmap uses four decimals; negative values retained",
+    "inferred change and future tasks labeled separately",
+    "M5 excluded from learned performance figures",
+    "no test predictions or distributions plotted"
+  ],
+  "formats": [
+    "180 dpi PNG",
+    "PDF"
+  ]
+}
