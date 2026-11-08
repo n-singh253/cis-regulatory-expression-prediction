@@ -1,0 +1,170 @@
+{
+  "trajectory": {
+    "status": "scientifically_blocked",
+    "gate": {
+      "passed": false,
+      "checks": {
+        "minimum_training_TAC": true,
+        "minimum_training_hair_shaft": true,
+        "root_component_coverage": true,
+        "terminal_population_separation": false,
+        "terminal_module_trend": true,
+        "individual_terminal_trends": true,
+        "root_direction_agreement": false,
+        "stability_comparisons_available": true,
+        "median_stability": false,
+        "minimum_stability": false
+      },
+      "n_training_TAC": 311,
+      "n_training_hair_shaft": 794,
+      "root_component_fraction": 1.0,
+      "population_separation": 0.07955384254455566,
+      "terminal_module_rho": 0.9233082706766916,
+      "individual_marker_rhos": {
+        "Wnt3": 0.6897330311011016,
+        "Krt31": 0.8409332227183424,
+        "Krt32": 0.6373292741535893,
+        "Krt33a": 0.8340021343241082,
+        "Krt35": 0.6601503759398496,
+        "Krt86": 0.6560657050704432
+      },
+      "median_stability_rho": 0.6812922662820685,
+      "minimum_stability_rho": 0.48901424419731915
+    },
+    "root": {
+      "row": 195,
+      "cell_id": "R1.26.R2.01.R3.38.P1.56__skin.late.anagen",
+      "population": "TAC-1",
+      "kind": "medoid",
+      "population_early_score": 0.03327310085296631,
+      "cell_early_minus_terminal": 0.03327310085296631
+    },
+    "roots_considered": [
+      {
+        "row": 195,
+        "cell_id": "R1.26.R2.01.R3.38.P1.56__skin.late.anagen",
+        "population": "TAC-1",
+        "kind": "medoid",
+        "population_early_score": 0.03327310085296631,
+        "cell_early_minus_terminal": 0.03327310085296631
+      },
+      {
+        "row": 117,
+        "cell_id": "R1.14.R2.59.R3.35.P1.53__skin.late.anagen",
+        "population": "TAC-1",
+        "kind": "alternative",
+        "population_early_score": 0.03327310085296631,
+        "cell_early_minus_terminal": 0.03327310085296631
+      },
+      {
+        "row": 873,
+        "cell_id": "R1.78.R2.37.R3.84.P1.54__skin.late.anagen",
+        "population": "TAC-1",
+        "kind": "alternative",
+        "population_early_score": 0.03327310085296631,
+        "cell_early_minus_terminal": 0.03327310085296631
+      },
+      {
+        "row": 346,
+        "cell_id": "R1.37.R2.04.R3.80.P1.56__skin.late.anagen",
+        "population": "TAC-2",
+        "kind": "medoid",
+        "population_early_score": 0.03327310085296631,
+        "cell_early_minus_terminal": 4.009005546569824
+      },
+      {
+        "row": 525,
+        "cell_id": "R1.50.R2.75.R3.09.P1.53__skin.late.anagen",
+        "population": "TAC-2",
+        "kind": "alternative",
+        "population_early_score": 0.03327310085296631,
+        "cell_early_minus_terminal": 1.282357096672058
+      },
+      {
+        "row": 1003,
+        "cell_id": "R1.88.R2.85.R3.68.P1.53__skin.late.anagen",
+        "population": "TAC-2",
+        "kind": "alternative",
+        "population_early_score": 0.03327310085296631,
+        "cell_early_minus_terminal": 3.7711679935455322
+      }
+    ],
+    "chosen_root_marker_expression": {
+      "Dlx3": 0.0,
+      "Shh": 0.0,
+      "Wnt3": 0.0,
+      "Krt31": 0.0,
+      "Krt32": 0.0,
+      "Krt33a": 0.0,
+      "Krt35": 0.0,
+      "Krt86": 0.0,
+      "Lef1": 3.7119009494781494,
+      "Hoxc13": 0.0,
+      "Mki67": 0.0,
+      "Top2a": 2.8966586589813232,
+      "Pcna": 0.0,
+      "Cenpf": 0.0
+    },
+    "root_errors": [],
+    "scale": {
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "primary_training_cells": 1105,
+    "primary_population_counts": {
+      "Hair Shaft-cuticle.cortex": 794,
+      "TAC-1": 229,
+      "TAC-2": 82
+    },
+    "candidate_training_cells": 4846,
+    "excluded_training_cells": 3741,
+    "branching": "Terminal-anchor support distinguishes annotated endpoints; not independently observed fates.",
+    "projection_distance_threshold": 10.968605239868166,
+    "no_biological_replicates": true,
+    "test_expression_accessed": false
+  },
+  "targets": {
+    "status": "scientifically_blocked",
+    "reason": "Prespecified Stage 2A gate failed"
+  },
+  "fingerprint": "26e43c6ed906da9dc70cc61af17ae665b7aa2db583fc0415c1fcd8dce6f6afd4",
+  "versions": {
+    "python": "3.11.18",
+    "anndata": "0.12.19",
+    "scanpy": "1.11.5",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "umap-learn": "0.5.12",
+    "pandas": "2.3.3",
+    "pyarrow": "26.0.1"
+  },
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "validation_projection": {
+    "n_cells": 1039,
+    "eligible_cells": 197,
+    "reliable_projection_fraction": 0.737247353224254,
+    "median_dispersion": 0.11465679013508291,
+    "median_distance": 7.529532432556152
+  },
+  "raw_and_phase1_unchanged": true,
+  "access_log": [
+    {
+      "purpose": "fit",
+      "n_cells": 4846,
+      "partitions": {
+        "train": 4846
+      },
+      "training_frozen": false
+    },
+    {
+      "purpose": "projection",
+      "n_cells": 1039,
+      "partitions": {
+        "validation": 1039
+      },
+      "training_frozen": false
+    }
+  ],
+  "elapsed_seconds": 9.458232583012432
+}

@@ -8,6 +8,7 @@ fonttools==4.68.0
 formulaic==1.2.2
 google-crc32c==1.9.0
 h5py==3.16.0
+igraph==1.0.0
 iniconfig==2.3.1
 interface_meta==2.0.1
 joblib==1.6.0
@@ -26,6 +27,7 @@ pandas==2.3.3
 patsy==1.0.3
 pillow==13.0.0
 pluggy==1.7.0
+pyarrow==26.0.1
 Pygments==2.21.0
 pynndescent==0.7.0
 pyparsing==3.3.3
@@ -41,6 +43,7 @@ scverse-misc==0.0.3
 seaborn==0.13.2
 session-info2==0.4.1
 statsmodels==0.15.0
+texttable==1.7.2
 threadpoolctl==3.8.0
 tqdm==4.70.1
 typing_extensions==4.16.0

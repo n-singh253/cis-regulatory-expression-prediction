@@ -1,0 +1,6 @@
+{
+  "status": "not_run",
+  "reason": "Stage 2A scientific gate failed",
+  "numeric_target_diagnostics_computed": false,
+  "structural_caveat": "Frozen reference targets would be deterministic from pseudotime, branch, reference fold, and (for change) current expression."
+}

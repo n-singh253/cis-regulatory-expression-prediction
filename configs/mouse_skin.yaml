@@ -1,4 +1,4 @@
-# Phase 1 exploratory defaults; biological QC thresholds remain unset.
+# Phase 1 defaults preserved; Phase 2 operational criteria are prespecified, not biological truths.
 dataset:
   name: mouse_skin
   accession: GSE140203
@@ -54,3 +54,47 @@ execution:
   memory_budget_gib: 8
   chunk_cells: 1024
   biological_qc_policy: report_only
+phase2:
+  seed: 42
+  split:
+    group_key: null
+    fractions:
+    - 0.7
+    - 0.15
+    - 0.15
+  rna:
+    n_hvg: 2000
+    n_components: 30
+  neighbors:
+  - 15
+  - 30
+  - 50
+  primary_neighbors: 30
+  branch_minimum_probability: 0.6
+  projection:
+    neighbors: 15
+    maximum_dispersion: 0.15
+  gate:
+    minimum_population_cells: 100
+    minimum_root_component_fraction: 0.9
+    minimum_population_separation: 0.15
+    minimum_module_rho: 0.5
+    minimum_marker_rho: 0.3
+    minimum_median_stability: 0.8
+    minimum_stability: 0.6
+  gene_selection:
+    minimum_detection_rate: 0.05
+    minimum_expressing_cells: 50
+    minimum_amplitude: 0.25
+    maximum_candidates: 50
+    minimum_curve_variance: 0.0001
+  reference:
+    bandwidth: 0.05
+    minimum_cells: 30
+    minimum_effective: 20
+    minimum_each_side: 5
+  horizons:
+  - 0.05
+  - 0.1
+  - 0.15
+  main_horizon: 0.1

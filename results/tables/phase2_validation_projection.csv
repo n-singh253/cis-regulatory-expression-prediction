@@ -1,0 +1,9 @@
+cell_type,eligible,n_cells
+Hair Shaft-cuticle.cortex,False,19
+Hair Shaft-cuticle.cortex,True,151
+IRS,False,97
+Medulla,False,136
+TAC-1,False,460
+TAC-1,True,30
+TAC-2,False,130
+TAC-2,True,16

@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "fingerprint": "26e43c6ed906da9dc70cc61af17ae665b7aa2db583fc0415c1fcd8dce6f6afd4",
+  "fresh_fit_arrays_reproduced": true,
+  "frozen_partition_bytes_unchanged": true,
+  "root_id_reproduced": "R1.26.R2.01.R3.38.P1.56__skin.late.anagen",
+  "cache_reused_without_rewriting": true,
+  "targets_only_command_rejected": true,
+  "raw_and_phase1_unchanged": true,
+  "elapsed_seconds": 21.73050725000212
+}

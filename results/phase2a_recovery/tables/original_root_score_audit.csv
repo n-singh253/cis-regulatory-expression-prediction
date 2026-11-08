@@ -1,0 +1,3 @@
+population,n_cells,median_early_minus_terminal,upper_quartile_threshold,cells_meeting_tied_quantile
+TAC-1,229,0.03327307105064392,0.03327307105064392,206
+TAC-2,82,0.03327307105064392,1.203965425491333,21

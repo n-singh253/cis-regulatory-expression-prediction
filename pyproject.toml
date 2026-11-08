@@ -21,10 +21,12 @@ dependencies = [
     "PyYAML>=6.0.2,<7",
     "umap-learn>=0.5.7,<0.6",
     "threadpoolctl>=3.5,<4",
+    "pyarrow>=26,<27",
 ]
 
 [project.optional-dependencies]
 dev = ["pytest>=8.3,<10", "ruff>=0.11,<1"]
+trajectory = ["igraph>=0.11,<2"]
 notebooks = ["jupyterlab>=4.3,<5", "ipykernel>=6.29,<8"]
 
 [tool.setuptools.packages.find]

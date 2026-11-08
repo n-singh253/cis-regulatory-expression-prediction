@@ -1,0 +1,144 @@
+{
+  "artifact_validation": "passed",
+  "scientific_decision": "PASS",
+  "fingerprint": "4d9550d7eda539b09180666b622985b12a2efb2516450d325d89d8e6b322da54",
+  "original_experiment_and_sources_unchanged": true,
+  "frozen_test_membership_preserved": true,
+  "no_validation_or_test_expression_reads": true,
+  "all_eight_experiments_disclosed": true,
+  "no_targets_generated": true,
+  "original_gates_unchanged": true,
+  "candidate_checks": [
+    {
+      "experiment": "tac1_to_hair_shaft",
+      "all_annotated_training_cells_retained_before_graph": true,
+      "training_only_fit_ids": true,
+      "PCA_scores_reconstructed": true,
+      "population_roots_reproduced": true,
+      "metric_definitions_recomputed": true,
+      "population_marker_measurements_verified": true
+    },
+    {
+      "experiment": "tac2_to_hair_shaft",
+      "all_annotated_training_cells_retained_before_graph": true,
+      "training_only_fit_ids": true,
+      "PCA_scores_reconstructed": true,
+      "population_roots_reproduced": true,
+      "metric_definitions_recomputed": true,
+      "population_marker_measurements_verified": true
+    },
+    {
+      "experiment": "tac1_to_irs",
+      "all_annotated_training_cells_retained_before_graph": true,
+      "training_only_fit_ids": true,
+      "PCA_scores_reconstructed": true,
+      "population_roots_reproduced": true,
+      "metric_definitions_recomputed": true,
+      "population_marker_measurements_verified": true
+    },
+    {
+      "experiment": "tac2_to_irs",
+      "all_annotated_training_cells_retained_before_graph": true,
+      "training_only_fit_ids": true,
+      "PCA_scores_reconstructed": true,
+      "population_roots_reproduced": true,
+      "metric_definitions_recomputed": true,
+      "population_marker_measurements_verified": true
+    },
+    {
+      "experiment": "tac1_to_medulla",
+      "all_annotated_training_cells_retained_before_graph": true,
+      "training_only_fit_ids": true,
+      "PCA_scores_reconstructed": true,
+      "population_roots_reproduced": true,
+      "metric_definitions_recomputed": true,
+      "population_marker_measurements_verified": true
+    },
+    {
+      "experiment": "tac2_to_medulla",
+      "all_annotated_training_cells_retained_before_graph": true,
+      "training_only_fit_ids": true,
+      "PCA_scores_reconstructed": true,
+      "population_roots_reproduced": true,
+      "metric_definitions_recomputed": true,
+      "population_marker_measurements_verified": true
+    },
+    {
+      "experiment": "combined_tacs_hair_root_tac1",
+      "all_annotated_training_cells_retained_before_graph": true,
+      "training_only_fit_ids": true,
+      "PCA_scores_reconstructed": true,
+      "population_roots_reproduced": true,
+      "metric_definitions_recomputed": true,
+      "population_marker_measurements_verified": true
+    },
+    {
+      "experiment": "combined_tacs_hair_root_tac2",
+      "all_annotated_training_cells_retained_before_graph": true,
+      "training_only_fit_ids": true,
+      "PCA_scores_reconstructed": true,
+      "population_roots_reproduced": true,
+      "metric_definitions_recomputed": true,
+      "population_marker_measurements_verified": true
+    }
+  ],
+  "figures": [
+    "results/phase2a_recovery/figures/candidate_comparison.png",
+    "results/phase2a_recovery/figures/cell_selection_audit.png",
+    "results/phase2a_recovery/figures/combined_tacs_hair_root_tac1.png",
+    "results/phase2a_recovery/figures/combined_tacs_hair_root_tac2.png",
+    "results/phase2a_recovery/figures/joint_training_paga.png",
+    "results/phase2a_recovery/figures/population_markers.png",
+    "results/phase2a_recovery/figures/tac1_to_hair_shaft.png",
+    "results/phase2a_recovery/figures/tac1_to_irs.png",
+    "results/phase2a_recovery/figures/tac1_to_medulla.png",
+    "results/phase2a_recovery/figures/tac2_to_hair_shaft.png",
+    "results/phase2a_recovery/figures/tac2_to_irs.png",
+    "results/phase2a_recovery/figures/tac2_to_medulla.png"
+  ],
+  "checks": {
+    "ruff check .": {
+      "exit_code": 0,
+      "output": "All checks passed!\n"
+    },
+    "ruff format --check .": {
+      "exit_code": 0,
+      "output": "39 files already formatted\n"
+    },
+    "pytest -q": {
+      "exit_code": 0,
+      "output": "....................................                                     [100%]\n36 passed in 7.85s\n"
+    },
+    "pip check": {
+      "exit_code": 0,
+      "output": "No broken requirements found.\n"
+    }
+  },
+  "fresh_fit_reproducibility": {
+    "status": "passed",
+    "fingerprint": "4d9550d7eda539b09180666b622985b12a2efb2516450d325d89d8e6b322da54",
+    "all_eight_fresh_fits_reproduced": true,
+    "cache_reused_without_rewriting": true,
+    "original_experiment_and_sources_unchanged": true,
+    "test_membership_unchanged": true,
+    "elapsed_seconds": 22.370705374982208
+  },
+  "visual_review": {
+    "status": "passed",
+    "reviewed_figures": [
+      "results/phase2a_recovery/figures/candidate_comparison.png",
+      "results/phase2a_recovery/figures/cell_selection_audit.png",
+      "results/phase2a_recovery/figures/combined_tacs_hair_root_tac1.png",
+      "results/phase2a_recovery/figures/combined_tacs_hair_root_tac2.png",
+      "results/phase2a_recovery/figures/joint_training_paga.png",
+      "results/phase2a_recovery/figures/population_markers.png",
+      "results/phase2a_recovery/figures/tac1_to_hair_shaft.png",
+      "results/phase2a_recovery/figures/tac1_to_irs.png",
+      "results/phase2a_recovery/figures/tac1_to_medulla.png",
+      "results/phase2a_recovery/figures/tac2_to_hair_shaft.png",
+      "results/phase2a_recovery/figures/tac2_to_irs.png",
+      "results/phase2a_recovery/figures/tac2_to_medulla.png"
+    ],
+    "notes": "All 12 figures reviewed using individual images and an overview contact sheet. The primary candidate, original selection funnel, population markers and PAGA were inspected individually; labels, legends, stability thresholds, complete candidate matrix and missing marker handling checked."
+  }
+}

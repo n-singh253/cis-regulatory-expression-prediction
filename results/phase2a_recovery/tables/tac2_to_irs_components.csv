@@ -1,0 +1,7 @@
+component,population,n_cells,root_component,neighbors
+0,IRS,450,True,15
+0,TAC-2,677,True,15
+0,IRS,450,True,30
+0,TAC-2,677,True,30
+0,IRS,450,True,50
+0,TAC-2,677,True,50

@@ -1,0 +1,121 @@
+population,partition,stage,n_cells,operation_applied,note
+TAC-1,train,available,3270.0,False,
+TAC-1,train,candidate_lineage,3270.0,True,
+TAC-1,train,training_split,2289.0,True,
+TAC-1,train,joint_graph_available,2289.0,False,
+TAC-1,train,branch_filter,229.0,True,
+TAC-1,train,root_component,229.0,True,
+TAC-1,train,projection_eligibility,229.0,False,
+TAC-1,train,final_trajectory,229.0,True,
+TAC-1,validation,available,3270.0,False,
+TAC-1,validation,candidate_lineage,3270.0,True,
+TAC-1,validation,validation_split,490.0,True,
+TAC-1,validation,joint_graph_available,490.0,False,
+TAC-1,validation,branch_filter,54.0,True,
+TAC-1,validation,root_component,54.0,False,
+TAC-1,validation,projection_eligibility,30.0,True,
+TAC-1,validation,final_trajectory,30.0,True,
+TAC-1,test,available,3270.0,False,
+TAC-1,test,candidate_lineage,3270.0,True,
+TAC-1,test,test_split,491.0,True,
+TAC-1,test,joint_graph_available,,False,test expression unopened; not evaluated
+TAC-1,test,branch_filter,,False,test expression unopened; not evaluated
+TAC-1,test,root_component,,False,test expression unopened; not evaluated
+TAC-1,test,projection_eligibility,,False,test expression unopened; not evaluated
+TAC-1,test,final_trajectory,,False,test expression unopened; not evaluated
+TAC-2,train,available,968.0,False,
+TAC-2,train,candidate_lineage,968.0,True,
+TAC-2,train,training_split,677.0,True,
+TAC-2,train,joint_graph_available,677.0,False,
+TAC-2,train,branch_filter,82.0,True,
+TAC-2,train,root_component,82.0,True,
+TAC-2,train,projection_eligibility,82.0,False,
+TAC-2,train,final_trajectory,82.0,True,
+TAC-2,validation,available,968.0,False,
+TAC-2,validation,candidate_lineage,968.0,True,
+TAC-2,validation,validation_split,146.0,True,
+TAC-2,validation,joint_graph_available,146.0,False,
+TAC-2,validation,branch_filter,21.0,True,
+TAC-2,validation,root_component,21.0,False,
+TAC-2,validation,projection_eligibility,16.0,True,
+TAC-2,validation,final_trajectory,16.0,True,
+TAC-2,test,available,968.0,False,
+TAC-2,test,candidate_lineage,968.0,True,
+TAC-2,test,test_split,145.0,True,
+TAC-2,test,joint_graph_available,,False,test expression unopened; not evaluated
+TAC-2,test,branch_filter,,False,test expression unopened; not evaluated
+TAC-2,test,root_component,,False,test expression unopened; not evaluated
+TAC-2,test,projection_eligibility,,False,test expression unopened; not evaluated
+TAC-2,test,final_trajectory,,False,test expression unopened; not evaluated
+Hair Shaft-cuticle.cortex,train,available,1135.0,False,
+Hair Shaft-cuticle.cortex,train,candidate_lineage,1135.0,True,
+Hair Shaft-cuticle.cortex,train,training_split,794.0,True,
+Hair Shaft-cuticle.cortex,train,joint_graph_available,794.0,False,
+Hair Shaft-cuticle.cortex,train,branch_filter,794.0,True,
+Hair Shaft-cuticle.cortex,train,root_component,794.0,True,
+Hair Shaft-cuticle.cortex,train,projection_eligibility,794.0,False,
+Hair Shaft-cuticle.cortex,train,final_trajectory,794.0,True,
+Hair Shaft-cuticle.cortex,validation,available,1135.0,False,
+Hair Shaft-cuticle.cortex,validation,candidate_lineage,1135.0,True,
+Hair Shaft-cuticle.cortex,validation,validation_split,170.0,True,
+Hair Shaft-cuticle.cortex,validation,joint_graph_available,170.0,False,
+Hair Shaft-cuticle.cortex,validation,branch_filter,170.0,True,
+Hair Shaft-cuticle.cortex,validation,root_component,170.0,False,
+Hair Shaft-cuticle.cortex,validation,projection_eligibility,151.0,True,
+Hair Shaft-cuticle.cortex,validation,final_trajectory,151.0,True,
+Hair Shaft-cuticle.cortex,test,available,1135.0,False,
+Hair Shaft-cuticle.cortex,test,candidate_lineage,1135.0,True,
+Hair Shaft-cuticle.cortex,test,test_split,171.0,True,
+Hair Shaft-cuticle.cortex,test,joint_graph_available,,False,test expression unopened; not evaluated
+Hair Shaft-cuticle.cortex,test,branch_filter,,False,test expression unopened; not evaluated
+Hair Shaft-cuticle.cortex,test,root_component,,False,test expression unopened; not evaluated
+Hair Shaft-cuticle.cortex,test,projection_eligibility,,False,test expression unopened; not evaluated
+Hair Shaft-cuticle.cortex,test,final_trajectory,,False,test expression unopened; not evaluated
+IRS,train,available,643.0,False,
+IRS,train,candidate_lineage,643.0,True,
+IRS,train,training_split,450.0,True,
+IRS,train,joint_graph_available,450.0,False,
+IRS,train,branch_filter,0.0,True,
+IRS,train,root_component,0.0,True,
+IRS,train,projection_eligibility,0.0,False,
+IRS,train,final_trajectory,0.0,True,
+IRS,validation,available,643.0,False,
+IRS,validation,candidate_lineage,643.0,True,
+IRS,validation,validation_split,97.0,True,
+IRS,validation,joint_graph_available,97.0,False,
+IRS,validation,branch_filter,0.0,True,
+IRS,validation,root_component,0.0,False,
+IRS,validation,projection_eligibility,0.0,True,
+IRS,validation,final_trajectory,0.0,True,
+IRS,test,available,643.0,False,
+IRS,test,candidate_lineage,643.0,True,
+IRS,test,test_split,96.0,True,
+IRS,test,joint_graph_available,,False,test expression unopened; not evaluated
+IRS,test,branch_filter,,False,test expression unopened; not evaluated
+IRS,test,root_component,,False,test expression unopened; not evaluated
+IRS,test,projection_eligibility,,False,test expression unopened; not evaluated
+IRS,test,final_trajectory,,False,test expression unopened; not evaluated
+Medulla,train,available,908.0,False,
+Medulla,train,candidate_lineage,908.0,True,
+Medulla,train,training_split,636.0,True,
+Medulla,train,joint_graph_available,636.0,False,
+Medulla,train,branch_filter,0.0,True,
+Medulla,train,root_component,0.0,True,
+Medulla,train,projection_eligibility,0.0,False,
+Medulla,train,final_trajectory,0.0,True,
+Medulla,validation,available,908.0,False,
+Medulla,validation,candidate_lineage,908.0,True,
+Medulla,validation,validation_split,136.0,True,
+Medulla,validation,joint_graph_available,136.0,False,
+Medulla,validation,branch_filter,0.0,True,
+Medulla,validation,root_component,0.0,False,
+Medulla,validation,projection_eligibility,0.0,True,
+Medulla,validation,final_trajectory,0.0,True,
+Medulla,test,available,908.0,False,
+Medulla,test,candidate_lineage,908.0,True,
+Medulla,test,test_split,136.0,True,
+Medulla,test,joint_graph_available,,False,test expression unopened; not evaluated
+Medulla,test,branch_filter,,False,test expression unopened; not evaluated
+Medulla,test,root_component,,False,test expression unopened; not evaluated
+Medulla,test,projection_eligibility,,False,test expression unopened; not evaluated
+Medulla,test,final_trajectory,,False,test expression unopened; not evaluated

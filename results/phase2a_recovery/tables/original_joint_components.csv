@@ -1,0 +1,16 @@
+component,population,n_cells,root_component,neighbors
+0,Hair Shaft-cuticle.cortex,794,False,15
+0,IRS,450,False,15
+0,Medulla,636,False,15
+0,TAC-1,2289,False,15
+0,TAC-2,677,False,15
+0,Hair Shaft-cuticle.cortex,794,False,30
+0,IRS,450,False,30
+0,Medulla,636,False,30
+0,TAC-1,2289,False,30
+0,TAC-2,677,False,30
+0,Hair Shaft-cuticle.cortex,794,False,50
+0,IRS,450,False,50
+0,Medulla,636,False,50
+0,TAC-1,2289,False,50
+0,TAC-2,677,False,50

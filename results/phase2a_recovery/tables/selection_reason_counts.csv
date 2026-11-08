@@ -1,0 +1,10 @@
+cell_type,reason,n_cells
+Hair Shaft-cuticle.cortex,retained,794
+IRS,annotated_alternative_endpoint,450
+Medulla,annotated_alternative_endpoint,636
+TAC-1,hair_not_leading_at_all_k,1130
+TAC-1,hair_probability_below_0.60,930
+TAC-1,retained,229
+TAC-2,hair_not_leading_at_all_k,308
+TAC-2,hair_probability_below_0.60,287
+TAC-2,retained,82

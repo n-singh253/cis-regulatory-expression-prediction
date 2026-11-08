@@ -1,0 +1,696 @@
+{
+  "decision": "PASS",
+  "recommended_experiment": "tac1_to_hair_shaft",
+  "experiments": [
+    {
+      "passed": true,
+      "checks": {
+        "minimum_root_population": true,
+        "minimum_endpoint_population": true,
+        "root_component_coverage": true,
+        "endpoint_separation": true,
+        "median_stability": true,
+        "minimum_stability": true,
+        "all_comparisons_available": true,
+        "all_root_directions_agree": true,
+        "terminal_module_trend": true,
+        "two_individual_terminal_trends": true,
+        "population_cycling_corroboration": true,
+        "population_terminal_enrichment": true
+      },
+      "n_cells": 3083,
+      "root_cells": 2289,
+      "endpoint_cells": 794,
+      "root_component_fraction": 1.0,
+      "endpoint_separation": 0.3670014292001724,
+      "median_stability": 0.9219856695426418,
+      "minimum_stability": 0.7263021741556458,
+      "module_rho": 0.8766917293233082,
+      "individual_marker_rhos": {
+        "Wnt3": 0.665663405501278,
+        "Krt31": 0.7063004842669196,
+        "Krt32": 0.5227627601579373,
+        "Krt33a": 0.6201953663373703,
+        "Krt35": 0.8796992481203006,
+        "Krt86": 0.7281338445056985
+      },
+      "cycling_enrichment": {
+        "Mki67": 1.53709876537323,
+        "Top2a": 1.1480522155761719,
+        "Pcna": 0.14882910251617432,
+        "Cenpf": 0.573394238948822
+      },
+      "terminal_enrichment": {
+        "Wnt3": 0.14457674324512482,
+        "Krt31": 0.21466118097305298,
+        "Krt32": 0.03378930315375328,
+        "Krt33a": 0.13681772351264954,
+        "Krt35": 1.2996238470077515,
+        "Krt86": 0.08115652948617935
+      },
+      "root": {
+        "row": 117,
+        "cell_id": "R1.05.R2.28.R3.77.P1.55__skin.late.anagen",
+        "population": "TAC-1",
+        "kind": "medoid",
+        "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+      },
+      "roots_considered": [
+        {
+          "row": 117,
+          "cell_id": "R1.05.R2.28.R3.77.P1.55__skin.late.anagen",
+          "population": "TAC-1",
+          "kind": "medoid",
+          "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+        },
+        {
+          "row": 245,
+          "cell_id": "R1.10.R2.78.R3.54.P1.55__skin.late.anagen",
+          "population": "TAC-1",
+          "kind": "central_alternative_1",
+          "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+        },
+        {
+          "row": 2330,
+          "cell_id": "R1.75.R2.30.R3.38.P1.56__skin.late.anagen",
+          "population": "TAC-1",
+          "kind": "central_alternative_2",
+          "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+        }
+      ],
+      "errors": [],
+      "experiment": "tac1_to_hair_shaft",
+      "role": "primary_candidate",
+      "root_population": "TAC-1",
+      "endpoint": "Hair Shaft-cuticle.cortex"
+    },
+    {
+      "passed": false,
+      "checks": {
+        "minimum_root_population": true,
+        "minimum_endpoint_population": true,
+        "root_component_coverage": true,
+        "endpoint_separation": false,
+        "median_stability": true,
+        "minimum_stability": true,
+        "all_comparisons_available": true,
+        "all_root_directions_agree": true,
+        "terminal_module_trend": true,
+        "two_individual_terminal_trends": true,
+        "population_cycling_corroboration": true,
+        "population_terminal_enrichment": true
+      },
+      "n_cells": 1471,
+      "root_cells": 677,
+      "endpoint_cells": 794,
+      "root_component_fraction": 1.0,
+      "endpoint_separation": 0.10117486119270325,
+      "median_stability": 0.8598241787995899,
+      "minimum_stability": 0.7470132635266739,
+      "module_rho": 0.932330827067669,
+      "individual_marker_rhos": {
+        "Wnt3": 0.8256662560996474,
+        "Krt31": 0.8112475228974098,
+        "Krt32": 0.5855621826444428,
+        "Krt33a": 0.8592271516193553,
+        "Krt35": 0.7473684210526315,
+        "Krt86": 0.6872991912150339
+      },
+      "cycling_enrichment": {
+        "Mki67": 0.8459404706954956,
+        "Top2a": 0.7703568935394287,
+        "Pcna": 0.08618178963661194,
+        "Cenpf": 0.2520870566368103
+      },
+      "terminal_enrichment": {
+        "Wnt3": 0.10079001635313034,
+        "Krt31": 0.21015454828739166,
+        "Krt32": 0.03629034012556076,
+        "Krt33a": 0.14081314206123352,
+        "Krt35": 1.327152967453003,
+        "Krt86": 0.0815700814127922
+      },
+      "root": {
+        "row": 1123,
+        "cell_id": "R1.75.R2.51.R3.56.P1.54__skin.late.anagen",
+        "population": "TAC-2",
+        "kind": "medoid",
+        "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+      },
+      "roots_considered": [
+        {
+          "row": 1123,
+          "cell_id": "R1.75.R2.51.R3.56.P1.54__skin.late.anagen",
+          "population": "TAC-2",
+          "kind": "medoid",
+          "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+        },
+        {
+          "row": 131,
+          "cell_id": "R1.12.R2.15.R3.74.P1.53__skin.late.anagen",
+          "population": "TAC-2",
+          "kind": "central_alternative_1",
+          "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+        },
+        {
+          "row": 1074,
+          "cell_id": "R1.72.R2.73.R3.41.P1.54__skin.late.anagen",
+          "population": "TAC-2",
+          "kind": "central_alternative_2",
+          "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+        }
+      ],
+      "errors": [],
+      "experiment": "tac2_to_hair_shaft",
+      "role": "primary_candidate",
+      "root_population": "TAC-2",
+      "endpoint": "Hair Shaft-cuticle.cortex"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "minimum_root_population": true,
+        "minimum_endpoint_population": true,
+        "root_component_coverage": true,
+        "endpoint_separation": true,
+        "median_stability": true,
+        "minimum_stability": true,
+        "all_comparisons_available": true,
+        "all_root_directions_agree": true,
+        "terminal_module_trend": true,
+        "two_individual_terminal_trends": true,
+        "population_cycling_corroboration": true,
+        "population_terminal_enrichment": true
+      },
+      "n_cells": 2739,
+      "root_cells": 2289,
+      "endpoint_cells": 450,
+      "root_component_fraction": 1.0,
+      "endpoint_separation": 0.36984482407569885,
+      "median_stability": 0.8848356336678931,
+      "minimum_stability": 0.8564606354220523,
+      "module_rho": 0.9639097744360902,
+      "individual_marker_rhos": {
+        "Gata3": 0.7398496240601502,
+        "Krt71": 0.9593984962406013,
+        "Krt25": 0.9924812030075187,
+        "Krt27": 0.8288830973537774,
+        "Krt28": 0.9443609022556391
+      },
+      "cycling_enrichment": {
+        "Mki67": 1.1763834953308105,
+        "Top2a": 1.1665652990341187,
+        "Pcna": 0.14385083317756653,
+        "Cenpf": 0.5002154111862183
+      },
+      "terminal_enrichment": {
+        "Gata3": 0.6015302538871765,
+        "Krt71": 2.689249038696289,
+        "Krt25": 1.8189985752105713,
+        "Krt27": 0.4483054578304291,
+        "Krt28": 1.0433944463729858
+      },
+      "root": {
+        "row": 100,
+        "cell_id": "R1.05.R2.37.R3.18.P1.54__skin.late.anagen",
+        "population": "TAC-1",
+        "kind": "medoid",
+        "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+      },
+      "roots_considered": [
+        {
+          "row": 100,
+          "cell_id": "R1.05.R2.37.R3.18.P1.54__skin.late.anagen",
+          "population": "TAC-1",
+          "kind": "medoid",
+          "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+        },
+        {
+          "row": 203,
+          "cell_id": "R1.11.R2.18.R3.28.P1.55__skin.late.anagen",
+          "population": "TAC-1",
+          "kind": "central_alternative_1",
+          "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+        },
+        {
+          "row": 2070,
+          "cell_id": "R1.75.R2.87.R3.62.P1.56__skin.late.anagen",
+          "population": "TAC-1",
+          "kind": "central_alternative_2",
+          "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+        }
+      ],
+      "errors": [],
+      "experiment": "tac1_to_irs",
+      "role": "primary_candidate",
+      "root_population": "TAC-1",
+      "endpoint": "IRS"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "minimum_root_population": true,
+        "minimum_endpoint_population": true,
+        "root_component_coverage": true,
+        "endpoint_separation": true,
+        "median_stability": true,
+        "minimum_stability": true,
+        "all_comparisons_available": true,
+        "all_root_directions_agree": true,
+        "terminal_module_trend": true,
+        "two_individual_terminal_trends": true,
+        "population_cycling_corroboration": true,
+        "population_terminal_enrichment": true
+      },
+      "n_cells": 1127,
+      "root_cells": 677,
+      "endpoint_cells": 450,
+      "root_component_fraction": 1.0,
+      "endpoint_separation": 0.1565295159816742,
+      "median_stability": 0.9160505992529495,
+      "minimum_stability": 0.7863867357384242,
+      "module_rho": 0.8285714285714285,
+      "individual_marker_rhos": {
+        "Gata3": -0.17293233082706763,
+        "Krt71": 0.8932330827067668,
+        "Krt25": 0.6421052631578947,
+        "Krt27": 0.7609022556390977,
+        "Krt28": 0.7699248120300751
+      },
+      "cycling_enrichment": {
+        "Mki67": 0.48522520065307617,
+        "Top2a": 0.7888699769973755,
+        "Pcna": 0.08120351284742355,
+        "Cenpf": 0.17890827357769012
+      },
+      "terminal_enrichment": {
+        "Gata3": 0.1769358515739441,
+        "Krt71": 2.6665220260620117,
+        "Krt25": 1.4079160690307617,
+        "Krt27": 0.12019908428192139,
+        "Krt28": 0.33795130252838135
+      },
+      "root": {
+        "row": 858,
+        "cell_id": "R1.77.R2.07.R3.49.P1.55__skin.late.anagen",
+        "population": "TAC-2",
+        "kind": "medoid",
+        "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+      },
+      "roots_considered": [
+        {
+          "row": 858,
+          "cell_id": "R1.77.R2.07.R3.49.P1.55__skin.late.anagen",
+          "population": "TAC-2",
+          "kind": "medoid",
+          "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+        },
+        {
+          "row": 97,
+          "cell_id": "R1.13.R2.80.R3.39.P1.54__skin.late.anagen",
+          "population": "TAC-2",
+          "kind": "central_alternative_1",
+          "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+        },
+        {
+          "row": 845,
+          "cell_id": "R1.75.R2.51.R3.56.P1.54__skin.late.anagen",
+          "population": "TAC-2",
+          "kind": "central_alternative_2",
+          "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+        }
+      ],
+      "errors": [],
+      "experiment": "tac2_to_irs",
+      "role": "primary_candidate",
+      "root_population": "TAC-2",
+      "endpoint": "IRS"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "minimum_root_population": true,
+        "minimum_endpoint_population": true,
+        "root_component_coverage": true,
+        "endpoint_separation": true,
+        "median_stability": true,
+        "minimum_stability": true,
+        "all_comparisons_available": true,
+        "all_root_directions_agree": true,
+        "terminal_module_trend": true,
+        "two_individual_terminal_trends": true,
+        "population_cycling_corroboration": true,
+        "population_terminal_enrichment": true
+      },
+      "n_cells": 2925,
+      "root_cells": 2289,
+      "endpoint_cells": 636,
+      "root_component_fraction": 1.0,
+      "endpoint_separation": 0.34694088995456696,
+      "median_stability": 0.853226177598086,
+      "minimum_stability": 0.6465435905683584,
+      "module_rho": 0.9172932330827066,
+      "individual_marker_rhos": {
+        "Foxq1": 0.7063261022174193,
+        "Tchh": 0.9218045112781955,
+        "Krt6a": -0.14749954961771086,
+        "Krt6b": null
+      },
+      "cycling_enrichment": {
+        "Mki67": 1.5532994270324707,
+        "Top2a": 1.091196060180664,
+        "Pcna": 0.15801964700222015,
+        "Cenpf": 0.5412036776542664
+      },
+      "terminal_enrichment": {
+        "Foxq1": 0.1816190481185913,
+        "Tchh": 2.849515914916992,
+        "Krt6a": -0.006437883712351322,
+        "Krt6b": 0.0
+      },
+      "root": {
+        "row": 2339,
+        "cell_id": "R1.79.R2.80.R3.20.P1.55__skin.late.anagen",
+        "population": "TAC-1",
+        "kind": "medoid",
+        "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+      },
+      "roots_considered": [
+        {
+          "row": 2339,
+          "cell_id": "R1.79.R2.80.R3.20.P1.55__skin.late.anagen",
+          "population": "TAC-1",
+          "kind": "medoid",
+          "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+        },
+        {
+          "row": 206,
+          "cell_id": "R1.10.R2.23.R3.13.P1.54__skin.late.anagen",
+          "population": "TAC-1",
+          "kind": "central_alternative_1",
+          "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+        },
+        {
+          "row": 2224,
+          "cell_id": "R1.76.R2.10.R3.80.P1.55__skin.late.anagen",
+          "population": "TAC-1",
+          "kind": "central_alternative_2",
+          "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+        }
+      ],
+      "errors": [],
+      "experiment": "tac1_to_medulla",
+      "role": "primary_candidate",
+      "root_population": "TAC-1",
+      "endpoint": "Medulla"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "minimum_root_population": true,
+        "minimum_endpoint_population": true,
+        "root_component_coverage": true,
+        "endpoint_separation": true,
+        "median_stability": true,
+        "minimum_stability": true,
+        "all_comparisons_available": true,
+        "all_root_directions_agree": true,
+        "terminal_module_trend": true,
+        "two_individual_terminal_trends": true,
+        "population_cycling_corroboration": true,
+        "population_terminal_enrichment": true
+      },
+      "n_cells": 1313,
+      "root_cells": 677,
+      "endpoint_cells": 636,
+      "root_component_fraction": 1.0,
+      "endpoint_separation": 0.4192656874656677,
+      "median_stability": 0.9592210143037485,
+      "minimum_stability": 0.8992718168151853,
+      "module_rho": 0.900751879699248,
+      "individual_marker_rhos": {
+        "Foxq1": 0.7742646428992305,
+        "Tchh": 0.9067669172932331,
+        "Krt6a": 0.08819243904225631,
+        "Krt6b": null
+      },
+      "cycling_enrichment": {
+        "Mki67": 0.8621410727500916,
+        "Top2a": 0.7135007381439209,
+        "Pcna": 0.09537233412265778,
+        "Cenpf": 0.21989654004573822
+      },
+      "terminal_enrichment": {
+        "Foxq1": 0.18328048288822174,
+        "Tchh": 2.5712335109710693,
+        "Krt6a": 0.0017062011174857616,
+        "Krt6b": 0.0
+      },
+      "root": {
+        "row": 367,
+        "cell_id": "R1.35.R2.74.R3.71.P1.55__skin.late.anagen",
+        "population": "TAC-2",
+        "kind": "medoid",
+        "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+      },
+      "roots_considered": [
+        {
+          "row": 367,
+          "cell_id": "R1.35.R2.74.R3.71.P1.55__skin.late.anagen",
+          "population": "TAC-2",
+          "kind": "medoid",
+          "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+        },
+        {
+          "row": 110,
+          "cell_id": "R1.12.R2.37.R3.57.P1.54__skin.late.anagen",
+          "population": "TAC-2",
+          "kind": "central_alternative_1",
+          "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+        },
+        {
+          "row": 953,
+          "cell_id": "R1.73.R2.25.R3.15.P1.54__skin.late.anagen",
+          "population": "TAC-2",
+          "kind": "central_alternative_2",
+          "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+        }
+      ],
+      "errors": [],
+      "experiment": "tac2_to_medulla",
+      "role": "primary_candidate",
+      "root_population": "TAC-2",
+      "endpoint": "Medulla"
+    },
+    {
+      "passed": false,
+      "checks": {
+        "minimum_root_population": true,
+        "minimum_endpoint_population": true,
+        "root_component_coverage": true,
+        "endpoint_separation": true,
+        "median_stability": false,
+        "minimum_stability": true,
+        "all_comparisons_available": true,
+        "all_root_directions_agree": true,
+        "terminal_module_trend": true,
+        "two_individual_terminal_trends": true,
+        "population_cycling_corroboration": true,
+        "population_terminal_enrichment": true
+      },
+      "n_cells": 3760,
+      "root_cells": 2289,
+      "endpoint_cells": 794,
+      "root_component_fraction": 1.0,
+      "endpoint_separation": 0.2648395150899887,
+      "median_stability": 0.7762818314210935,
+      "minimum_stability": 0.6549578535743826,
+      "module_rho": 0.8947368421052632,
+      "individual_marker_rhos": {
+        "Wnt3": 0.6972899473916102,
+        "Krt31": 0.4839828971831138,
+        "Krt32": 0.5125790700249905,
+        "Krt33a": 0.7362551923050255,
+        "Krt35": 0.9142857142857143,
+        "Krt86": 0.7729265741085489
+      },
+      "cycling_enrichment": {
+        "Mki67": 1.53709876537323,
+        "Top2a": 1.1480522155761719,
+        "Pcna": 0.14882910251617432,
+        "Cenpf": 0.573394238948822
+      },
+      "terminal_enrichment": {
+        "Wnt3": 0.14457674324512482,
+        "Krt31": 0.21466118097305298,
+        "Krt32": 0.03378930315375328,
+        "Krt33a": 0.13681772351264954,
+        "Krt35": 1.2996238470077515,
+        "Krt86": 0.08115652948617935
+      },
+      "root": {
+        "row": 1871,
+        "cell_id": "R1.52.R2.35.R3.72.P1.55__skin.late.anagen",
+        "population": "TAC-1",
+        "kind": "medoid",
+        "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+      },
+      "roots_considered": [
+        {
+          "row": 1871,
+          "cell_id": "R1.52.R2.35.R3.72.P1.55__skin.late.anagen",
+          "population": "TAC-1",
+          "kind": "medoid",
+          "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+        },
+        {
+          "row": 301,
+          "cell_id": "R1.11.R2.30.R3.55.P1.54__skin.late.anagen",
+          "population": "TAC-1",
+          "kind": "central_alternative_1",
+          "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+        },
+        {
+          "row": 2873,
+          "cell_id": "R1.75.R2.89.R3.43.P1.55__skin.late.anagen",
+          "population": "TAC-1",
+          "kind": "central_alternative_2",
+          "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+        }
+      ],
+      "errors": [],
+      "experiment": "combined_tacs_hair_root_tac1",
+      "role": "diagnostic_control",
+      "root_population": "TAC-1",
+      "endpoint": "Hair Shaft-cuticle.cortex"
+    },
+    {
+      "passed": false,
+      "checks": {
+        "minimum_root_population": true,
+        "minimum_endpoint_population": true,
+        "root_component_coverage": true,
+        "endpoint_separation": false,
+        "median_stability": false,
+        "minimum_stability": true,
+        "all_comparisons_available": true,
+        "all_root_directions_agree": false,
+        "terminal_module_trend": true,
+        "two_individual_terminal_trends": true,
+        "population_cycling_corroboration": true,
+        "population_terminal_enrichment": true
+      },
+      "n_cells": 3760,
+      "root_cells": 677,
+      "endpoint_cells": 794,
+      "root_component_fraction": 1.0,
+      "endpoint_separation": 0.028655096888542175,
+      "median_stability": 0.7802391481643027,
+      "minimum_stability": 0.6129228922486244,
+      "module_rho": 0.8706766917293233,
+      "individual_marker_rhos": {
+        "Wnt3": 0.8436090225563909,
+        "Krt31": 0.6415140015399454,
+        "Krt32": 0.47778479540408886,
+        "Krt33a": 0.7078724486017368,
+        "Krt35": 0.7548872180451127,
+        "Krt86": 0.37122277399278175
+      },
+      "cycling_enrichment": {
+        "Mki67": 0.8459404706954956,
+        "Top2a": 0.7703568935394287,
+        "Pcna": 0.08618178963661194,
+        "Cenpf": 0.2520870566368103
+      },
+      "terminal_enrichment": {
+        "Wnt3": 0.10079001635313034,
+        "Krt31": 0.21015454828739166,
+        "Krt32": 0.03629034012556076,
+        "Krt33a": 0.14081314206123352,
+        "Krt35": 1.327152967453003,
+        "Krt86": 0.0815700814127922
+      },
+      "root": {
+        "row": 1142,
+        "cell_id": "R1.35.R2.43.R3.94.P1.54__skin.late.anagen",
+        "population": "TAC-2",
+        "kind": "medoid",
+        "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+      },
+      "roots_considered": [
+        {
+          "row": 1142,
+          "cell_id": "R1.35.R2.43.R3.94.P1.54__skin.late.anagen",
+          "population": "TAC-2",
+          "kind": "medoid",
+          "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+        },
+        {
+          "row": 351,
+          "cell_id": "R1.13.R2.21.R3.66.P1.54__skin.late.anagen",
+          "population": "TAC-2",
+          "kind": "central_alternative_1",
+          "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+        },
+        {
+          "row": 2851,
+          "cell_id": "R1.75.R2.42.R3.96.P1.54__skin.late.anagen",
+          "population": "TAC-2",
+          "kind": "central_alternative_2",
+          "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+        }
+      ],
+      "errors": [],
+      "experiment": "combined_tacs_hair_root_tac2",
+      "role": "diagnostic_control",
+      "root_population": "TAC-2",
+      "endpoint": "Hair Shaft-cuticle.cortex"
+    }
+  ],
+  "audit": {
+    "branch_mask_exactly_reproduced": true,
+    "absorption_probabilities_reproduced": true,
+    "all_primary_ids_reconciled": true,
+    "cell_label_mismatches": 0,
+    "test_expression_unaccessed": true,
+    "original_root_ids_reproduced": true,
+    "original_population_scores_tied": true,
+    "primary_component_cells": 1105,
+    "original_primary_cells": 1105,
+    "training_branch_counts": {
+      "('Hair Shaft-cuticle.cortex', True)": 794,
+      "('IRS', False)": 450,
+      "('Medulla', False)": 636,
+      "('TAC-1', False)": 2060,
+      "('TAC-1', True)": 229,
+      "('TAC-2', False)": 595,
+      "('TAC-2', True)": 82
+    }
+  },
+  "fingerprint": "4d9550d7eda539b09180666b622985b12a2efb2516450d325d89d8e6b322da54",
+  "versions": {
+    "python": "3.11.18",
+    "anndata": "0.12.19",
+    "scanpy": "1.11.5",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "umap-learn": "0.5.12",
+    "pandas": "2.3.3",
+    "pyarrow": "26.0.1",
+    "igraph": "1.0.0"
+  },
+  "access_log": [
+    {
+      "purpose": "fit",
+      "n_cells": 4846,
+      "partitions": {
+        "train": 4846
+      },
+      "training_frozen": false
+    }
+  ],
+  "targets_generated": false,
+  "test_partition_sha256": "28a8020759c3599d2d591a5acc6532cec925b2237e46c8226eaf0826b8a1b22c",
+  "raw_phase1_original_phase2_unchanged": true
+}

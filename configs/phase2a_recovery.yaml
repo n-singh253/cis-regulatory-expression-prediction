@@ -1,0 +1,125 @@
+# Fixed recovery experiment matrix; all method choices use training cells only.
+seed: 42
+rna:
+  n_hvg: 2000
+  n_components: 30
+neighbors:
+- 15
+- 30
+- 50
+primary_neighbors: 30
+gate:
+  minimum_population_cells: 100
+  minimum_root_component_fraction: 0.9
+  minimum_population_separation: 0.15
+  minimum_module_rho: 0.5
+  minimum_marker_rho: 0.3
+  minimum_median_stability: 0.8
+  minimum_stability: 0.6
+root_rule: population PCA medoid plus two seeded alternatives in nearest-centroid
+  half; no individual expression veto
+panels:
+  progenitor:
+  - Dlx3
+  - Shh
+  - Lef1
+  - Hoxc13
+  cycling:
+  - Mki67
+  - Top2a
+  - Pcna
+  - Cenpf
+  hair_shaft:
+  - Wnt3
+  - Krt31
+  - Krt32
+  - Krt33a
+  - Krt35
+  - Krt86
+  irs:
+  - Gata3
+  - Krt71
+  - Krt25
+  - Krt27
+  - Krt28
+  medulla:
+  - Foxq1
+  - Tchh
+  - Krt6a
+  - Krt6b
+  context:
+  - Msx2
+  - Foxn1
+  - Notch1
+  - Cux1
+  - Sox9
+  - Lhx2
+  - Krt15
+  - Krt85
+experiments:
+- name: tac1_to_hair_shaft
+  root_population: TAC-1
+  endpoint: Hair Shaft-cuticle.cortex
+  endpoint_panel: hair_shaft
+  populations:
+  - TAC-1
+  - Hair Shaft-cuticle.cortex
+  role: primary_candidate
+- name: tac2_to_hair_shaft
+  root_population: TAC-2
+  endpoint: Hair Shaft-cuticle.cortex
+  endpoint_panel: hair_shaft
+  populations:
+  - TAC-2
+  - Hair Shaft-cuticle.cortex
+  role: primary_candidate
+- name: tac1_to_irs
+  root_population: TAC-1
+  endpoint: IRS
+  endpoint_panel: irs
+  populations:
+  - TAC-1
+  - IRS
+  role: primary_candidate
+- name: tac2_to_irs
+  root_population: TAC-2
+  endpoint: IRS
+  endpoint_panel: irs
+  populations:
+  - TAC-2
+  - IRS
+  role: primary_candidate
+- name: tac1_to_medulla
+  root_population: TAC-1
+  endpoint: Medulla
+  endpoint_panel: medulla
+  populations:
+  - TAC-1
+  - Medulla
+  role: primary_candidate
+- name: tac2_to_medulla
+  root_population: TAC-2
+  endpoint: Medulla
+  endpoint_panel: medulla
+  populations:
+  - TAC-2
+  - Medulla
+  role: primary_candidate
+- name: combined_tacs_hair_root_tac1
+  root_population: TAC-1
+  endpoint: Hair Shaft-cuticle.cortex
+  endpoint_panel: hair_shaft
+  populations:
+  - TAC-1
+  - TAC-2
+  - Hair Shaft-cuticle.cortex
+  role: diagnostic_control
+- name: combined_tacs_hair_root_tac2
+  root_population: TAC-2
+  endpoint: Hair Shaft-cuticle.cortex
+  endpoint_panel: hair_shaft
+  populations:
+  - TAC-1
+  - TAC-2
+  - Hair Shaft-cuticle.cortex
+  role: diagnostic_control

@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "fingerprint": "4d9550d7eda539b09180666b622985b12a2efb2516450d325d89d8e6b322da54",
+  "all_eight_fresh_fits_reproduced": true,
+  "cache_reused_without_rewriting": true,
+  "original_experiment_and_sources_unchanged": true,
+  "test_membership_unchanged": true,
+  "elapsed_seconds": 22.370705374982208
+}

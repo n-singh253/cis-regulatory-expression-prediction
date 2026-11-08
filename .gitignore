@@ -89,3 +89,8 @@ tmp/
 !results/figures/**/*.png
 !results/figures/**/*.pdf
 !reports/interim/**/*.md
+
+# Isolated lightweight Phase 2A recovery outputs.
+!results/phase2a_recovery/**/*.csv
+!results/phase2a_recovery/**/*.json
+!results/phase2a_recovery/**/*.png

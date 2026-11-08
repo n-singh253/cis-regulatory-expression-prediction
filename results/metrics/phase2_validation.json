@@ -1,0 +1,65 @@
+{
+  "artifact_validation": "passed",
+  "stage2a_scientific_gate": "blocked",
+  "stage2b_status": "scientifically_blocked",
+  "raw_and_phase1_unchanged": true,
+  "partitions_reproducible": true,
+  "partition_counts": {
+    "excluded": 24296,
+    "train": 4846,
+    "validation": 1039,
+    "test": 1039
+  },
+  "training_fit_ids_verified": true,
+  "saved_PCA_scores_reconstructed": true,
+  "prespecified_gate_independently_recomputed": true,
+  "test_expression_unaccessed": true,
+  "target_artifacts_absent": true,
+  "figures": [
+    "results/figures/trajectory/mouse_skin_branch_connectivity.png",
+    "results/figures/trajectory/mouse_skin_marker_trends.png",
+    "results/figures/trajectory/mouse_skin_pseudotime.png",
+    "results/figures/trajectory/mouse_skin_pseudotime_stability.png",
+    "results/figures/trajectory/mouse_skin_root_diagnostics.png"
+  ],
+  "checks": {
+    "ruff check .": {
+      "exit_code": 0,
+      "output": "All checks passed!\n"
+    },
+    "ruff format --check .": {
+      "exit_code": 0,
+      "output": "33 files already formatted\n"
+    },
+    "pytest -q": {
+      "exit_code": 0,
+      "output": "...............................                                          [100%]\n31 passed in 6.81s\n"
+    },
+    "pip check": {
+      "exit_code": 0,
+      "output": "No broken requirements found.\n"
+    }
+  },
+  "visual_review": {
+    "status": "passed",
+    "reviewed_figures": [
+      "results/figures/trajectory/mouse_skin_branch_connectivity.png",
+      "results/figures/trajectory/mouse_skin_marker_trends.png",
+      "results/figures/trajectory/mouse_skin_pseudotime.png",
+      "results/figures/trajectory/mouse_skin_pseudotime_stability.png",
+      "results/figures/trajectory/mouse_skin_root_diagnostics.png"
+    ],
+    "notes": "All five trajectory figures inspected. Candidate root remains explicitly unvalidated; plots show overlapping population pseudotime, root sensitivity, marker sparsity and terminal-anchor connectivity. No test outcome or target plots were created."
+  },
+  "actual_data_reproducibility": {
+    "status": "passed",
+    "fingerprint": "26e43c6ed906da9dc70cc61af17ae665b7aa2db583fc0415c1fcd8dce6f6afd4",
+    "fresh_fit_arrays_reproduced": true,
+    "frozen_partition_bytes_unchanged": true,
+    "root_id_reproduced": "R1.26.R2.01.R3.38.P1.56__skin.late.anagen",
+    "cache_reused_without_rewriting": true,
+    "targets_only_command_rejected": true,
+    "raw_and_phase1_unchanged": true,
+    "elapsed_seconds": 21.73050725000212
+  }
+}

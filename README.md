@@ -13,8 +13,9 @@ accessibility representations.
 
 Phase 1 implements local data validation, exact RNA/ATAC pairing, sparse QC,
 exploratory RNA PCA/UMAP and ATAC LSI/UMAP, donor/site summaries, and report
-generation. Prediction models, trajectory inference, downstream targets, and
-regulatory-link estimation remain reserved for later phases.
+generation. Phase 2 adds training-only trajectory validation and gated reference-target
+construction. The original mouse run failed the trajectory gate, so downstream targets
+were not generated. Prediction models and regulatory-link estimation remain for later phases.
 
 ## Datasets
 
@@ -259,3 +260,126 @@ git add README.md pyproject.toml configs src tests
 git commit -m "Describe the research change"
 git push origin main
 ```
+
+## Phase 2: training-only trajectory validation and target construction
+
+Run the mouse-only pipeline after Phase 1:
+
+```bash
+source .venv/bin/activate
+python -m cisreg.phase2 --stage all
+python scripts/validate_phase2_outputs.py
+python -m ruff check .
+python -m ruff format --check .
+python -m pytest
+python -m pip check
+```
+
+`--stage trajectory` executes Stage 2A; `--stage targets` requires a previously
+passing Stage 2A with matching provenance. `--force` recomputes derived Phase 2
+analysis while preserving frozen partitions and all raw/Phase 1 artifacts. Cache
+reuse verifies inputs, code, configuration, versions and output checksums.
+A completed target protocol cannot be silently replaced with changed provenance.
+
+Phase 2 freezes fresh 70/15/15 population-stratified partitions of the five
+candidate hair-follicle populations before expression-based analysis. Inherited
+split labels remain separate. The files have no verified biological replicate
+field; barcode plates are not treated as replicates. Cell-level splits can
+therefore overstate generalization across biological samples.
+
+Training-only Gaussian kNN graphs at k=15/30/50 provide terminal-anchor absorption
+support for hair shaft, IRS and medulla. This support is an RNA graph diagnostic,
+not an observed fate. The primary analysis keeps annotated hair-shaft cells and
+TACs consistently supported toward that endpoint. RNA normalization uses all
+measured genes before training HVG selection and centered PCA. Phase 1 whole-data
+embeddings and ATAC measurements are not used to fit trajectories or choose genes.
+Roots are chosen by the prespecified marker/medoid rule, with alternative roots
+and graph parameters evaluated for stability. DPT uses ten diffusion components.
+
+The Stage 2A gate in `configs/mouse_skin.yaml` requires adequate population and
+root-component coverage, marker trends, endpoint separation, root direction
+agreement, and pseudotime stability. These are explicit operational criteria,
+not biological truths. Failed checks produce a scientific blocker and a report;
+they are never automatically relaxed to create targets. The process can finish
+successfully as a diagnostic run while Stage 2B remains scientifically blocked.
+Read `phase2_execution.json` and the Phase 2 report rather than treating a zero
+shell exit status as approval for regression experiments.
+
+If Stage 2A passes, Stage 2B selects 5–8 training-supported genes and constructs
+same-branch Epanechnikov reference estimates. Five-fold cross-fitting excludes
+each training query fold; held-out cells use frozen training references. Zeros
+remain observed expression. Estimates require two-sided local support and do not
+extrapolate or clamp pseudotime horizons. The main horizon is 0.10, with 0.05 and
+0.15 sensitivity checks. Test expression is opened only after training/target
+choices, including the target-gene-exclusion sensitivity, are frozen. Test labels
+receive arithmetic/support validation without outcome-distribution inspection.
+
+**These labels remain RNA-derived population proxies.** With frozen references,
+future expression is determined by pseudotime, branch and reference-fold identity;
+expression change additionally subtracts current expression. Cross-fitting
+reference observations does not cross-fit the trajectory or gene selection.
+Excluding target genes from a sensitivity trajectory does not remove correlated
+RNA information or this construction identity. Such targets cannot demonstrate
+independent ATAC information conditional on pseudotime and current expression.
+
+Phase 2 artifacts are stored separately:
+
+- `data/interim/mouse_skin/phase2/`: frozen partitions, training-only fitted state,
+  branch/root evidence, assignments, reference membership and optional Parquet targets.
+- `results/figures/trajectory/` and `results/figures/targets/`: training diagnostics
+  and, only after the gate passes, non-test target outcome plots.
+- `results/tables/trajectory_diagnostics.csv` and `phase2_*.csv`: root, branch,
+  marker and projection summaries; target selection/support tables are conditional.
+- `results/metrics/phase2_execution.json`, `phase2_validation.json`, and
+  `phase2_circularity_diagnostics.json`: separate execution, artifact verification,
+  and scientific statuses. Unexecuted circularity diagnostics are marked `not_run`.
+- `reports/interim/phase2_summary.md`: executed findings, limitations and next steps.
+
+The initial real-data run failed the prespecified trajectory gate. Stage 2B is
+blocked; no target genes, downstream labels, horizon results or target-exclusion
+trajectory results were fabricated. Review the report's root/stability evidence
+before defining a new root-specific protocol or proceeding to Phase 3.
+
+## Phase 2A recovery: isolated selection audit and alternative lineages
+
+The original Phase 2A experiment remains failed and unchanged. Recovery uses the
+same frozen partitions and gate thresholds in a separate protocol. Run it with:
+
+```bash
+source .venv/bin/activate
+python -m pip install -e '.[dev,trajectory]'
+python -m cisreg.phase2a_recovery
+python scripts/validate_phase2a_recovery.py --checks
+```
+
+The optional `trajectory` extra adds igraph for PAGA. Recovery reads training RNA
+only. It never opens validation/test expression, changes test membership, generates
+downstream labels, or runs the original Phase 2 pipeline. `--force` recomputes only
+recovery artifacts; verified cache reuse is the default.
+
+The audit reconciles full-population counts with candidate filtering, frozen
+splits, graph availability, branch filtering, root components, and original
+validation projection eligibility. It replays the original PCA/graphs/absorption
+mask and root rule. The reduction to 229 TAC-1 and 82 TAC-2 training cells came from
+the explicit RNA branch filter after splitting, not unexplained cell loss.
+Population-marker summaries distinguish an unmeasured gene from a measured zero.
+
+The fixed recovery matrix compares each TAC population separately against hair
+shaft, IRS, and medulla, plus two combined-TAC hair-shaft controls. It retains all
+annotated training cells in each system before graph component analysis, fits fresh
+training-only RNA PCA/DPT at k=15/30/50, and evaluates a population medoid and two
+seeded central roots. Individual sparse-marker zeros never veto a candidate root.
+All eight experiments are reported; graph parameters are not chosen for best fit.
+
+See `reports/interim/phase2a_recovery.md` and
+`results/phase2a_recovery/tables/candidate_summary.csv` for the recovery decision.
+Large assignments/fitted state live under `data/interim/mouse_skin/phase2a_recovery/`;
+lightweight tables, figures, checks and provenance live under
+`results/phase2a_recovery/`. Checksums protect the original failed experiment,
+raw inputs and Phase 1 artifacts.
+
+A recovery PASS is specific to the newly defined, annotation-conditioned candidate;
+it does not turn the original experiment into a pass or establish observed cell
+fates. Any later Stage 2B must explicitly adopt the recovery protocol, transform,
+root and membership while preserving training-only fitting and circularity controls.
+No target stage is enabled automatically.
