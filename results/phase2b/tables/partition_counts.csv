@@ -1,0 +1,7 @@
+partition,cell_type,n_cells
+test,Hair Shaft-cuticle.cortex,171
+test,TAC-1,491
+train,Hair Shaft-cuticle.cortex,794
+train,TAC-1,2289
+validation,Hair Shaft-cuticle.cortex,170
+validation,TAC-1,490

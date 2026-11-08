@@ -1,0 +1,35 @@
+# Fixed before development/test expression access; primary recovered ordering is immutable.
+seed: 42
+trajectory: tac1_to_hair_shaft
+populations: [TAC-1, Hair Shaft-cuticle.cortex]
+horizons: [0.05, 0.10, 0.15]
+primary_horizon: 0.10
+normalization: full_measured_gene_counts_per_10000_log1p_once
+selection:
+  minimum_detection_rate: 0.05
+  minimum_expressing_cells: 50
+  minimum_amplitude: 0.25
+  minimum_absolute_association: 0.30
+  minimum_future_variance: 0.0001
+  minimum_training_coverage: 0.50
+  maximum_candidates: 50
+  maximum_genes: 10
+  minimum_genes: 5
+  maximum_literature_preferred: 4
+reference:
+  bandwidth: 0.05
+  minimum_cells: 30
+  minimum_effective: 20
+  minimum_each_side: 5
+reference_folds: 5
+projection:
+  neighbors: 15
+  maximum_dispersion: 0.15
+  distance_quantile: 0.99
+exclusion:
+  n_hvg: 2000
+  n_components: 30
+  neighbors: 30
+  diffusion_components: 10
+  root_population: TAC-1
+  root_rule: population_PCA_medoid_and_seeded_central_alternatives

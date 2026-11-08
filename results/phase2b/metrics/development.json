@@ -1,0 +1,265 @@
+{
+  "stage": "development_complete_test_not_accessed",
+  "config": {
+    "seed": 42,
+    "trajectory": "tac1_to_hair_shaft",
+    "populations": [
+      "TAC-1",
+      "Hair Shaft-cuticle.cortex"
+    ],
+    "horizons": [
+      0.05,
+      0.1,
+      0.15
+    ],
+    "primary_horizon": 0.1,
+    "normalization": "full_measured_gene_counts_per_10000_log1p_once",
+    "selection": {
+      "minimum_detection_rate": 0.05,
+      "minimum_expressing_cells": 50,
+      "minimum_amplitude": 0.25,
+      "minimum_absolute_association": 0.3,
+      "minimum_future_variance": 0.0001,
+      "minimum_training_coverage": 0.5,
+      "maximum_candidates": 50,
+      "maximum_genes": 10,
+      "minimum_genes": 5,
+      "maximum_literature_preferred": 4
+    },
+    "reference": {
+      "bandwidth": 0.05,
+      "minimum_cells": 30,
+      "minimum_effective": 20,
+      "minimum_each_side": 5
+    },
+    "reference_folds": 5,
+    "projection": {
+      "neighbors": 15,
+      "maximum_dispersion": 0.15,
+      "distance_quantile": 0.99
+    },
+    "exclusion": {
+      "n_hvg": 2000,
+      "n_components": 30,
+      "neighbors": 30,
+      "diffusion_components": 10,
+      "root_population": "TAC-1",
+      "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+    }
+  },
+  "trajectory": "tac1_to_hair_shaft",
+  "recovery_gate": {
+    "passed": true,
+    "checks": {
+      "minimum_root_population": true,
+      "minimum_endpoint_population": true,
+      "root_component_coverage": true,
+      "endpoint_separation": true,
+      "median_stability": true,
+      "minimum_stability": true,
+      "all_comparisons_available": true,
+      "all_root_directions_agree": true,
+      "terminal_module_trend": true,
+      "two_individual_terminal_trends": true,
+      "population_cycling_corroboration": true,
+      "population_terminal_enrichment": true
+    },
+    "n_cells": 3083,
+    "root_cells": 2289,
+    "endpoint_cells": 794,
+    "root_component_fraction": 1.0,
+    "endpoint_separation": 0.3670014292001724,
+    "median_stability": 0.9219856695426418,
+    "minimum_stability": 0.7263021741556458,
+    "module_rho": 0.8766917293233082,
+    "individual_marker_rhos": {
+      "Wnt3": 0.665663405501278,
+      "Krt31": 0.7063004842669196,
+      "Krt32": 0.5227627601579373,
+      "Krt33a": 0.6201953663373703,
+      "Krt35": 0.8796992481203006,
+      "Krt86": 0.7281338445056985
+    },
+    "cycling_enrichment": {
+      "Mki67": 1.53709876537323,
+      "Top2a": 1.1480522155761719,
+      "Pcna": 0.14882910251617432,
+      "Cenpf": 0.573394238948822
+    },
+    "terminal_enrichment": {
+      "Wnt3": 0.14457674324512482,
+      "Krt31": 0.21466118097305298,
+      "Krt32": 0.03378930315375328,
+      "Krt33a": 0.13681772351264954,
+      "Krt35": 1.2996238470077515,
+      "Krt86": 0.08115652948617935
+    },
+    "root": {
+      "row": 117,
+      "cell_id": "R1.05.R2.28.R3.77.P1.55__skin.late.anagen",
+      "population": "TAC-1",
+      "kind": "medoid",
+      "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+    },
+    "roots_considered": [
+      {
+        "row": 117,
+        "cell_id": "R1.05.R2.28.R3.77.P1.55__skin.late.anagen",
+        "population": "TAC-1",
+        "kind": "medoid",
+        "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+      },
+      {
+        "row": 245,
+        "cell_id": "R1.10.R2.78.R3.54.P1.55__skin.late.anagen",
+        "population": "TAC-1",
+        "kind": "central_alternative_1",
+        "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+      },
+      {
+        "row": 2330,
+        "cell_id": "R1.75.R2.30.R3.38.P1.56__skin.late.anagen",
+        "population": "TAC-1",
+        "kind": "central_alternative_2",
+        "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+      }
+    ],
+    "errors": [],
+    "experiment": "tac1_to_hair_shaft",
+    "role": "primary_candidate",
+    "root_population": "TAC-1",
+    "endpoint": "Hair Shaft-cuticle.cortex"
+  },
+  "primary_root_unchanged": {
+    "row": 117,
+    "cell_id": "R1.05.R2.28.R3.77.P1.55__skin.late.anagen",
+    "population": "TAC-1",
+    "kind": "medoid",
+    "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+  },
+  "PCA_reconstruction_max_abs_error": 2.86102294921875e-06,
+  "reference_method": "Epanechnikov local mean; observed zeros retained; no extrapolation",
+  "distance_threshold": 9.441724999745682,
+  "test_expression_accesses": 0,
+  "selected_genes": [
+    "Hoxc13",
+    "Krt35",
+    "Lef1",
+    "Dlx3",
+    "Dsp",
+    "Pawr",
+    "Trps1",
+    "Ammecr1",
+    "Slc7a8",
+    "Kcnh1"
+  ],
+  "training_cells": 3083,
+  "validation_cells": 660,
+  "validation_reliable": 648,
+  "test_cells_metadata_only": 662,
+  "normalization_genes": 23296,
+  "versions": {
+    "python": "3.11.18",
+    "anndata": "0.12.19",
+    "scanpy": "1.11.5",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "umap-learn": "0.5.12",
+    "pandas": "2.3.3",
+    "pyarrow": "26.0.1"
+  },
+  "access_log": [
+    {
+      "purpose": "gene_selection",
+      "n_cells": 3083,
+      "partitions": {
+        "train": 3083
+      },
+      "training_frozen": false
+    },
+    {
+      "purpose": "validation_projection_and_current_expression",
+      "n_cells": 660,
+      "partitions": {
+        "validation": 660
+      },
+      "training_frozen": false
+    }
+  ],
+  "exclusion_sensitivity": {
+    "raw_spearman": 0.970371116729193,
+    "aligned_spearman": 0.970371116729193,
+    "kendall_tau_b": 0.8608257968697504,
+    "pairwise_concordance_from_tau": 0.9304128984348752,
+    "orientation_reversed": false,
+    "orientation_rule": "reverse only if training hair-shaft median is below TAC-1 median",
+    "primary_separation": 0.3670014292001724,
+    "exclusion_separation_raw": 0.30870550870895386,
+    "exclusion_separation_aligned": 0.30870550870895386,
+    "root_component_fraction": 1.0,
+    "root": {
+      "row": 117,
+      "cell_id": "R1.05.R2.28.R3.77.P1.55__skin.late.anagen",
+      "population": "TAC-1",
+      "kind": "medoid",
+      "root_rule": "population_PCA_medoid_and_seeded_central_alternatives"
+    },
+    "scale": {
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "primary_module_rho": 0.8766917293233082,
+    "exclusion_module_rho": 0.8917293233082706,
+    "excluded_genes": [
+      "Hoxc13",
+      "Krt35",
+      "Lef1",
+      "Dlx3",
+      "Dsp",
+      "Pawr",
+      "Trps1",
+      "Ammecr1",
+      "Slc7a8",
+      "Kcnh1"
+    ],
+    "training_cells": 3083,
+    "population_quantiles": {
+      "TAC-1": {
+        "primary": [
+          0.09223411232233047,
+          0.1743025928735733,
+          0.28017271161079416
+        ],
+        "exclusion": [
+          0.09602364599704742,
+          0.182580828666687,
+          0.3075181841850281
+        ]
+      },
+      "Hair Shaft-cuticle.cortex": {
+        "primary": [
+          0.28240957856178284,
+          0.5413040220737457,
+          0.8011876463890076
+        ],
+        "exclusion": [
+          0.2556727796792984,
+          0.49128633737564087,
+          0.7641852080821991
+        ]
+      }
+    },
+    "substantial_change_flag": false
+  },
+  "models_trained": false,
+  "phase3_baselines": [
+    "training mean per gene",
+    "pseudotime-only frozen mean curve",
+    "pseudotime plus branch and reference-fold identity (exact future construction)",
+    "current expression only for change",
+    "pseudotime plus current expression",
+    "exact curve plus current expression (exact change construction)",
+    "RNA and ATAC comparisons conditioned on the same RNA information; no independent-future claim"
+  ]
+}

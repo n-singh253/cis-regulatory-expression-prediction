@@ -1,0 +1,62 @@
+[
+  {
+    "reference_fold": -1,
+    "reference_min": 0.0,
+    "reference_max": 1.0,
+    "supported_grid_min": 0.035,
+    "supported_grid_max": 0.907,
+    "grid_step": 0.001,
+    "supported_grid_points": 873,
+    "interpretation": "query-specific support still required; gaps never filled"
+  },
+  {
+    "reference_fold": 0,
+    "reference_min": 0.0,
+    "reference_max": 0.9708225131034851,
+    "supported_grid_min": 0.035,
+    "supported_grid_max": 0.897,
+    "grid_step": 0.001,
+    "supported_grid_points": 863,
+    "interpretation": "query-specific support still required; gaps never filled"
+  },
+  {
+    "reference_fold": 1,
+    "reference_min": 0.0,
+    "reference_max": 1.0,
+    "supported_grid_min": 0.035,
+    "supported_grid_max": 0.897,
+    "grid_step": 0.001,
+    "supported_grid_points": 863,
+    "interpretation": "query-specific support still required; gaps never filled"
+  },
+  {
+    "reference_fold": 2,
+    "reference_min": 0.030107565224170685,
+    "reference_max": 1.0,
+    "supported_grid_min": 0.037,
+    "supported_grid_max": 0.897,
+    "grid_step": 0.001,
+    "supported_grid_points": 861,
+    "interpretation": "query-specific support still required; gaps never filled"
+  },
+  {
+    "reference_fold": 3,
+    "reference_min": 0.0,
+    "reference_max": 1.0,
+    "supported_grid_min": 0.035,
+    "supported_grid_max": 0.896,
+    "grid_step": 0.001,
+    "supported_grid_points": 862,
+    "interpretation": "query-specific support still required; gaps never filled"
+  },
+  {
+    "reference_fold": 4,
+    "reference_min": 0.0,
+    "reference_max": 1.0,
+    "supported_grid_min": 0.035,
+    "supported_grid_max": 0.896,
+    "grid_step": 0.001,
+    "supported_grid_points": 862,
+    "interpretation": "query-specific support still required; gaps never filled"
+  }
+]

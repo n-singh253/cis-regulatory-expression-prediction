@@ -1,0 +1,526 @@
+{
+  "interpretation": "Future labels are deterministic from pseudotime, branch and reference-fold identity; change labels additionally subtract current expression. Cross-fitting reference observations does not cross-fit trajectory or gene selection.",
+  "conditional_ATAC_information_claim_supported": false,
+  "genes": {
+    "Ammecr1": {
+      "within_bin_variation": [
+        {
+          "width": 0.01,
+          "partition": "train",
+          "within_bin_variance": 0.0017004221863745966,
+          "total_variance": 0.3390790741718033,
+          "within_total_ratio": 0.005014824906337432
+        },
+        {
+          "width": 0.01,
+          "partition": "validation",
+          "within_bin_variance": 0.00015321328889975544,
+          "total_variance": 0.33537190845450826,
+          "within_total_ratio": 0.000456845922503787
+        },
+        {
+          "width": 0.02,
+          "partition": "train",
+          "within_bin_variance": 0.0021122928550883174,
+          "total_variance": 0.3390790741718033,
+          "within_total_ratio": 0.006229499299676833
+        },
+        {
+          "width": 0.02,
+          "partition": "validation",
+          "within_bin_variance": 0.0006469084838141591,
+          "total_variance": 0.33537190845450826,
+          "within_total_ratio": 0.0019289286535515225
+        },
+        {
+          "width": 0.05,
+          "partition": "train",
+          "within_bin_variance": 0.005084342681140908,
+          "total_variance": 0.3390790741718033,
+          "within_total_ratio": 0.014994563417277685
+        },
+        {
+          "width": 0.05,
+          "partition": "validation",
+          "within_bin_variance": 0.00354880898060969,
+          "total_variance": 0.33537190845450826,
+          "within_total_ratio": 0.01058171209676934
+        }
+      ],
+      "current_vs_change_spearman": -0.7706629046834613,
+      "construction_identity_future_max_error": 0.0,
+      "construction_identity_change_max_error": 0.0,
+      "mean_reference_fold_curve_sd": 0.03684786070826842,
+      "mean_absolute_grid_increment": 0.01785797210482459,
+      "grid_step": 0.005
+    },
+    "Dlx3": {
+      "within_bin_variation": [
+        {
+          "width": 0.01,
+          "partition": "train",
+          "within_bin_variance": 0.0009202679612850137,
+          "total_variance": 0.006302503638021882,
+          "within_total_ratio": 0.14601625229269222
+        },
+        {
+          "width": 0.01,
+          "partition": "validation",
+          "within_bin_variance": 4.401950454232858e-05,
+          "total_variance": 0.005452823062947155,
+          "within_total_ratio": 0.00807279165932386
+        },
+        {
+          "width": 0.02,
+          "partition": "train",
+          "within_bin_variance": 0.0010395366088349158,
+          "total_variance": 0.006302503638021882,
+          "within_total_ratio": 0.16494026319375313
+        },
+        {
+          "width": 0.02,
+          "partition": "validation",
+          "within_bin_variance": 0.00020587800540130464,
+          "total_variance": 0.005452823062947155,
+          "within_total_ratio": 0.03775622334058116
+        },
+        {
+          "width": 0.05,
+          "partition": "train",
+          "within_bin_variance": 0.0019050020092229562,
+          "total_variance": 0.006302503638021882,
+          "within_total_ratio": 0.3022611518588293
+        },
+        {
+          "width": 0.05,
+          "partition": "validation",
+          "within_bin_variance": 0.0010534418642406385,
+          "total_variance": 0.005452823062947155,
+          "within_total_ratio": 0.19319201303246977
+        }
+      ],
+      "current_vs_change_spearman": -0.6465586462526303,
+      "construction_identity_future_max_error": 0.0,
+      "construction_identity_change_max_error": 0.0,
+      "mean_reference_fold_curve_sd": 0.025776632015247766,
+      "mean_absolute_grid_increment": 0.009148833193716345,
+      "grid_step": 0.005
+    },
+    "Dsp": {
+      "within_bin_variation": [
+        {
+          "width": 0.01,
+          "partition": "train",
+          "within_bin_variance": 0.001295254338457703,
+          "total_variance": 0.1170030523272328,
+          "within_total_ratio": 0.011070261097421206
+        },
+        {
+          "width": 0.01,
+          "partition": "validation",
+          "within_bin_variance": 8.941727297989546e-05,
+          "total_variance": 0.10084553396735688,
+          "within_total_ratio": 0.0008866755865345442
+        },
+        {
+          "width": 0.02,
+          "partition": "train",
+          "within_bin_variance": 0.0015707231951378408,
+          "total_variance": 0.1170030523272328,
+          "within_total_ratio": 0.013424634348383152
+        },
+        {
+          "width": 0.02,
+          "partition": "validation",
+          "within_bin_variance": 0.0003740089008533297,
+          "total_variance": 0.10084553396735688,
+          "within_total_ratio": 0.0037087304329648774
+        },
+        {
+          "width": 0.05,
+          "partition": "train",
+          "within_bin_variance": 0.0030939558408680672,
+          "total_variance": 0.1170030523272328,
+          "within_total_ratio": 0.026443377154084208
+        },
+        {
+          "width": 0.05,
+          "partition": "validation",
+          "within_bin_variance": 0.002115910980085687,
+          "total_variance": 0.10084553396735688,
+          "within_total_ratio": 0.020981702380301694
+        }
+      ],
+      "current_vs_change_spearman": -0.9214284196096958,
+      "construction_identity_future_max_error": 0.0,
+      "construction_identity_change_max_error": 0.0,
+      "mean_reference_fold_curve_sd": 0.030822396800349625,
+      "mean_absolute_grid_increment": 0.012803546873348547,
+      "grid_step": 0.005
+    },
+    "Hoxc13": {
+      "within_bin_variation": [
+        {
+          "width": 0.01,
+          "partition": "train",
+          "within_bin_variance": 0.000992420506760474,
+          "total_variance": 0.025598835450786547,
+          "within_total_ratio": 0.03876818961817191
+        },
+        {
+          "width": 0.01,
+          "partition": "validation",
+          "within_bin_variance": 3.104466275892257e-05,
+          "total_variance": 0.025619766266835788,
+          "within_total_ratio": 0.0012117465255375567
+        },
+        {
+          "width": 0.02,
+          "partition": "train",
+          "within_bin_variance": 0.001082001975409706,
+          "total_variance": 0.025598835450786547,
+          "within_total_ratio": 0.04226762492730741
+        },
+        {
+          "width": 0.02,
+          "partition": "validation",
+          "within_bin_variance": 0.00012163498790641262,
+          "total_variance": 0.025619766266835788,
+          "within_total_ratio": 0.004747700921216693
+        },
+        {
+          "width": 0.05,
+          "partition": "train",
+          "within_bin_variance": 0.0018440530643922242,
+          "total_variance": 0.025598835450786547,
+          "within_total_ratio": 0.07203659978741588
+        },
+        {
+          "width": 0.05,
+          "partition": "validation",
+          "within_bin_variance": 0.0007204840689892422,
+          "total_variance": 0.025619766266835788,
+          "within_total_ratio": 0.028122195241175665
+        }
+      ],
+      "current_vs_change_spearman": -0.47869634628878555,
+      "construction_identity_future_max_error": 0.0,
+      "construction_identity_change_max_error": 0.0,
+      "mean_reference_fold_curve_sd": 0.03269274237167199,
+      "mean_absolute_grid_increment": 0.009698106246378513,
+      "grid_step": 0.005
+    },
+    "Kcnh1": {
+      "within_bin_variation": [
+        {
+          "width": 0.01,
+          "partition": "train",
+          "within_bin_variance": 0.001959517579086879,
+          "total_variance": 0.32577352813653754,
+          "within_total_ratio": 0.006014968712453549
+        },
+        {
+          "width": 0.01,
+          "partition": "validation",
+          "within_bin_variance": 0.00012243601139009817,
+          "total_variance": 0.3143872580737701,
+          "within_total_ratio": 0.00038944330040681515
+        },
+        {
+          "width": 0.02,
+          "partition": "train",
+          "within_bin_variance": 0.002357580637713126,
+          "total_variance": 0.32577352813653754,
+          "within_total_ratio": 0.007236869893016665
+        },
+        {
+          "width": 0.02,
+          "partition": "validation",
+          "within_bin_variance": 0.0004611265069000684,
+          "total_variance": 0.3143872580737701,
+          "within_total_ratio": 0.0014667468068692094
+        },
+        {
+          "width": 0.05,
+          "partition": "train",
+          "within_bin_variance": 0.00456517134386675,
+          "total_variance": 0.32577352813653754,
+          "within_total_ratio": 0.01401332812392726
+        },
+        {
+          "width": 0.05,
+          "partition": "validation",
+          "within_bin_variance": 0.0028309224353991226,
+          "total_variance": 0.3143872580737701,
+          "within_total_ratio": 0.009004571154518146
+        }
+      ],
+      "current_vs_change_spearman": -0.6779213598427242,
+      "construction_identity_future_max_error": 0.0,
+      "construction_identity_change_max_error": 0.0,
+      "mean_reference_fold_curve_sd": 0.043241098370913396,
+      "mean_absolute_grid_increment": 0.015277356501420217,
+      "grid_step": 0.005
+    },
+    "Krt35": {
+      "within_bin_variation": [
+        {
+          "width": 0.01,
+          "partition": "train",
+          "within_bin_variance": 0.001528563284518575,
+          "total_variance": 0.38485973638837734,
+          "within_total_ratio": 0.0039717412345157375
+        },
+        {
+          "width": 0.01,
+          "partition": "validation",
+          "within_bin_variance": 0.00010275322423705473,
+          "total_variance": 0.3842382068549983,
+          "within_total_ratio": 0.000267420632315805
+        },
+        {
+          "width": 0.02,
+          "partition": "train",
+          "within_bin_variance": 0.0019649139034713247,
+          "total_variance": 0.38485973638837734,
+          "within_total_ratio": 0.005105532529618665
+        },
+        {
+          "width": 0.02,
+          "partition": "validation",
+          "within_bin_variance": 0.00047651268460836626,
+          "total_variance": 0.3842382068549983,
+          "within_total_ratio": 0.0012401491473443972
+        },
+        {
+          "width": 0.05,
+          "partition": "train",
+          "within_bin_variance": 0.0046313833298482765,
+          "total_variance": 0.38485973638837734,
+          "within_total_ratio": 0.01203395131252328
+        },
+        {
+          "width": 0.05,
+          "partition": "validation",
+          "within_bin_variance": 0.002993775752608902,
+          "total_variance": 0.3842382068549983,
+          "within_total_ratio": 0.007791457744697097
+        }
+      ],
+      "current_vs_change_spearman": -0.5539740982509777,
+      "construction_identity_future_max_error": 0.0,
+      "construction_identity_change_max_error": 0.0,
+      "mean_reference_fold_curve_sd": 0.03942422917142242,
+      "mean_absolute_grid_increment": 0.01664472089656034,
+      "grid_step": 0.005
+    },
+    "Lef1": {
+      "within_bin_variation": [
+        {
+          "width": 0.01,
+          "partition": "train",
+          "within_bin_variance": 0.0020607137882007807,
+          "total_variance": 0.3951828715498297,
+          "within_total_ratio": 0.00521458275789906
+        },
+        {
+          "width": 0.01,
+          "partition": "validation",
+          "within_bin_variance": 0.0001821310658715937,
+          "total_variance": 0.34799472446199436,
+          "within_total_ratio": 0.0005233730659370522
+        },
+        {
+          "width": 0.02,
+          "partition": "train",
+          "within_bin_variance": 0.002758376435149254,
+          "total_variance": 0.3951828715498297,
+          "within_total_ratio": 0.006979999979076631
+        },
+        {
+          "width": 0.02,
+          "partition": "validation",
+          "within_bin_variance": 0.0008133505073602972,
+          "total_variance": 0.34799472446199436,
+          "within_total_ratio": 0.0023372495333593077
+        },
+        {
+          "width": 0.05,
+          "partition": "train",
+          "within_bin_variance": 0.007436112127445852,
+          "total_variance": 0.3951828715498297,
+          "within_total_ratio": 0.01881688874389439
+        },
+        {
+          "width": 0.05,
+          "partition": "validation",
+          "within_bin_variance": 0.004418721596832197,
+          "total_variance": 0.34799472446199436,
+          "within_total_ratio": 0.012697668344437158
+        }
+      ],
+      "current_vs_change_spearman": -0.8695924042703391,
+      "construction_identity_future_max_error": 0.0,
+      "construction_identity_change_max_error": 0.0,
+      "mean_reference_fold_curve_sd": 0.04141959746122877,
+      "mean_absolute_grid_increment": 0.021582951160358466,
+      "grid_step": 0.005
+    },
+    "Pawr": {
+      "within_bin_variation": [
+        {
+          "width": 0.01,
+          "partition": "train",
+          "within_bin_variance": 0.001308814956222419,
+          "total_variance": 0.04506706389340476,
+          "within_total_ratio": 0.02904149600954933
+        },
+        {
+          "width": 0.01,
+          "partition": "validation",
+          "within_bin_variance": 4.927962951302969e-05,
+          "total_variance": 0.04265418508372167,
+          "within_total_ratio": 0.0011553292933929834
+        },
+        {
+          "width": 0.02,
+          "partition": "train",
+          "within_bin_variance": 0.0014804440673203067,
+          "total_variance": 0.04506706389340476,
+          "within_total_ratio": 0.032849800706385913
+        },
+        {
+          "width": 0.02,
+          "partition": "validation",
+          "within_bin_variance": 0.00021436014098314072,
+          "total_variance": 0.04265418508372167,
+          "within_total_ratio": 0.005025535960009421
+        },
+        {
+          "width": 0.05,
+          "partition": "train",
+          "within_bin_variance": 0.0022746434568025418,
+          "total_variance": 0.04506706389340476,
+          "within_total_ratio": 0.05047241289520571
+        },
+        {
+          "width": 0.05,
+          "partition": "validation",
+          "within_bin_variance": 0.0011094649197697282,
+          "total_variance": 0.04265418508372167,
+          "within_total_ratio": 0.02601069314985316
+        }
+      ],
+      "current_vs_change_spearman": -0.7276062415724713,
+      "construction_identity_future_max_error": 0.0,
+      "construction_identity_change_max_error": 0.0,
+      "mean_reference_fold_curve_sd": 0.033114852252518555,
+      "mean_absolute_grid_increment": 0.010240572732581436,
+      "grid_step": 0.005
+    },
+    "Slc7a8": {
+      "within_bin_variation": [
+        {
+          "width": 0.01,
+          "partition": "train",
+          "within_bin_variance": 0.0011461606490352247,
+          "total_variance": 0.016965427173208272,
+          "within_total_ratio": 0.06755860829989807
+        },
+        {
+          "width": 0.01,
+          "partition": "validation",
+          "within_bin_variance": 1.5887505323976174e-05,
+          "total_variance": 0.018172502003934873,
+          "within_total_ratio": 0.0008742607550977883
+        },
+        {
+          "width": 0.02,
+          "partition": "train",
+          "within_bin_variance": 0.001241084055321889,
+          "total_variance": 0.016965427173208272,
+          "within_total_ratio": 0.0731537168295888
+        },
+        {
+          "width": 0.02,
+          "partition": "validation",
+          "within_bin_variance": 9.93160510997383e-05,
+          "total_variance": 0.018172502003934873,
+          "within_total_ratio": 0.00546518311447887
+        },
+        {
+          "width": 0.05,
+          "partition": "train",
+          "within_bin_variance": 0.0017914002988215377,
+          "total_variance": 0.016965427173208272,
+          "within_total_ratio": 0.1055912285928473
+        },
+        {
+          "width": 0.05,
+          "partition": "validation",
+          "within_bin_variance": 0.0004098195047731092,
+          "total_variance": 0.018172502003934873,
+          "within_total_ratio": 0.022551627986304328
+        }
+      ],
+      "current_vs_change_spearman": -0.5098758906084647,
+      "construction_identity_future_max_error": 0.0,
+      "construction_identity_change_max_error": 0.0,
+      "mean_reference_fold_curve_sd": 0.036700512426430125,
+      "mean_absolute_grid_increment": 0.008674897851869628,
+      "grid_step": 0.005
+    },
+    "Trps1": {
+      "within_bin_variation": [
+        {
+          "width": 0.01,
+          "partition": "train",
+          "within_bin_variance": 0.0016342874858310827,
+          "total_variance": 0.4099306457999724,
+          "within_total_ratio": 0.003986741422178378
+        },
+        {
+          "width": 0.01,
+          "partition": "validation",
+          "within_bin_variance": 0.00030853393514981847,
+          "total_variance": 0.3720041481994379,
+          "within_total_ratio": 0.0008293830502782675
+        },
+        {
+          "width": 0.02,
+          "partition": "train",
+          "within_bin_variance": 0.0024881923513617324,
+          "total_variance": 0.4099306457999724,
+          "within_total_ratio": 0.006069788577299629
+        },
+        {
+          "width": 0.02,
+          "partition": "validation",
+          "within_bin_variance": 0.0013119599261127509,
+          "total_variance": 0.3720041481994379,
+          "within_total_ratio": 0.003526734668048342
+        },
+        {
+          "width": 0.05,
+          "partition": "train",
+          "within_bin_variance": 0.00822680472581995,
+          "total_variance": 0.4099306457999724,
+          "within_total_ratio": 0.020068772145018544
+        },
+        {
+          "width": 0.05,
+          "partition": "validation",
+          "within_bin_variance": 0.007265143121088872,
+          "total_variance": 0.3720041481994379,
+          "within_total_ratio": 0.019529736849046915
+        }
+      ],
+      "current_vs_change_spearman": -0.8311988963744599,
+      "construction_identity_future_max_error": 0.0,
+      "construction_identity_change_max_error": 0.0,
+      "mean_reference_fold_curve_sd": 0.034157409688060685,
+      "mean_absolute_grid_increment": 0.021194089902392858,
+      "grid_step": 0.005
+    }
+  }
+}

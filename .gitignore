@@ -94,3 +94,9 @@ tmp/
 !results/phase2a_recovery/**/*.csv
 !results/phase2a_recovery/**/*.json
 !results/phase2a_recovery/**/*.png
+
+# Stage 2B summaries and scientific figures; all per-cell/fitted artifacts stay in data/.
+!results/phase2b/tables/**/*.csv
+!results/phase2b/metrics/**/*.json
+!results/phase2b/figures/**/*.png
+!results/phase2b/figures/**/*.pdf

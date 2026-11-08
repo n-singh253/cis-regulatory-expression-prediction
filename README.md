@@ -383,3 +383,33 @@ it does not turn the original experiment into a pass or establish observed cell
 fates. Any later Stage 2B must explicitly adopt the recovery protocol, transform,
 root and membership while preserving training-only fitting and circularity controls.
 No target stage is enabled automatically.
+
+## Stage 2B: targets from the recovered TAC-1 to hair-shaft trajectory
+
+The separate Stage 2B runner explicitly adopts the passing `tac1_to_hair_shaft`
+recovery, preserving its saved root, PCA, DPT and frozen partitions. It selects
+5–10 training-supported genes and constructs inferred downstream expression and
+change targets with five-fold training reference cross-fitting. These are RNA-derived
+reference-mean labels, not observed future measurements. No prediction models run.
+
+```bash
+source .venv/bin/activate
+python -m cisreg.phase2b --stage all
+python scripts/validate_phase2b_outputs.py --checks
+```
+
+`--stage develop` runs training/validation analysis only. The default `all` requires
+independent development validation, Ruff, pytest and dependency checks before writing
+an immutable method/state freeze and generating test targets once. A verified rerun
+reuses test artifacts without reopening test expression. A partial test-generation
+journal requires an audit rather than automatic retries. Code or method changes after
+freezing require a separate experiment. Test outcomes never enter diagnostic plots or
+method selection.
+
+Ignored per-cell targets, reference folds/curves, projection state and provenance live
+under `data/interim/mouse_skin/phase2b/`. See `reports/interim/phase2b_summary.md` and
+`results/phase2b/` for executed support, horizon, target-exclusion and circularity
+diagnostics. Phase 3 must include pseudotime-conditioned and current-expression
+baselines: exact pseudotime, branch, reference curve/fold and current expression
+determine these labels by construction. They cannot establish independent ATAC
+information conditional on those RNA inputs.

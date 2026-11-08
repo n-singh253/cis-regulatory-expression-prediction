@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "reviewed_figures": {
+    "results/phase2b/figures/01_recovered_trajectory.png": "5fa22addec1d6a6c24adf6e9f051ec927aba3da97024cfa0743f42064dc2b06e",
+    "results/phase2b/figures/02_gene_trends.png": "962559b064ac2172fb4e290c41c11e5408bebdeb28966e8d0fbcc4e2cc8bbabd",
+    "results/phase2b/figures/03_reference_curves.png": "cc9f66e713b81f3a175ce7dbfc1d6d9f155994032014b31c8487da8eadb939a5",
+    "results/phase2b/figures/04_current_future.png": "ea939f9d91386607550da727bcbb17d3aabb2fcac94f1418b69ca4a3059a7b91",
+    "results/phase2b/figures/05_change_distributions.png": "d6466dcefbbccc4d87214c396c38851c7dddcc774e7f5beb0e03e6c824047b2e",
+    "results/phase2b/figures/06_reference_support.png": "04309f71ba34b057257f402bd8c7ba1ab3f7f6a2b30cd14a3a9756b8e082db52",
+    "results/phase2b/figures/07_exclusion_sensitivity.png": "be7ccd4a0e221447b5a82efd9c7ac9900f944fb91c7b9ef03aec4a8bdb8fa72e",
+    "results/phase2b/figures/08_circularity.png": "24652786d9f87c878d630c9544e02324919bc7916c87a1f84d9cb231aada954d",
+    "results/phase2b/figures/09_horizons.png": "2c9ffd9ab17760fbf704c6c3fdebf3af5178bfbf81510a9b3d77a18b2eb1b48c"
+  },
+  "checks": [
+    "all nine themes reviewed",
+    "readable axes and labels",
+    "inferred downstream states labeled",
+    "training/validation diagnostics only; no test outcome plots",
+    "updated log-density figure and circularity gene order reviewed"
+  ],
+  "format": "180 dpi PNG plus vector/raster hybrid PDF",
+  "maximum_artifact_bytes": 574834
+}

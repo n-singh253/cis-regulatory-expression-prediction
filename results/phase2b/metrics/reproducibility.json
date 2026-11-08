@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "rerun_exit_code": 0,
+  "frozen_target_and_state_checksums_valid": true,
+  "frozen_target_and_state_mtimes_unchanged": true,
+  "test_generation_reused_without_expression_access": true,
+  "selected_gene_ranking_reproduced_by_independent_validator": true,
+  "PCA_saved_state_max_abs_error": 2.86102294921875e-06,
+  "test_projection_expression_reads_total": 1,
+  "previous_artifacts_checksum_verified": 178
+}

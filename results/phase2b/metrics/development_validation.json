@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "scope": "development",
+  "technical_counts": {
+    "train": {
+      "cells": 3083,
+      "gene_cell_horizon_rows": 92490,
+      "supported_rows": 89890
+    },
+    "validation": {
+      "cells": 660,
+      "gene_cell_horizon_rows": 19800,
+      "supported_rows": 19000
+    }
+  },
+  "preserved_artifacts": 178,
+  "figures": 9,
+  "test_outcome_distributions_inspected": false,
+  "models_trained": false,
+  "checks": [
+    {
+      "command": "python -m ruff check .",
+      "returncode": 0,
+      "output": "All checks passed!\n"
+    },
+    {
+      "command": "python -m ruff format --check .",
+      "returncode": 0,
+      "output": "45 files already formatted\n"
+    },
+    {
+      "command": "python -m pytest",
+      "returncode": 0,
+      "output": "============================= test session starts ==============================\nplatform darwin -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0\nrootdir: /Users/nsingh253/school/genomic/cis-regulatory-expression-prediction\nconfigfile: pyproject.toml\ntestpaths: tests\nplugins: zarr-3.1.6\ncollected 44 items\n\ntests/test_import.py .                                                   [  2%]\ntests/test_phase1.py ................                                    [ 38%]\ntests/test_phase2.py ..............                                      [ 70%]\ntests/test_phase2b.py ........                                           [ 88%]\ntests/test_recovery.py .....                                             [100%]\n\n=============================== warnings summary ===============================\ntests/test_phase2b.py::test_adversarial_heldout_cannot_change_training_trajectory_selection_or_curves\ntests/test_phase2b.py::test_adversarial_heldout_cannot_change_training_trajectory_selection_or_curves\ntests/test_phase2b.py::test_backed_heldout_mutation_leaves_training_derivations_identical\ntests/test_phase2b.py::test_backed_heldout_mutation_leaves_training_derivations_identical\n  /Users/nsingh253/school/genomic/cis-regulatory-expression-prediction/.venv/lib/python3.11/site-packages/numpy/_core/fromnumeric.py:54: FutureWarning: 'Series.swapaxes' is deprecated and will be removed in a future version. Please use 'Series.transpose' instead.\n    return bound(*args, **kwds)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n======================== 44 passed, 4 warnings in 8.58s ========================\n"
+    },
+    {
+      "command": "python -m pip check",
+      "returncode": 0,
+      "output": "No broken requirements found.\n"
+    }
+  ]
+}
