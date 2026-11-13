@@ -1,0 +1,28 @@
+{
+  "fingerprint": "c2b6d20d0f3a43554a5ba93c34741ed5d005c6c47641b0bd496adf6a9568af69",
+  "scientific_status": "scientifically_blocked",
+  "cache_reuse_verified": true,
+  "repeated_QA_execution_identical_training_ids_rates_velocities_and_bootstraps": true,
+  "all_five_PDFs_rendered_and_visually_inspected": true,
+  "PDF_review": "Readable labels and captions; prediction-status text uses separate lines after layout correction.",
+  "earlier_discrepancies": [
+    {
+      "issue": "Published Ocelli annotations differ from frozen labels",
+      "resolution": "Original author crosswalk confirms frozen identities; preserved both annotation sets and reported the unresolved assignment disagreement."
+    },
+    {
+      "issue": "Independent bootstrap reconstruction initially differed at percentile ties",
+      "resolution": "Used the exact frozen per-row multiplication factor rather than divide-after-multiply arithmetic; all 100 bootstrap estimates now reproduce exactly. No experimental values or thresholds changed."
+    }
+  ],
+  "validation_outcomes_read": false,
+  "test_measurements_read": false,
+  "prediction_models_fitted": 0,
+  "previous_artifacts_preserved": true,
+  "software_checks": {
+    "ruff_lint": 0,
+    "ruff_format": 0,
+    "pytest": 0,
+    "pip_check": 0
+  }
+}

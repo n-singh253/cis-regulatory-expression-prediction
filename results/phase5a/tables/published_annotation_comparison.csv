@@ -1,0 +1,36 @@
+source,published_cell_type,frozen_cell_type,cells
+multivelo_rna,Hair Shaft-cuticle.cortex,Hair Shaft-cuticle.cortex,976
+multivelo_rna,IRS,IRS,611
+multivelo_rna,Medulla,Medulla,756
+multivelo_rna,TAC-1,TAC-1,2947
+multivelo_rna,TAC-2,TAC-2,940
+ocelli_rna,HS - Cortex,Hair Shaft-cuticle.cortex,957
+ocelli_rna,HS - Cortex,IRS,1
+ocelli_rna,HS - Cortex,Medulla,4
+ocelli_rna,HS - Cortex,TAC-1,181
+ocelli_rna,HS - Cortex,TAC-2,37
+ocelli_rna,HS - Medulla,Hair Shaft-cuticle.cortex,29
+ocelli_rna,HS - Medulla,IRS,2
+ocelli_rna,HS - Medulla,Medulla,617
+ocelli_rna,HS - Medulla,TAC-1,196
+ocelli_rna,HS - Medulla,TAC-2,15
+ocelli_rna,IRS - Henle's layer,Hair Shaft-cuticle.cortex,4
+ocelli_rna,IRS - Henle's layer,IRS,505
+ocelli_rna,IRS - Henle's layer,Medulla,171
+ocelli_rna,IRS - Henle's layer,TAC-1,223
+ocelli_rna,IRS - Henle's layer,TAC-2,339
+ocelli_rna,IRS - Huxley's layer,Hair Shaft-cuticle.cortex,48
+ocelli_rna,IRS - Huxley's layer,IRS,1
+ocelli_rna,IRS - Huxley's layer,Medulla,10
+ocelli_rna,IRS - Huxley's layer,TAC-1,534
+ocelli_rna,IRS - Huxley's layer,TAC-2,301
+ocelli_rna,TAC-1,Hair Shaft-cuticle.cortex,29
+ocelli_rna,TAC-1,IRS,60
+ocelli_rna,TAC-1,Medulla,13
+ocelli_rna,TAC-1,TAC-1,1485
+ocelli_rna,TAC-1,TAC-2,145
+ocelli_rna,TAC-2,Hair Shaft-cuticle.cortex,61
+ocelli_rna,TAC-2,IRS,70
+ocelli_rna,TAC-2,Medulla,87
+ocelli_rna,TAC-2,TAC-1,643
+ocelli_rna,TAC-2,TAC-2,130

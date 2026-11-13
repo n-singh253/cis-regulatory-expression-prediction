@@ -1,0 +1,46 @@
+source,cell_type,partition,cells,measurement_read
+multivelo_rna,Hair Shaft-cuticle.cortex,test,150,False
+multivelo_rna,Hair Shaft-cuticle.cortex,train,674,False
+multivelo_rna,Hair Shaft-cuticle.cortex,validation,152,False
+multivelo_rna,IRS,test,91,False
+multivelo_rna,IRS,train,429,False
+multivelo_rna,IRS,validation,91,False
+multivelo_rna,Medulla,test,111,False
+multivelo_rna,Medulla,train,534,False
+multivelo_rna,Medulla,validation,111,False
+multivelo_rna,TAC-1,test,439,False
+multivelo_rna,TAC-1,train,2073,False
+multivelo_rna,TAC-1,validation,435,False
+multivelo_rna,TAC-2,test,138,False
+multivelo_rna,TAC-2,train,660,False
+multivelo_rna,TAC-2,validation,142,False
+multivelo_atac,Hair Shaft-cuticle.cortex,test,150,False
+multivelo_atac,Hair Shaft-cuticle.cortex,train,674,False
+multivelo_atac,Hair Shaft-cuticle.cortex,validation,152,False
+multivelo_atac,IRS,test,91,False
+multivelo_atac,IRS,train,429,False
+multivelo_atac,IRS,validation,91,False
+multivelo_atac,Medulla,test,111,False
+multivelo_atac,Medulla,train,534,False
+multivelo_atac,Medulla,validation,111,False
+multivelo_atac,TAC-1,test,439,False
+multivelo_atac,TAC-1,train,2073,False
+multivelo_atac,TAC-1,validation,435,False
+multivelo_atac,TAC-2,test,138,False
+multivelo_atac,TAC-2,train,660,False
+multivelo_atac,TAC-2,validation,142,False
+ocelli_rna,Hair Shaft-cuticle.cortex,test,170,False
+ocelli_rna,Hair Shaft-cuticle.cortex,train,789,False
+ocelli_rna,Hair Shaft-cuticle.cortex,validation,169,False
+ocelli_rna,IRS,test,95,False
+ocelli_rna,IRS,train,447,False
+ocelli_rna,IRS,validation,97,False
+ocelli_rna,Medulla,test,133,False
+ocelli_rna,Medulla,train,633,False
+ocelli_rna,Medulla,validation,136,False
+ocelli_rna,TAC-1,test,491,False
+ocelli_rna,TAC-1,train,2283,False
+ocelli_rna,TAC-1,validation,488,False
+ocelli_rna,TAC-2,test,145,False
+ocelli_rna,TAC-2,train,677,False
+ocelli_rna,TAC-2,validation,145,False

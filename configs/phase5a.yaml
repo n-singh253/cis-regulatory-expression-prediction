@@ -1,0 +1,41 @@
+seed: 42
+alpha_grid: [0.01, 0.1, 1, 10, 100, 1000]
+main_folds: 5
+inner_folds: 3
+tie_absolute: 1.0e-12
+tie_relative: 1.0e-9
+rna:
+  n_hvg: 2000
+  n_components: 30
+atac:
+  n_components: 30
+  n_iter: 7
+cis:
+  promoter_flank: 2000
+  distal_distance: 250000
+  minimum_detection: 10
+  maximum_promoter_features: 50
+  maximum_distal_features: 50
+controls:
+  random_sets: 5
+  frequency_match_factor: 2
+velocity:
+  target_sum: 10000
+  primary_percentiles: [5, 95]
+  sensitivity_percentiles: [5, 98]
+  minimum_genes: 5
+  minimum_detection_fraction: 0.05
+  minimum_detected: 50
+  minimum_joint_detection: 20
+  minimum_phase_r2: 0.01
+  maximum_gamma_bootstrap_cv: 0.50
+  bootstraps: 100
+  dynamical_max_iter: 20
+execution:
+  memory_budget_gib: 8
+  numerical_threads: 4
+paths:
+  raw: data/raw/mouse_skin/phase5a
+  data: data/interim/mouse_skin/phase5a
+  results: results/phase5a
+  report: reports/interim/phase5a_feasibility.md

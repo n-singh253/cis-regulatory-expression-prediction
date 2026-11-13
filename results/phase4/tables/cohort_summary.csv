@@ -1,0 +1,5 @@
+partition,cell_type,available_cells,context_zero_libraries,ATAC_zero_libraries,eligible_cells
+train,Hair Shaft-cuticle.cortex,794,0,0,794
+train,TAC-1,2289,0,0,2289
+validation,Hair Shaft-cuticle.cortex,170,0,0,170
+validation,TAC-1,490,0,0,490

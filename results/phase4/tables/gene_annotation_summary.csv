@@ -1,0 +1,11 @@
+gene_id,status,reason,annotation_gene_id,chrom,strand,n_TSS,n_promoter_peaks,n_distal_candidates
+Hoxc13,completed,,ENSMUSG00000001655.6,chr15,+,1,7,255
+Krt35,completed,,ENSMUSG00000048013.9,chr11,-,2,4,229
+Lef1,completed,,ENSMUSG00000027985.14,chr3,+,5,9,176
+Dlx3,completed,,ENSMUSG00000001510.8,chr11,+,1,7,328
+Dsp,completed,,ENSMUSG00000054889.10,chr13,+,3,10,225
+Pawr,completed,,ENSMUSG00000035873.8,chr10,+,2,9,170
+Trps1,completed,,ENSMUSG00000038679.16,chr15,-,8,11,94
+Ammecr1,completed,,ENSMUSG00000042225.3,chrX,-,1,5,81
+Slc7a8,completed,,ENSMUSG00000022180.7,chr14,-,2,4,146
+Kcnh1,completed,,ENSMUSG00000058248.12,chr1,+,2,5,139

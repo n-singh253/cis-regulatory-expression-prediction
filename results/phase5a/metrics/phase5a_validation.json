@@ -1,0 +1,130 @@
+{
+  "status": "passed",
+  "fingerprint": "c2b6d20d0f3a43554a5ba93c34741ed5d005c6c47641b0bd496adf6a9568af69",
+  "scientific_status": "scientifically_blocked",
+  "selected_training_cells_validated": 3072,
+  "splicing_features": 6731,
+  "frozen_genes_reported": 10,
+  "measured_genes": 9,
+  "qualified_genes": 0,
+  "maximum_independent_velocity_error": 0.0,
+  "maximum_dynamical_reconstruction_error": 2.2737367544323206e-13,
+  "bootstrap_reproducibility": "100 resamples per estimator independently reproduced",
+  "kinetic_query_exclusion_scopes": 10,
+  "test_measurement_reads": 0,
+  "validation_outcome_reads": 0,
+  "future_target_reads": 0,
+  "previous_artifacts_preserved": true,
+  "gene_QC_reproduction": [
+    {
+      "estimator": "primary",
+      "gene_id": "Hoxc13",
+      "QC_reproduced": true
+    },
+    {
+      "estimator": "primary",
+      "gene_id": "Krt35",
+      "QC_reproduced": true
+    },
+    {
+      "estimator": "primary",
+      "gene_id": "Lef1",
+      "QC_reproduced": true
+    },
+    {
+      "estimator": "primary",
+      "gene_id": "Dsp",
+      "QC_reproduced": true
+    },
+    {
+      "estimator": "primary",
+      "gene_id": "Pawr",
+      "QC_reproduced": true
+    },
+    {
+      "estimator": "primary",
+      "gene_id": "Trps1",
+      "QC_reproduced": true
+    },
+    {
+      "estimator": "primary",
+      "gene_id": "Ammecr1",
+      "QC_reproduced": true
+    },
+    {
+      "estimator": "primary",
+      "gene_id": "Slc7a8",
+      "QC_reproduced": true
+    },
+    {
+      "estimator": "primary",
+      "gene_id": "Kcnh1",
+      "QC_reproduced": true
+    },
+    {
+      "estimator": "p98",
+      "gene_id": "Hoxc13",
+      "QC_reproduced": true
+    },
+    {
+      "estimator": "p98",
+      "gene_id": "Krt35",
+      "QC_reproduced": true
+    },
+    {
+      "estimator": "p98",
+      "gene_id": "Lef1",
+      "QC_reproduced": true
+    },
+    {
+      "estimator": "p98",
+      "gene_id": "Dsp",
+      "QC_reproduced": true
+    },
+    {
+      "estimator": "p98",
+      "gene_id": "Pawr",
+      "QC_reproduced": true
+    },
+    {
+      "estimator": "p98",
+      "gene_id": "Trps1",
+      "QC_reproduced": true
+    },
+    {
+      "estimator": "p98",
+      "gene_id": "Ammecr1",
+      "QC_reproduced": true
+    },
+    {
+      "estimator": "p98",
+      "gene_id": "Slc7a8",
+      "QC_reproduced": true
+    },
+    {
+      "estimator": "p98",
+      "gene_id": "Kcnh1",
+      "QC_reproduced": true
+    }
+  ],
+  "blocked_models_have_no_performance_values": true,
+  "checks": {
+    "ruff_lint": {
+      "returncode": 0,
+      "output": "All checks passed!\n"
+    },
+    "ruff_format": {
+      "returncode": 0,
+      "output": "72 files already formatted\n"
+    },
+    "pytest": {
+      "returncode": 0,
+      "output": "============================= test session starts ==============================\nplatform darwin -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0\nrootdir: <repository>\nconfigfile: pyproject.toml\ntestpaths: tests\nplugins: zarr-3.1.6\ncollected 88 items\n\ntests/test_import.py .                                                   [  1%]\ntests/test_phase1.py ................                                    [ 19%]\ntests/test_phase2.py ..............                                      [ 35%]\ntests/test_phase2b.py ........                                           [ 44%]\ntests/test_phase3.py ...............                                     [ 61%]\ntests/test_phase4.py ................                                    [ 79%]\ntests/test_phase5a.py .............                                      [ 94%]\ntests/test_recovery.py .....                                             [100%]\n\n=============================== warnings summary ===============================\ntests/test_phase2b.py::test_adversarial_heldout_cannot_change_training_trajectory_selection_or_curves\ntests/test_phase2b.py::test_adversarial_heldout_cannot_change_training_trajectory_selection_or_curves\ntests/test_phase2b.py::test_backed_heldout_mutation_leaves_training_derivations_identical\ntests/test_phase2b.py::test_backed_heldout_mutation_leaves_training_derivations_identical\n  <repository>/.venv-phase5a/lib/python3.11/site-packages/numpy/_core/fromnumeric.py:54: FutureWarning: 'Series.swapaxes' is deprecated and will be removed in a future version. Please use 'Series.transpose' instead.\n    return bound(*args, **kwds)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n======================= 88 passed, 4 warnings in 10.09s ========================\n"
+    },
+    "pip_check": {
+      "returncode": 0,
+      "output": "No broken requirements found.\n"
+    }
+  },
+  "protected_payload_open_attempts": []
+}

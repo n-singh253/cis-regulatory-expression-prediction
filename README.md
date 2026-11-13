@@ -442,3 +442,28 @@ results and figures. Models, numeric preprocessing, CV results, predictions and
 provenance are ignored under `data/interim/mouse_skin/phase3/`. Valid caches are
 reused; `--rebuild` recomputes only Phase 3 outputs. High agreement measures
 constructed labels and does not establish independent future-state forecasting.
+## Phase 4: conditional observed-expression learning
+
+```bash
+source .venv/bin/activate
+python -m cisreg.phase4
+python scripts/validate_phase4_outputs.py --checks
+```
+
+Phase 4 uses all frozen TAC-1/hair-shaft training and validation cells, with no future-target
+support filters. Its measured outcome is full-library-normalized target RNA. A new RNA context
+removes all ten frozen targets **before** calculating predictor library totals, HVGs or PCA.
+The experiment compares RNA PCs, sparse RNA HVGs, global LSI, promoter/distal accessibility,
+honest nested out-of-fold RNA residual corrections, depth/calibration controls, five matched-random
+sets and ten state-preserving permutations. Only author peak coordinates, chromosome sizes and
+GENCODE M25 annotation may be downloaded. Cis models require complete coordinate compatibility;
+RNA/global comparisons continue if annotation is blocked.
+
+All fitting, supervised peak selection and tuning use training rows. Validation measurements are
+read only after fitted states, configurations and controls are frozen. Frozen test rows, future
+targets and reference payloads are prohibited. Earlier artifacts and source hashes are preserved.
+The report is `reports/interim/phase4_summary.md`; lightweight tables/figures are in `results/phase4/`;
+per-cell and fitted state stays ignored in `data/interim/mouse_skin/phase4/`. A rerun verifies and
+reuses the complete cache; `--rebuild` affects only Phase 4. Outcomes retain full-library normalization
+dependence. Any ATAC increment is conditional on the chosen RNA representation and does not
+establish temporal prediction, regulatory priming, statistical independence, or causality.

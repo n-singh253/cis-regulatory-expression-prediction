@@ -1,5 +1,6 @@
 # Environments and local configuration
 .venv/
+.venv-phase5a/
 venv/
 env/
 .env
@@ -106,3 +107,15 @@ tmp/
 !results/phase3/metrics/**/*.json
 !results/phase3/figures/**/*.png
 !results/phase3/figures/**/*.pdf
+
+# Isolated Phase 4 summaries; measurements, folds and fitted states remain ignored.
+!results/phase4/tables/**/*.csv
+!results/phase4/metrics/**/*.json
+!results/phase4/figures/**/*.png
+!results/phase4/figures/**/*.pdf
+
+# Phase 5A summaries; raw splicing counts and all per-cell/fitted state stay ignored.
+!results/phase5a/tables/**/*.csv
+!results/phase5a/metrics/**/*.json
+!results/phase5a/figures/**/*.png
+!results/phase5a/figures/**/*.pdf

@@ -1,0 +1,32 @@
+seed: 42
+alpha_grid: [0.01, 0.1, 1, 10, 100, 1000]
+main_folds: 5
+inner_folds: 3
+tie_absolute: 1.0e-12
+tie_relative: 1.0e-9
+rna:
+  n_hvg: 2000
+  n_components: 30
+  normalization_target: 10000
+atac:
+  n_components: 30
+  n_iter: 7
+  normalization_target: 10000
+cis:
+  promoter_flank: 2000
+  distal_distance: 250000
+  minimum_detection: 10
+  maximum_promoter_features: 50
+  maximum_distal_features: 50
+controls:
+  random_sets: 5
+  permutations: 10
+  state_clusters: 10
+  frequency_match_factor: 2
+execution:
+  memory_budget_gib: 8
+  numerical_threads: 4
+paths:
+  data: data/interim/mouse_skin/phase4
+  results: results/phase4
+  report: reports/interim/phase4_summary.md

@@ -1,0 +1,7 @@
+{
+  "estimated_velocity_working_bytes": 508458304,
+  "memory_budget_GiB": 8,
+  "numerical_threads": 4,
+  "whole_matrix_densification": false,
+  "dense_target_columns_only": true
+}

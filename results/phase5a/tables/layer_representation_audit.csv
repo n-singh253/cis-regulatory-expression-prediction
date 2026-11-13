@@ -1,0 +1,8 @@
+source,layer,storage,shape,sample_partition,sample_cells,matrix_payload_read,noninteger_fraction,finite,nonnegative
+multivelo_rna,spliced,csr_matrix,"(np.int64(6436), np.int64(962))",train,100,True,0.9994630872483221,True,True
+multivelo_rna,unspliced,csr_matrix,"(np.int64(6436), np.int64(962))",train,100,True,1.0,True,True
+multivelo_rna,Ms,array,"(6436, 962)",train,0,False,,,
+multivelo_rna,Mu,array,"(6436, 962)",train,0,False,,,
+multivelo_atac,Mc,csr_matrix,"(np.int64(6436), np.int64(962))",train,0,False,,,
+ocelli_rna,spliced,csr_matrix,"(np.int64(7160), np.int64(6731))",train,100,True,0.0,True,True
+ocelli_rna,unspliced,csr_matrix,"(np.int64(7160), np.int64(6731))",train,100,True,0.0,True,True

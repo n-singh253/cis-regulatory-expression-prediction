@@ -1,0 +1,21 @@
+{
+  "fingerprint": "20b2a6537798dba854e5d307d512eefd9b2faef521cada1ab125ea51aa06802c",
+  "QA_rebuild_model_and_alpha_selections_identical": true,
+  "QA_rebuild_selected_peaks_identical": true,
+  "maximum_validation_prediction_difference": 0.0,
+  "reviewed_prediction_rows": 349800,
+  "test_contents_accessed": false,
+  "cache_reuse_verified": true,
+  "cache_message": "verified Phase 4; no fitting or validation measurement access",
+  "PDF_rendering": "All six final PDFs rendered with macOS sips and visually inspected; labels, legends, and data marks readable; no clipping.",
+  "reviewed_figures": [
+    "01_rna_multimodal_r2.pdf",
+    "02_per_gene_increment.pdf",
+    "03_promoter_distal_ablation.pdf",
+    "04_residual_correction.pdf",
+    "05_peak_features.pdf",
+    "06_negative_controls.pdf"
+  ],
+  "previous_artifacts_preserved": true,
+  "validation_model_selection_performed": false
+}
