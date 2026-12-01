@@ -1,0 +1,14 @@
+paths:
+  phase7_run: regulatory_links
+horizons: [0.05, 0.10, 0.15]
+primary: 0.10
+mlp_candidate_ids:
+  primary: [baseline, narrower, faster_lr]
+  sensitivity: [baseline, faster_lr]
+controls:
+  permutation_seeds: [503, 521]
+  random_peak_seeds: [401, 419]
+execution:
+  preprocessing_threads: 4
+  workers: 10
+pseudotime_bins: [0, 0.25, 0.50, 0.75, 1.000001]
