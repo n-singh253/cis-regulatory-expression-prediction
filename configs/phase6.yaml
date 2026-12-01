@@ -1,0 +1,16 @@
+# One-factor changes around the small baseline, fixed before external evaluation.
+seeds: [17, 42, 73]
+candidates:
+  - {id: baseline, widths: [64, 32], dropout: 0.10, learning_rate: 0.001, weight_decay: 0.0001}
+  - {id: narrower, widths: [32, 16], dropout: 0.10, learning_rate: 0.001, weight_decay: 0.0001}
+  - {id: more_dropout, widths: [64, 32], dropout: 0.20, learning_rate: 0.001, weight_decay: 0.0001}
+  - {id: faster_lr, widths: [64, 32], dropout: 0.10, learning_rate: 0.003, weight_decay: 0.0001}
+  - {id: more_decay, widths: [64, 32], dropout: 0.10, learning_rate: 0.001, weight_decay: 0.01}
+training:
+  activation: relu
+  batch_size: 256
+  max_epochs: 70
+  patience: 10
+execution:
+  preprocessing_threads: 4
+  workers: 6
