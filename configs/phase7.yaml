@@ -1,0 +1,19 @@
+paths:
+  phase6_run: standard_mlp
+linking:
+  neighborhood_size: 40
+  neighborhood_seed: 251
+  minimum_cells: 10
+  minimum_neighborhoods: 5
+  minimum_correlation: 0.20
+  distance_scale_bp: 100000
+  maximum_links: 15
+controls:
+  random_peak_seeds: [401, 419, 433]
+  permutation_seeds: [503, 521, 541]
+  rna_state_seed: 42
+  rna_states: 10
+  match_jitter: 0.25
+execution:
+  preprocessing_threads: 4
+  mlp_workers: 6
