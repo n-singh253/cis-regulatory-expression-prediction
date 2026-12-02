@@ -1,0 +1,46 @@
+dataset: GSE194122
+cohort: [Proerythroblast, Erythroblast, Normoblast]
+donors:
+  train: [donor1, donor2, donor3, donor5, donor6, donor7]
+  validation: [donor4, donor8]
+  test: [donor9, donor10]
+minimum_train_stage_cells: 8
+minimum_external_stage_cells: 30
+minimum_external_cells: 300
+# Priority spans heme synthesis, hemoglobin, erythroid membrane and transcription.
+target_priority:
+  ALAS2: erythroid heme synthesis
+  AHSP: alpha-globin stabilization
+  HBB: beta-globin
+  GYPA: erythroid surface membrane
+  KLF1: erythroid transcription factor
+  GATA1: erythroid transcription factor
+  SLC4A1: erythroid membrane anion exchange
+  EPB42: red-cell membrane skeleton
+  CA1: erythroid carbonic anhydrase
+  FECH: terminal heme synthesis step
+  TFRC: iron uptake during erythropoiesis
+  BPGM: erythroid 2,3-BPG synthesis
+  RHAG: erythroid Rh membrane complex
+  TMCC2: erythroid membrane maturation
+  SPTA1: erythrocyte spectrin
+  EPOR: erythropoietin response
+  TAL1: erythroid transcription factor
+  HEMGN: erythroid differentiation regulator
+target_count: 10
+target_min_detection: 0.05
+target_min_variance: 0.01
+validation_r2_variance_floor: 0.000001
+annotation:
+  assembly: GRCh38/hg38
+  gtf: https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_44/gencode.v44.primary_assembly.annotation.gtf.gz
+  chrom_sizes: https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/hg38.chrom.sizes
+  chrom_aliases: https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/hg38.chromAlias.txt
+  assembly_evidence: https://www.nature.com/articles/s41592-025-02854-5
+mlp_candidates: [baseline, faster_lr]
+structured_candidates: [baseline, faster_lr]
+nuisance_ridge_alpha: 100
+permutation_seeds: [503, 521]
+random_peak_seeds: [401, 419]
+workers: 10
+preprocessing_threads: 4
