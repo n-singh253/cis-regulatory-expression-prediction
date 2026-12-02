@@ -1,0 +1,10 @@
+phase: 5B
+velocity_run: SRR10428407
+archive_study: PRJNA588784
+archive_sample: GSM4156608
+bam_probe_bytes: 1048576
+minimum_free_gib: 70
+count_tool_version: 0.1.0
+recount_threads: 4
+sctie_series: GSE223041
+chronological_genes: [Pou5f1, Nanog, Sox2, T, Eomes, Mixl1, Foxa2, Sox17, Gata4, Gata6]
