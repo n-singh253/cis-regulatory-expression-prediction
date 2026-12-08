@@ -64,10 +64,36 @@ def compare_counts(reader, paths):
         raise ValueError("Ambiguous Ensembl accession among count matrices")
     all_rows = cells.get_indexer(shared)
     new_columns, old_columns = indexed_new.get_indexer(genes), indexed_old.get_indexer(genes)
+    matched_new = tuple(layer[all_rows][:, new_columns] for layer in raw)
+    matched_old = tuple(layer[:, old_columns] for layer in old_counts)
+    shared_detection = []
+    for source, layers in (("recount", matched_new), ("ocelli", matched_old)):
+        spliced, unspliced = (layer > 0 for layer in layers)
+        for layer, detected in (
+            ("spliced", spliced),
+            ("unspliced", unspliced),
+            ("joint", spliced.multiply(unspliced)),
+        ):
+            shared_detection.append(
+                {
+                    "source": source,
+                    "layer": layer,
+                    "matched_cells": len(shared),
+                    "matched_genes": len(genes),
+                    "detected_cell_gene_entries": detected.nnz,
+                    "detected_genes": np.count_nonzero(detected.getnnz(axis=0)),
+                    "detected_cells": np.count_nonzero(detected.getnnz(axis=1)),
+                    "median_detected_genes_per_cell": np.median(detected.getnnz(axis=1)),
+                }
+            )
+    pd.DataFrame(shared_detection).to_csv(
+        paths["tables"] / "recount_ocelli_shared_detection.csv", index=False
+    )
     stats = []
     coverage = []
-    for name, a, b in zip(("spliced", "unspliced"), raw, old_counts, strict=True):
-        new, published = a[all_rows][:, new_columns], b[:, old_columns]
+    for name, a, new, published in zip(
+        ("spliced", "unspliced"), raw, matched_new, matched_old, strict=True
+    ):
         total_new = np.asarray(new.sum(axis=1)).ravel()
         total_old = np.asarray(published.sum(axis=1)).ravel()
         current_positive = a > 0

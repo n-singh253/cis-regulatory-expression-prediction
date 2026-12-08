@@ -3,6 +3,7 @@
 import argparse
 import gzip
 import json
+from itertools import groupby
 from pathlib import Path
 
 import h5py
@@ -40,6 +41,7 @@ def check_count_archive(path, partition, roster):
         accessions = read_elem(f["var"][f["var"].attrs["_index"]])
         require(len(set(accessions)) == len(accessions), "Duplicate recount gene accessions")
         counts = {}
+        cell_molecules = np.zeros(len(cell_ids), dtype=np.uint64)
         for key in ("spliced", "unspliced", "ambiguous"):
             dataset = f[f"layers/{key}"]
             values = dataset["data"][:]
@@ -54,7 +56,56 @@ def check_count_archive(path, partition, roster):
                 "Sparse recount contains duplicate coordinates, unsorted indices or zeros",
             )
             counts[key] = int(values.sum(dtype=np.uint64))
-    return {"cells": len(cell_ids), "genes": len(accessions), "molecules": counts}
+            cell_molecules += np.asarray(matrix.sum(axis=1, dtype=np.uint64)).ravel()
+    return (
+        {"cells": len(cell_ids), "genes": len(accessions), "molecules": counts},
+        dict(zip(cell_ids, cell_molecules.tolist(), strict=True)),
+    )
+
+
+def verify_molecule_accounting(work, roster, counted, alignment):
+    """Audit the counter's exact CB/UB keys on the training-only, barcode-sorted BAM."""
+    import pysam
+
+    whitelist = (work / "recount_train.barcodes.txt").read_text().splitlines()
+    authorized = {barcode + SUFFIX for barcode in whitelist}
+    scope = roster.loc[list(authorized)]
+    require(
+        len(authorized) == len(whitelist) == alignment["written_cell_count"]
+        and scope.partition.eq("train").all()
+        and scope.cell_type.isin(POPULATIONS).all(),
+        "Unexpected cell in the training barcode whitelist",
+    )
+    candidates = {}
+    records = 0
+    bam = work / "cellsorted_recount_train.bam"
+    pysam.quickcheck(str(bam))
+    with pysam.AlignmentFile(bam, "rb", threads=4) as source:
+        for barcode, reads in groupby(
+            source.fetch(until_eof=True), key=lambda read: read.get_tag("CB")
+        ):
+            cell = barcode + SUFFIX
+            require(cell in authorized and cell not in candidates, "Invalid sorted BAM barcode")
+            umis = set()
+            for read in reads:
+                umis.add(read.get_tag("UB"))
+                records += 1
+            candidates[cell] = len(umis)
+    require(candidates.keys() == authorized, "Sorted BAM barcodes do not match the whitelist")
+    require(records == alignment["statistics"]["written"], "Sorted BAM alignment count differs")
+    require(
+        all(cell in candidates and count <= candidates[cell] for cell, count in counted.items()),
+        "Molecule counts exceed the exact distinct barcode/UMI keys in a training cell",
+    )
+    distinct = sum(candidates.values())
+    assigned = sum(counted.values())
+    return {
+        "authorized_input_alignments": records,
+        "distinct_cell_umi_keys": distinct,
+        "extra_alignments_with_repeated_cell_umi_keys": records - distinct,
+        "assigned_including_ambiguous": assigned,
+        "unassigned_cell_umi_keys": distinct - assigned,
+    }
 
 
 def verify_kinetics(root, paths, source, config, gate):
@@ -167,7 +218,7 @@ def verify_velocity(root, paths):
         root / "data/interim/mouse_skin/phase2/cell_partitions.csv",
         usecols=["cell_id", "partition", "cell_type"],
     ).set_index("cell_id")
-    pilot = check_count_archive(work / "pilot/pilot.h5ad", "train", roster)
+    pilot, _ = check_count_archive(work / "pilot/pilot.h5ad", "train", roster)
     require(
         pilot["molecules"]["spliced"] and pilot["molecules"]["unspliced"],
         "The pilot must verify both count layers",
@@ -192,13 +243,15 @@ def verify_velocity(root, paths):
             "velocity_prediction.json",
         )
     )
+    molecule_accounting = {}
     if status["training_recount_executed"]:
         full = record(work / "recount_complete.json")
         path = work / full["path"]
         require(file_digest(path) == full["sha256"], "Completed recount archive checksum changed")
-        data = check_count_archive(path, "train", roster)
+        data, counted = check_count_archive(path, "train", roster)
+        alignment_path = work / "recount_alignment_ledger.json"
         require(
-            file_digest(work / "recount_alignment_ledger.json") == full["alignment_ledger_sha256"],
+            file_digest(alignment_path) == full["alignment_ledger_sha256"],
             "Full recount ledger checksum changed",
         )
         require(
@@ -223,6 +276,11 @@ def verify_velocity(root, paths):
         qc = pd.read_csv(tables / "primary_velocity_QC.csv")
         require(set(qc.gene_id) == set(copied.gene_id), "Not all frozen genes were audited")
         verify_kinetics(root, paths, path, config, kinetic)
+        molecule_accounting = {
+            "training_molecule_accounting": verify_molecule_accounting(
+                work, roster, counted, record(alignment_path)
+            )
+        }
         if prediction["status"] == "completed":
             check_count_archive(work / "recount_validation.h5ad", "validation", roster)
             require(kinetic["status"] == "passed", "Prediction bypassed the primary quality gate")
@@ -239,6 +297,7 @@ def verify_velocity(root, paths):
         "full_recount": status["training_recount_executed"],
         "velocity_status": prediction["status"],
         "protected_measurements_counted": 0,
+        **molecule_accounting,
     }
 
 

@@ -40,7 +40,7 @@ def previous(root):
     for top in ("data", "results", "reports"):
         for path in (root / top).rglob("*"):
             relative = path.relative_to(root)
-            if "phase11" in relative.parts or not path.is_file():
+            if "phase11" in relative.parts or "phase5c" in relative.parts or not path.is_file():
                 continue
             stat = path.stat()
             files[str(relative)] = [stat.st_size, stat.st_mtime_ns, stat.st_ino]

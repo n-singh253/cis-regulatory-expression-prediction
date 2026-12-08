@@ -1,0 +1,47 @@
+# Frozen before inspecting any Phase 5C estimator output.
+seed: 42
+neighbors: 30
+pcs: 30
+hvg: 2000
+resample_fraction: 0.8
+resample_seeds: [101, 211, 307]
+candidate_markers:
+  # Hair shaft and root sheath differentiation
+  - Krt31
+  - Krt32
+  - Krt33a
+  - Krt33b
+  - Krt34
+  - Krt36
+  - Krt71
+  - Krt72
+  - Krt73
+  - Krt74
+  - Krt75
+  - Krt81
+  - Krt83
+  - Krt85
+  - Krt86
+  - Tchh
+  - Gata3
+  - Msx2
+  - Foxn1
+  - Gjb6
+  # Proliferating transit-amplifying cells
+  - Mki67
+  - Top2a
+  - Pcna
+  - Cdk1
+  - Ccnb1
+  - Ccna2
+  - Ube2c
+  - Birc5
+minimum_raw_detection: 0.05
+minimum_joint_cells: 20
+minimum_likelihood: 0.1
+minimum_portrait_r2_each_layer: 0.10
+minimum_direction_auc: 0.60
+minimum_velocity_iqr: 0.0
+minimum_velocity_refit_spearman: 0.70
+maximum_rate_ratio_cv: 0.50
+minimum_panel: 5

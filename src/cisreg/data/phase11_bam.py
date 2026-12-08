@@ -181,13 +181,15 @@ def genome_compatibility(root, references, output):
     }
 
 
-def scan_bam(bam_path, roster, output, *, pilot=False, threads=4, partition="train"):
+def scan_bam(
+    bam_path, roster, output, *, pilot=False, threads=4, partition="train", populations=POPULATIONS
+):
     if partition not in {"train", "validation"}:
         raise PermissionError("Only the training and frozen validation cohorts may be counted")
     import pysam
 
     # Row eligibility is decided from the name and frozen metadata before accessing CIGAR or tags.
-    allowed = set(roster.index[roster.partition.eq(partition) & roster.cell_type.isin(POPULATIONS)])
+    allowed = set(roster.index[roster.partition.eq(partition) & roster.cell_type.isin(populations)])
     identity = roster.partition.to_dict()
     stats, tags = Counter(), Counter()
     observed, kept = set(), set()
@@ -244,7 +246,7 @@ def scan_bam(bam_path, roster, output, *, pilot=False, threads=4, partition="tra
     output.with_suffix(".barcodes.txt").write_text("\n".join(sorted(kept)) + "\n")
     # Identifier-only overlap, including protected IDs. Never summarize their alignments.
     overlap = Counter(identity.get(bc, "outside_repository") for bc in observed)
-    lineage = set(roster.index[roster.cell_type.isin(POPULATIONS)])
+    lineage = set(roster.index[roster.cell_type.isin(populations)])
     lineage_overlap = Counter(identity.get(bc, "outside_repository") for bc in observed & lineage)
     return {
         "statistics": dict(stats),
