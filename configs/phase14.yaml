@@ -1,0 +1,24 @@
+mouse_accession: GSE140203
+human_accession: GSE194122
+mouse_test_size: 662
+human_test_size: 943
+mouse_primary_models: [M-R0, M-RD, M-RDA, M-RDA-P503, M-RDA-P521]
+mouse_panel_models:
+  - RNA/extended
+  - RNA/block
+  - Global/extended
+  - Global/block
+  - RNA-depth/extended
+  - RNA-depth/block
+  - Global-permuted-503/extended
+  - Global-permuted-521/extended
+  - Global-permuted-503/block
+  - Global-permuted-521/block
+human_neural_seeds: [17, 42, 73]
+permutation_seeds: [503, 521]
+mouse_bootstrap_seed: 5131
+mouse_bootstrap_replicates: 2000
+human_cell_type_minimum: 30
+human_r2_variance_floor: 0.000001
+mouse_r2_variance_floor: 0.000000000001
+panel_practical_delta_r2: 0.01
