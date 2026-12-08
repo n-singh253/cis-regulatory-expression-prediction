@@ -1,0 +1,31 @@
+seed: 42
+rna_hvgs: 2000
+rna_pcs: 30
+atac_lsi: 30
+depth_component_abs_rho: 0.50
+neighbors: 30
+sensitivity_neighbors: [20, 45]
+modality_atac_weight_bounds: [0.20, 0.80]
+projection_neighbors: 15
+projection_distance_quantile: 0.99
+projection_maximum_dispersion: 0.15
+rna_state_clusters: 10
+permutation_seed: 503
+# Fix suitability cutoffs before inspecting results. The graph checks inherit
+# the earlier lineage design. Projection tolerances are on normalized DPT.
+suitability:
+  minimum_root_component: 0.99
+  minimum_endpoint_separation: 0.15
+  minimum_median_stability: 0.85
+  minimum_worst_stability: 0.70
+  minimum_projection_rho: 0.85
+  maximum_projection_mae: 0.08
+  minimum_reliable_fraction: 0.90
+  minimum_target_coverage: 0.50
+reference:
+  bandwidth: 0.05
+  minimum_cells: 30
+  minimum_effective: 20
+  minimum_each_side: 5
+horizon: 0.10
+workers: 8
