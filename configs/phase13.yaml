@@ -1,0 +1,19 @@
+# Exploratory protocol fixed before the Workstream 8A validation runs.
+seed: 42
+larger_alphas: [10000, 100000, 1000000, 100000000]
+# Penalties on mean loss; multiply by fitting n to obtain sklearn alpha.
+block_mse_penalties: [0.0001, 0.001, 0.01, 0.1, 1, 10, 100, 10000]
+block_atac_ratios: [0.1, 1, 10, 100, 10000]
+permutation_seeds: [503, 521]
+random_peak_seeds: [401, 419]
+metacell_sizes: [20, 40]
+metacell_rna_pcs: 15
+metacell_atac_lsi: 15
+metacell_minimum_validation: 15
+panel_size: 250
+panel_minimum_detection_each_state: 0.05
+panel_minimum_variance: 0.05
+panel_minimum_state_effect: 0.20
+practical_delta_r2: [0.01, 0.05]
+cell_bootstrap_repeats: 400
+human_workers: 8
