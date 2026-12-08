@@ -1,0 +1,108 @@
+{
+  "status": "proposal_only_mouse_execution_not_authorized",
+  "classification": "A_historical_access_without_demonstrated_modeling_contamination",
+  "original_zero_prior_read_requirement_satisfied": false,
+  "verified_provenance": {
+    "phase14_plan_sha256": "37657027caec99bfc2696d9a95fc6ef94b776164b749cdd7ec98c8b9ed6cbb29",
+    "phase2b_freeze_sha256": "bd1a3b34a8f48ad37f0b70adaae3c255b7dcc0d621360e41e6043fe20128b73e",
+    "roster_sha256": "28a8020759c3599d2d591a5acc6532cec925b2237e46c8226eaf0826b8a1b22c",
+    "lineage_roster_counts": {
+      "train": 3083,
+      "validation": 660,
+      "test": 662
+    },
+    "phase2b_logged_raw_test_reads": 1,
+    "phase2b_cells_projected": 662,
+    "phase2b_cells_reliably_projected": 652,
+    "phase2b_archived_artifact_records": {
+      "data/interim/mouse_skin/phase2b/test_assignments.csv": {
+        "bytes": 118247,
+        "sha256": "d2b6f4d89e4b994b2aadb214908ad9cdcafa2d7cf4fba571d0d6afef25ba1f33"
+      },
+      "data/interim/mouse_skin/phase2b/test_generation_started.json": {
+        "bytes": 159,
+        "sha256": "260533a92b31fb545d0b5da2e3afc048cf7aaeb086119253623312b31c419125"
+      },
+      "data/interim/mouse_skin/phase2b/test_query_inputs.npz": {
+        "bytes": 84284,
+        "sha256": "e4b76798122c879a336b19dec40b1ae9aa58b38c73f226e8dc44894b52da2d40"
+      },
+      "data/interim/mouse_skin/phase2b/test_targets.parquet": {
+        "bytes": 700297,
+        "sha256": "f720f2f1699989c1de955cc3eac63aee3c085616ac6e3c2e9bac5a903eda8494"
+      },
+      "results/phase2b/tables/test_support.csv": {
+        "bytes": 2203,
+        "sha256": "34ea6d50570f1c77bc11147cdd7b124fdb6a1be6d75de11d3e9d506717086405"
+      }
+    },
+    "phase4_preprocessing_fit_scopes": {
+      "rna": 87,
+      "atac": 66
+    },
+    "phase13_panel_training_cv_scopes": 5,
+    "phase14_mouse_primary_training_scopes": 6,
+    "phase14_authorized_datasets": [
+      "human"
+    ]
+  },
+  "verifier_sha256": "2ef308686a0d8e0e7fd9577a106ec05f01dd4e417dfe2787c3b5858a5a5ee414",
+  "scope": {
+    "cohort": "GSE140203 SHARE-seq TAC-1 and hair-shaft, 662 frozen mouse test IDs",
+    "eligible_endpoints": [
+      "mouse_primary_measured_expression",
+      "mouse_250_gene_measured_expression"
+    ],
+    "inferred_downstream": "retain Phase 9 historical validation under the existing test guard",
+    "human": "preserve the sealed Phase 14 evaluation; no re-execution"
+  },
+  "frozen_protocol": {
+    "primary_models": [
+      "M-R0",
+      "M-RD",
+      "M-RDA",
+      "M-RDA-P503",
+      "M-RDA-P521"
+    ],
+    "secondary_models": [
+      "RNA/extended",
+      "RNA/block",
+      "Global/extended",
+      "Global/block",
+      "RNA-depth/extended",
+      "RNA-depth/block",
+      "Global-permuted-503/extended",
+      "Global-permuted-521/extended",
+      "Global-permuted-503/block",
+      "Global-permuted-521/block"
+    ],
+    "gene_panels": "exact ordered panels in the parent plan dry_run metadata",
+    "fit_inputs": "only model and preprocessing checkpoints already hashed in the parent plan",
+    "targets": "measured log1p expression per 10000 using full RNA library",
+    "predictor_RNA": "exclude all task targets before RNA normalization and PCA",
+    "inclusion": "nonzero context RNA and ATAC on frozen roster; matched models",
+    "permutation_seeds": [
+      503,
+      521
+    ],
+    "permutations": "reuse frozen within-RNA-state implementation and salts for each task",
+    "primary_contrast": "M-RDA minus M-RD, paired gene-wise R2 and MSE; include depth and both controls",
+    "secondary_summary": "all frozen genes; mean, median, p05/p95; fractions positive and >=0.01",
+    "mouse_r2_variance_floor": 1e-12,
+    "panel_practical_delta_r2": 0.01,
+    "mouse_bootstrap": {
+      "seed": 5131,
+      "replicates": 2000,
+      "scope": "paired, stratified by annotated state; conditional on the sampled cohort and frozen fits"
+    },
+    "training_and_model_selection": "no refitting, tuning, or human-result-driven model or endpoint changes",
+    "execution_gate": [
+      "Obtain explicit authorization for the qualified mouse-only evaluation.",
+      "Verify the parent plan, this addendum, and the recorded mouse input and checkpoint hashes.",
+      "Use a separate mouse-only runner, exclusive journal, and output directory. Smoke-test the runner using permitted development data or fixtures.",
+      "Read the exact frozen mouse RNA and ATAC rosters once each and use the acquired data for both measured endpoints.",
+      "Seal predictions before scoring, independently verify all registered contrasts, and retain all planned outputs."
+    ]
+  },
+  "reporting": "Qualified within-cohort cell holdout with prior RNA processing and documented support disclosure. No donor-level replication or original zero-prior-read claim."
+}
