@@ -1,0 +1,148 @@
+{
+  "GSE235646": [
+    {
+      "sample": "GSM7506773",
+      "donor": "BM24M",
+      "matrix_dimensions": [
+        196286,
+        10780
+      ],
+      "joint_nonzero_entries": 80749896,
+      "feature_types": {
+        "Gene Expression": 36601,
+        "Peaks": 159685
+      },
+      "panel_symbols_present": [
+        "AHSP",
+        "ALAS2",
+        "CA1",
+        "EPB42",
+        "FECH",
+        "GATA1",
+        "GYPA",
+        "HBB",
+        "KLF1",
+        "SLC4A1"
+      ],
+      "index_sha256": {
+        "features": "0f76321c3cbc2828091bb8ed37d38dd1c45b7e40907b9ae7b97a58d38865e323",
+        "barcodes": "bc34bffbd2e74e6b018f20838e57aaa61fc4367bf60d571d0b56f1f83db94419"
+      },
+      "source": {
+        "features": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7506nnn/GSM7506773/suppl/GSM7506773_BM24M_features.tsv.gz",
+        "barcodes": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7506nnn/GSM7506773/suppl/GSM7506773_BM24M_barcodes.tsv.gz"
+      }
+    },
+    {
+      "sample": "GSM7506774",
+      "donor": "BM26F",
+      "matrix_dimensions": [
+        203534,
+        9626
+      ],
+      "joint_nonzero_entries": 76392225,
+      "feature_types": {
+        "Gene Expression": 36601,
+        "Peaks": 166933
+      },
+      "panel_symbols_present": [
+        "AHSP",
+        "ALAS2",
+        "CA1",
+        "EPB42",
+        "FECH",
+        "GATA1",
+        "GYPA",
+        "HBB",
+        "KLF1",
+        "SLC4A1"
+      ],
+      "index_sha256": {
+        "features": "da70f7e3a8bf4a68a87ab06561188cb078906aa1af52de092b8dde0670e9bb98",
+        "barcodes": "12e1ae3b698b5197597e2d1e91022492c453e72baad911dad7ab706d91e5374f"
+      },
+      "source": {
+        "features": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7506nnn/GSM7506774/suppl/GSM7506774_BM26F_features.tsv.gz",
+        "barcodes": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7506nnn/GSM7506774/suppl/GSM7506774_BM26F_barcodes.tsv.gz"
+      }
+    },
+    {
+      "sample": "GSM7506775",
+      "donor": "BM70F",
+      "matrix_dimensions": [
+        193252,
+        9411
+      ],
+      "joint_nonzero_entries": 61442249,
+      "feature_types": {
+        "Gene Expression": 36601,
+        "Peaks": 156651
+      },
+      "panel_symbols_present": [
+        "AHSP",
+        "ALAS2",
+        "CA1",
+        "EPB42",
+        "FECH",
+        "GATA1",
+        "GYPA",
+        "HBB",
+        "KLF1",
+        "SLC4A1"
+      ],
+      "index_sha256": {
+        "features": "a804701b7f66a8ddf89822a7f4e5a183c3d8525d22b662b570daf65fc4ef7feb",
+        "barcodes": "563157676662739e1392a2331b99836b6d4645d48ac45d70e0bceba5572f86d6"
+      },
+      "source": {
+        "features": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7506nnn/GSM7506775/suppl/GSM7506775_BM70F_features.tsv.gz",
+        "barcodes": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7506nnn/GSM7506775/suppl/GSM7506775_BM70F_barcodes.tsv.gz"
+      }
+    },
+    {
+      "sample": "GSM7506776",
+      "donor": "BM77F",
+      "matrix_dimensions": [
+        209626,
+        13800
+      ],
+      "joint_nonzero_entries": 84925153,
+      "feature_types": {
+        "Gene Expression": 36601,
+        "Peaks": 173025
+      },
+      "panel_symbols_present": [
+        "AHSP",
+        "ALAS2",
+        "CA1",
+        "EPB42",
+        "FECH",
+        "GATA1",
+        "GYPA",
+        "HBB",
+        "KLF1",
+        "SLC4A1"
+      ],
+      "index_sha256": {
+        "features": "ffe13d06308efdbe3b0da436c79b121d83157c7c5af67daf8d8a156fafa5f769",
+        "barcodes": "70398dcd646d21c887ab96f8a6f4b89be68c23965b0aea70232769bfd6b6e250"
+      },
+      "source": {
+        "features": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7506nnn/GSM7506776/suppl/GSM7506776_BM77F_features.tsv.gz",
+        "barcodes": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7506nnn/GSM7506776/suppl/GSM7506776_BM77F_barcodes.tsv.gz"
+      }
+    }
+  ],
+  "HDMA": {
+    "table_s2_url": "https://raw.githubusercontent.com/GreenleafLab/HDMA/main/tables/table_s2.tsv",
+    "table_s2_sha256": "377aaaa6c665ba20c4d7af1de031ed67b7e5c14a5c78dde6fdd376a691f4c87c",
+    "liver_cells": 71807,
+    "erythroblast_counts": {
+      "LI_0_cycling erythroblast": 16461,
+      "LI_5_early erythroblast": 3762,
+      "LI_2_erythroblast 1": 8716,
+      "LI_8_erythroblast 2": 2362
+    }
+  },
+  "scope": "Public feature/barcode metadata and first 8192 compressed bytes of joint matrix headers. No count matrices or fragments transferred in full."
+}

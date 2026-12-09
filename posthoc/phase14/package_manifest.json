@@ -1,0 +1,36 @@
+{
+  "status": "complete_exploratory_post_hoc_package",
+  "phase14_plan_sha256": "37657027caec99bfc2696d9a95fc6ef94b776164b749cdd7ec98c8b9ed6cbb29",
+  "original_evidence_verified": true,
+  "derived_outputs_reproduced_byte_for_byte": 33,
+  "visual_pdf_check_passed": true,
+  "test_summary": {
+    "base_passed": 93,
+    "base_skipped": 13,
+    "isolated_passed": 15,
+    "ruff_passed": true,
+    "pip_check_both_environments": true
+  },
+  "sources_and_narrative": {
+    "findings.md": {
+      "bytes": 16659,
+      "sha256": "3427adc61da95882b34f347326d4ce6a7444629769815f1137d160135648eee6"
+    },
+    "replication_feasibility.md": {
+      "bytes": 6645,
+      "sha256": "4558d0462e4974277c02ebffcec7e58f06f151b614abe2644be5caf627e2faa9"
+    },
+    "replication_metadata_checks.json": {
+      "bytes": 4416,
+      "sha256": "91a1774f67b53e6ba92ca0a39d8b149c4c333747d18bf14a455d2b28c23a9e3a"
+    },
+    "replication_protocol.md": {
+      "bytes": 3906,
+      "sha256": "a7604ea3dfd4a29d8d09249214aedbc9e80feb7ca7bd6e641eeaec30721a9bfe"
+    },
+    "reproducibility.json": {
+      "bytes": 12648,
+      "sha256": "404729c382dcf9b7bff97e9f00b56f00e81c3b9e25a6afa7506c531e3001c915"
+    }
+  }
+}

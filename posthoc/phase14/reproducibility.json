@@ -1,0 +1,321 @@
+{
+  "stage": "exploratory_post_hoc_diagnostics",
+  "phase14_plan_sha256": "37657027caec99bfc2696d9a95fc6ef94b776164b749cdd7ec98c8b9ed6cbb29",
+  "evidence_seals": {
+    "data/interim/phase14/evidence_seal.json": {
+      "bytes": 921,
+      "sha256": "778a706c7f0ea7e2fb63ecfe68f0e1a1447ccf876581cfb059073042740f92d8"
+    },
+    "results/phase14/evidence_manifest.json": {
+      "bytes": 2783,
+      "sha256": "49bbcbbb16c133b4bf0e4ce4865dc91656bec044ee3af0fce16f11dcf4abda21"
+    },
+    "data/interim/phase14/test_completed.json": {
+      "bytes": 1210,
+      "sha256": "cc86a0579a3438e9d5df76fa51df6dcc1b79399443782066d198a52847500b0c"
+    },
+    "data/interim/phase14/qualified_mouse/test_completed.json": {
+      "bytes": 1516,
+      "sha256": "cb213af825ed6a37052c7661a28573d8e8f7915a78c07b384130e748aae63d7c"
+    },
+    "results/phase14/qualified_mouse/evidence_seal.json": {
+      "bytes": 3694,
+      "sha256": "d0a6febb82028a7ad77ae9110acbd82f621843b10f7331ed61df06cd98386cf9"
+    }
+  },
+  "additional_inputs": {
+    "configs/phase10.yaml": {
+      "bytes": 1767,
+      "sha256": "8ed95c4c01c8535d3f0e54feb97d51f96a66c467c33191b006096b4488490d1c"
+    },
+    "configs/phase6.yaml": {
+      "bytes": 729,
+      "sha256": "21564cf050b3bca46ac1b077e1d3f72d78f7ba39dc5274767d0254b39e4530bf"
+    },
+    "data/interim/bone_marrow/phase10/model_jobs/mlp-H-depth-AHSP/history.csv.gz": {
+      "bytes": 37606,
+      "sha256": "ae72528e5db484fa088d18efcff884a31b0e6f9c9afbdccd9198a37b5dfc972d"
+    },
+    "data/interim/bone_marrow/phase10/model_jobs/mlp-H-depth-ALAS2/history.csv.gz": {
+      "bytes": 24118,
+      "sha256": "2a95cc676c88f69b127cf9f451e33c7f6a3f2439f79745269b4ed5d514f01c06"
+    },
+    "data/interim/bone_marrow/phase10/model_jobs/mlp-H-depth-CA1/history.csv.gz": {
+      "bytes": 27630,
+      "sha256": "6c2a88f580ca709ec2261d2e3bfc44eeaf78c49173f7c50deb37b78c0768786b"
+    },
+    "data/interim/bone_marrow/phase10/model_jobs/mlp-H-depth-EPB42/history.csv.gz": {
+      "bytes": 21875,
+      "sha256": "32a6fb263f72e1bb66b3ef027b7f2457dd70c160d9ee2997c86fb0cac555f825"
+    },
+    "data/interim/bone_marrow/phase10/model_jobs/mlp-H-depth-FECH/history.csv.gz": {
+      "bytes": 21406,
+      "sha256": "bb6ff763780d002c213e94eae62ec51f3418451fec133a81cf4254abb16de922"
+    },
+    "data/interim/bone_marrow/phase10/model_jobs/mlp-H-depth-GATA1/history.csv.gz": {
+      "bytes": 15578,
+      "sha256": "fbb002e5dfeb10751c590575774625b1acdf140a17a38314c61e72eb37fb9460"
+    },
+    "data/interim/bone_marrow/phase10/model_jobs/mlp-H-depth-GYPA/history.csv.gz": {
+      "bytes": 21430,
+      "sha256": "6df730d4994dd19c08fbf439b7be98af70d7b76380f9e565268848c2f941281b"
+    },
+    "data/interim/bone_marrow/phase10/model_jobs/mlp-H-depth-HBB/history.csv.gz": {
+      "bytes": 43708,
+      "sha256": "76933f96db144f523e5b4840f9bcd75680e4133e4e4f71654fcb40e22fcdba63"
+    },
+    "data/interim/bone_marrow/phase10/model_jobs/mlp-H-depth-KLF1/history.csv.gz": {
+      "bytes": 17341,
+      "sha256": "59f0ac7394121fd485f21396b3835a3d49c128e77eb4cc279457bca74c301c8c"
+    },
+    "data/interim/bone_marrow/phase10/model_jobs/mlp-H-depth-SLC4A1/history.csv.gz": {
+      "bytes": 47374,
+      "sha256": "eb8bd7098c08838f4bde0fee05a6dca4359dac94fbc9128ba2e82b76c0de0838"
+    },
+    "data/interim/phase13/panel/training_freeze.json": {
+      "bytes": 3957730,
+      "sha256": "30f70c41f26963cb93ab6abc5720a8f600ef5b3d5b6ac86933ecb3cc8e407e4a"
+    },
+    "data/interim/phase14/plan.json": {
+      "bytes": 596317,
+      "sha256": "37657027caec99bfc2696d9a95fc6ef94b776164b749cdd7ec98c8b9ed6cbb29"
+    },
+    "data/interim/phase14/qualified_mouse/predictions/mouse_primary_permutations.json": {
+      "bytes": 147145,
+      "sha256": "6615b380eba27721db45418d82ca18b67efeafb727998c41dc78e5fae8194611"
+    },
+    "results/phase10/tables/training_donor_cv.csv.gz": {
+      "bytes": 395257,
+      "sha256": "9cda32d5ca42ba217a7cff5fef002638fd0896a73bb1550c0e7010d283ad6944"
+    },
+    "results/phase10/tables/training_selected_fold_summary.csv": {
+      "bytes": 37144,
+      "sha256": "21d3a486106c51af5351f847e3717474ed7c2e1b1312ee8051d8f589930824ce"
+    },
+    "results/phase10/tables/training_selections.csv": {
+      "bytes": 45466,
+      "sha256": "c267483c5221241050e2182d58892d3800404b9aca24a88acfd2c1a15f64747a"
+    },
+    "results/phase10/tables/validation_models.csv": {
+      "bytes": 4186,
+      "sha256": "b91274d9033fbd57f4160e41fa6c07e22bcdacadf05d4c7b3b939bb13cce2df4"
+    },
+    "results/phase13/metacells/20/matched_control_summary.csv": {
+      "bytes": 1628,
+      "sha256": "e31e63f85a02e7f585803bd73a910dad927f3c983beb72ef2c761b17c60e6f8b"
+    },
+    "results/phase13/metacells/20/per_gene.csv": {
+      "bytes": 26677,
+      "sha256": "904667682890705d3c2ea0f3a7dbddb41f893d81df4bb98132854c5e7a4baa3a"
+    },
+    "results/phase13/metacells/20/sparsity.csv": {
+      "bytes": 302,
+      "sha256": "f04d28e82982ae8842bac2f6bb56591cc3cb7dc972bd0da493c199d48f2eb493"
+    },
+    "results/phase13/metacells/20/summary.csv": {
+      "bytes": 3452,
+      "sha256": "d1c7175101c4e1cb5d2e2a25225094b3078a2cf201ad495c70c2745180d1f94c"
+    },
+    "results/phase13/metacells/40/matched_control_summary.csv": {
+      "bytes": 1657,
+      "sha256": "13788c94b747be21f3a634f0e110d86deb550395db40b29873fa45cef9c24041"
+    },
+    "results/phase13/metacells/40/per_gene.csv": {
+      "bytes": 26916,
+      "sha256": "cd8acb9d187de591589ef0e1156fbf940facb329fb036ff84fb3787887199cc9"
+    },
+    "results/phase13/metacells/40/sparsity.csv": {
+      "bytes": 301,
+      "sha256": "d0ba622b2be90a4e58a1fd696e85ee49e20bbcda7a38e6b1137e010a14cb86ce"
+    },
+    "results/phase13/metacells/40/summary.csv": {
+      "bytes": 3524,
+      "sha256": "bb978e98058cd4981166a42b8bdb975f1b00cd84af5f4e59d21d5a607cc135d9"
+    },
+    "results/phase13/panel/gene_coverage.csv": {
+      "bytes": 25360,
+      "sha256": "47210e766b2b78e42101f80c9bac595b0ff6967a1afe830f47eaf229f22c53c6"
+    },
+    "results/phase13/panel/penalties.csv": {
+      "bytes": 873486,
+      "sha256": "74f3e507395fbb2085e6a6db38eb8be95af7a4b7245d72b38962359bf2068183"
+    },
+    "results/phase13/ridge/matched_control_summary.csv": {
+      "bytes": 4820,
+      "sha256": "8d1e4c63d3004760de7f728c9b5601dfa0fad262cb95979d890e415a6264a547"
+    },
+    "results/phase13/ridge/penalties.csv": {
+      "bytes": 97590,
+      "sha256": "ad7797d19d1a202941e51bd51b8ac4cc17e834737eb25ff8b3d8dfe4927475d4"
+    },
+    "results/phase13/ridge/summary.csv": {
+      "bytes": 9505,
+      "sha256": "c350f0f7f45d30027ea7e26935a7589483f3831ed08a4e6641e8fa33253ce702"
+    },
+    "scripts/posthoc_phase14.py": {
+      "bytes": 30897,
+      "sha256": "6b062680bc5ed475953deb6b5dcf93bff616d82a929e53f44aae09d15dd59a21"
+    },
+    "scripts/posthoc_phase14_figures.py": {
+      "bytes": 5925,
+      "sha256": "23007fd2be0b146942aa7b554ddfaf25bb50d84aec8789979b4c74ef5acbb7e7"
+    }
+  },
+  "training_only_mouse_descriptors": {
+    "cells": 3083,
+    "source": "frozen train RNA and ATAC rows"
+  },
+  "held_out_covariates": "saved Phase 1 obs QC summaries, sealed cell labels, detections from sealed outcomes",
+  "protected_matrix_reads": 0,
+  "protected_inference_runs": 0,
+  "model_refits": 0,
+  "association_uncertainty": {
+    "seed": 81415,
+    "draws": 600,
+    "scope": "shared stratified cell resamples, fixed training covariates, conditional on this cohort"
+  },
+  "software": {
+    "python": "3.11.18",
+    "anndata": "0.12.19",
+    "scanpy": "1.11.5",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "umap-learn": "0.5.12",
+    "pandas": "2.3.3"
+  },
+  "outputs": {
+    "A_mouse_cell_associations.csv": {
+      "bytes": 2110,
+      "sha256": "e2b9a857f9b33601d7028a5a580e8a23de3b786a64d19fc6defe5336ff00ca9b"
+    },
+    "A_mouse_cell_group_contributions.csv": {
+      "bytes": 2390,
+      "sha256": "d6e31ab1e5bc9189479242a954316c5e2267027b688595e903722bcadc0040a8"
+    },
+    "A_mouse_expression_strata.csv": {
+      "bytes": 1889,
+      "sha256": "07aa367fc04f1f6008927fbefde484de71d13b29b1e0a574fadce0fd78266074"
+    },
+    "A_mouse_gene_contributions.csv": {
+      "bytes": 4346,
+      "sha256": "665be8b70d8c75b898c54d7bab75271488f86d5954c1b665d41514dd39adfede"
+    },
+    "A_mouse_lef1_residuals.csv": {
+      "bytes": 5515,
+      "sha256": "1e4549019c97acc64b35353f05f05976e1ee5ffea9aa7524536123384e6570e5"
+    },
+    "A_mouse_lef1_training_context.csv": {
+      "bytes": 425,
+      "sha256": "b4787a62947f373e99603714c1ca62a95bc76f8f9d8cae63b80f6925625573b6"
+    },
+    "A_mouse_population_and_qc_scores.csv": {
+      "bytes": 122117,
+      "sha256": "9e1db02138719a7bf5dd87b8128d5643325c571009841a6003d316ac191bb31e"
+    },
+    "B_panel_gene_diagnostics.csv": {
+      "bytes": 194700,
+      "sha256": "4e5f9bcbc65a3c399f7606a985be95276a019bab4b17fa8e2d4e0afdca3da3c3"
+    },
+    "B_panel_matched_controls.csv": {
+      "bytes": 1133,
+      "sha256": "33fbfb304e01b076c2d0d9197aa39a7135319ee574f8f9f816a385bb13897bac"
+    },
+    "B_panel_rank_associations.csv": {
+      "bytes": 2021,
+      "sha256": "ccfafe8cd3712a837c1a74c9d1f396c1215371cedee5eafeaee4a1f8f9e23d65"
+    },
+    "B_panel_training_strata.csv": {
+      "bytes": 5799,
+      "sha256": "d1ab1d667d21641783cb4eaedd40c5e460c6feb39a6c8b3295488de306ddbbd6"
+    },
+    "C_regularization_coefficients.csv": {
+      "bytes": 94767,
+      "sha256": "2eae26e0c04095b3e97ce0183e3758480a67482b95f60d3f714a2390ab10becd"
+    },
+    "C_regularization_matched_controls.csv": {
+      "bytes": 4466,
+      "sha256": "36d9ab91a965f46134a5361543d2dd32b24c4b68be824287bb06ff71d1024d0d"
+    },
+    "C_regularization_summary.csv": {
+      "bytes": 14669,
+      "sha256": "789a794e813fe59c20a62f5b5d0fe04486cbe75ff6d0943c0ed85bdd8efdd665"
+    },
+    "D_human_capacity_cv_by_donor.csv": {
+      "bytes": 2142,
+      "sha256": "4fa6b8491d95fa43c91f9a1501d3386055b9bafbccceddb98a0d8a0e1e8fb587"
+    },
+    "D_human_capacity_development_validation.csv": {
+      "bytes": 346,
+      "sha256": "a7f41fe4c651d4fd30bb2ee3ba12e93d529eb2732f0c5f8e043fa3c9230af22a"
+    },
+    "D_human_capacity_training_choices.csv": {
+      "bytes": 2553,
+      "sha256": "354d253994ff0a3ffd8633663e36c771c1a7da16dd8da6173e5faaa250a6da4f"
+    },
+    "D_human_control_summary.csv": {
+      "bytes": 848,
+      "sha256": "dd353ab2ed1179c4a9d729b415f81965995e819ad95866d829638861efdb1959"
+    },
+    "D_human_donor_gene_effects.csv": {
+      "bytes": 4676,
+      "sha256": "3161a06d9ca51e7411177b7e87fb1efa47906f948d522772cf8b90342cc1ede0"
+    },
+    "D_human_donor_qc.csv": {
+      "bytes": 206,
+      "sha256": "74b92367b3c82928bb59fcb6b14164c5299e3987f47a725b8ace1f42661a74a8"
+    },
+    "D_human_donor_stage_residuals.csv": {
+      "bytes": 81002,
+      "sha256": "35d2436995b52d23052ba08f2e25be10c373a04f04825dc7ce30a981846241e9"
+    },
+    "D_human_qc_associations.csv": {
+      "bytes": 2397,
+      "sha256": "dd9418e692b5fb5dc19f6cdadddd9b5090e55e0e1f791b97f205aa09857e7839"
+    },
+    "D_human_selected_mlp_epoch_gaps.csv": {
+      "bytes": 18454,
+      "sha256": "2b491e0644f6bf6dfbed95132794b2686904a5c5dc8f39d386c479159a4a4dd2"
+    },
+    "D_human_stage_and_qc.csv": {
+      "bytes": 554,
+      "sha256": "39992c65e1d9f7e3947f74c3655a5c427636a4790f402cca93cc88be57517e6d"
+    },
+    "D_human_stage_reweighted_mse.csv": {
+      "bytes": 259,
+      "sha256": "4da3f2fbc81c0571f1741df8cf7902feee967b4023be3ef107d3ba091b6e03d0"
+    },
+    "E_metacell_controls.csv": {
+      "bytes": 3088,
+      "sha256": "246e589afa99333b9cc9e3fb22a1d69adea4c88fbd6af1105d144e78aa2f49ad"
+    },
+    "E_metacell_coverage.csv": {
+      "bytes": 481,
+      "sha256": "e96774f1513d04379e4652659a2686f6eda39a0909001450e2b3e9573871a4cc"
+    },
+    "E_metacell_models.csv": {
+      "bytes": 6623,
+      "sha256": "85d1638c640228c33a5a32fad6109bdab2c75785bfc29596e9fce5bbb570ee5f"
+    },
+    "E_metacell_target_variance.csv": {
+      "bytes": 290,
+      "sha256": "1ff3a498a939863e9d0044e049ec7ebf648b7a6005074039f4ff1e71fb07eb45"
+    },
+    "figures/A_mouse_gene_effects.pdf": {
+      "bytes": 21570,
+      "sha256": "3ba8916d011d2cb306226bdc50e2c192ac4a1cc47d7091ed3033862f2fd95411"
+    },
+    "figures/B_panel_heterogeneity.pdf": {
+      "bytes": 25063,
+      "sha256": "98b97b164521a1e5c79b2e553a7b2efaf8ec9292d8a49eaeae46ab6de770bea6"
+    },
+    "figures/C_local_atac_regularization.pdf": {
+      "bytes": 21544,
+      "sha256": "dd9eb7b1dedf8bbc17fe38df1de5064481ac0a055ccc737fe9ab4ee5806d65dd"
+    },
+    "figures/D_human_donor_control_diagnostics.pdf": {
+      "bytes": 22707,
+      "sha256": "3226e94ae2dc4d191121f52b1a929a964e937afb22e36b7940752e0dac2602e9"
+    }
+  }
+}

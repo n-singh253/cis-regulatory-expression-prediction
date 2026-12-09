@@ -1,0 +1,13 @@
+donor,panel,contrast,mean_delta_r2,n_positive,n_observed_beats_both
+donor10,full,H-M1_minus_H-M0_r2,-0.005601288101248219,5,4
+donor10,full,observed_minus_H-MP503_r2,-0.007144586477221371,6,4
+donor10,full,observed_minus_H-MP521_r2,-0.006467774607604196,4,4
+donor10,without_HBB,H-M1_minus_H-M0_r2,0.004681593658898488,5,4
+donor10,without_HBB,observed_minus_H-MP503_r2,0.000958989951309188,6,4
+donor10,without_HBB,observed_minus_H-MP521_r2,-0.003870909157510887,4,4
+donor9,full,H-M1_minus_H-M0_r2,0.016611103421933615,7,4
+donor9,full,observed_minus_H-MP503_r2,0.00325070958688218,6,4
+donor9,full,observed_minus_H-MP521_r2,0.002062165726540096,5,4
+donor9,without_HBB,H-M1_minus_H-M0_r2,0.017049416261532446,6,3
+donor9,without_HBB,observed_minus_H-MP503_r2,0.003365576650642604,5,3
+donor9,without_HBB,observed_minus_H-MP521_r2,0.0012065143096654355,4,3

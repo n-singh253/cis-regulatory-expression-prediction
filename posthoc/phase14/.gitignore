@@ -1,0 +1,8 @@
+# Keep compact evidence tables in Git. The runner regenerates the full diagnostics.
+/*.csv
+!/A_mouse_gene_contributions.csv
+!/B_panel_matched_controls.csv
+!/B_panel_rank_associations.csv
+!/C_regularization_summary.csv
+!/D_human_control_summary.csv
+!/E_metacell_coverage.csv
