@@ -1,0 +1,53 @@
+seed: 42
+neural_seeds: [17, 42, 73]
+permutation_seeds: [503, 521]
+random_peak_seeds: [401, 419]
+practical_delta_r2: 0.005
+panel_practical_delta_r2: 0.01
+variance_floor_human: 0.000001
+depth_strata: 2
+ridge:
+  shared_exponents: [-6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8]
+  # Penalties on cell-mean squared error. Shared path uses historical SSE units.
+  block_rna_exponents: [-6, -4, -3, -2, -1, 0, 1, 2, 4, 6, 8]
+  block_ratio_exponents: [-6, -4, -2, -1, 0, 1, 2, 3, 4, 6]
+  refine_log_step: 0.5
+  elastic_alpha: [0.0001, 0.001, 0.01, 0.1, 1, 10]
+  elastic_l1_ratio: [0.1, 0.5, 0.9]
+neural:
+  standard_random: 48
+  fusion_random_per_mode: 16
+  structured_random: 24
+  focused: 6
+  robustness: 2
+  screening_folds: 2
+  screening_epochs: 24
+  # Epoch budgets are scored using the training-only CV schedule.
+  layers: [1, 2, 3, 4]
+  widths: [32, 64, 128, 256]
+  activations: [relu, gelu]
+  normalization: [none, layer, batch]
+  dropout: [0.0, 0.1, 0.2, 0.35, 0.5]
+  weight_decay_exponents: [-6, -1]
+  lr: [0.0001, 0.003]
+  optimizers: [adam, adamw]
+  schedulers: [none, cosine]
+  batches: [32, 64, 128, 256]
+  epochs: [32, 50, 70]
+  patience: [5, 10, 15]
+  clip: [0.0, 0.5, 1.0, 5.0]
+  lsi_components: [8, 16, 30]
+  branch_widths: [4, 8, 16, 32]
+  branch_layers: [1, 2]
+  branch_dropout: [0.0, 0.15, 0.3, 0.5]
+  initial_weight: [0.02, 0.1, 0.5]
+  gate_penalty: [0.0, 0.001, 0.01, 0.1]
+  correction_penalty: [0.0, 0.01, 0.1, 1.0]
+selection:
+  metric: equal-fold or equal-donor mean gene-wise R2
+  rule: one standard error with lower complexity and stronger shrinkage preferred
+  mouse_ridge_outer: five archived stratified folds with four rotating inner blocks
+  human_ridge_outer: six leave-one-donor-out folds with five rotating inner donors
+  panel_ridge_outer: five archived stratified folds with four rotating inner blocks
+  neural_screening: two training folds; full-fold shortlist and fixed-seed ensemble estimates are selection-conditioned
+  exploratory_validation: once after joint train-only freeze
