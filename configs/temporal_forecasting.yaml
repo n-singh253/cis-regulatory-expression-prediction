@@ -1,0 +1,36 @@
+accession: GSE305370
+donors: ['13176', '27678', '31800', '32606']
+primary: [[2, 3], [3, 7], [7, 10]]
+secondary: [[3, 4], [4, 7]]
+panel: [ALAS2, AHSP, HBB, GYPA, KLF1, GATA1, SLC4A1, EPB42, CA1, FECH]
+minimum_paired_cells: 200
+population_minimum_cells: 100
+minimum_population_donors: 3
+rna_scale: 1000000
+atac_scale: 1000000
+min_training_detection: 0.005
+min_training_donor_fraction: 0.6666666666666666
+min_training_change_sd: 0.02
+expanded_max_genes: 100
+equal_cells: 200
+equal_cell_seeds: [17, 73]
+control_seeds: [503, 521]
+promoter_bp: 2000
+distal_bp: 100000
+local_max_distal_peaks: 3
+local_min_positive_correlation: 0.1
+rna_context_max_genes: 256
+atac_global_max_peaks: 2000
+ridge_mse_penalties: [0.5, 2.0, 8.0, 32.0]
+atac_penalty_ratios: [1.0, 10.0, 100.0, null]
+residual_strengths: [0.0, 0.25, 0.5, 1.0]
+residual_mse_penalty: 8.0
+residual_baseline_penalty: 8.0
+practical_fraction_of_reference_mae: 0.05
+interpretation:
+  consistent_minimum_primary_donors: 3
+  consistent_minimum_primary_transitions: 2
+  aggregation: equal donor weight then equal transitions and genes within matched eligible roster
+  qualification: only raw counts, paired cells, measured source and target days
+  small_sample: fixed linear slopes for regulatory cross-fitting, no high-capacity gating or nonlinear training
+  control_limitation: time-matched trajectory swaps within splits; with one held donor use a depth/composition-matched training trajectory substitution, not an exchangeability test
